@@ -1,0 +1,1839 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+
+    <title>Penjualan (POS) — Noire Parfum</title>
+
+    <style>
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-C38fXH4l.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-CyCys3Eg.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-Cerq10X2.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-BL9OpVg8.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-LgqL8muc.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-CiBQ2DWP.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-Yt3aPRUw.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-BLAVimhd.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-plus-jakarta-sans {
+  font-family: var(--font-plus-jakarta-sans);
+}
+</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+<body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
+    
+    <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
+        <header class="noire-header sticky top-3 z-30 flex h-[56px] items-center justify-between px-3.5 sm:top-5 sm:h-[64px] sm:px-[16px]">
+            
+            <a href="/dashboard" data-noire-pjax class="flex shrink-0 items-center pl-1 sm:pl-[4px]">
+                <img
+                    src="/images/noire-logo.png?v=1797412136"
+                    alt="NOIRE Parfum"
+                    class="h-8 w-auto object-contain"
+                >
+            </a>
+
+            
+                        <nav
+                id="noire-main-nav"
+                class="relative hidden h-[44px] items-center gap-[2px] rounded-full bg-[#f4f4f6] p-[4px] lg:flex"
+                aria-label="Navigasi Utama"
+                data-current-nav="1"
+            >
+                <span id="noire-nav-pill" class="noire-nav-pill" style="opacity: 0;" aria-hidden="true"></span>
+                                                        <a
+                        href="/dashboard"
+                        data-noire-nav
+                        data-nav-index="0"
+                        data-nav-path="/dashboard"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Dashboard
+                    </a>
+                                                        <a
+                        href="/penjualan"
+                        data-noire-nav
+                        data-nav-index="1"
+                        data-nav-path="/penjualan"
+                         aria-current="page"                         class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-white"
+                    >
+                        Penjualan
+                    </a>
+                                                        <a
+                        href="/inventori"
+                        data-noire-nav
+                        data-nav-index="2"
+                        data-nav-path="/inventori"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Inventori
+                    </a>
+                                                        <a
+                        href="/marketplace"
+                        data-noire-nav
+                        data-nav-index="3"
+                        data-nav-path="/marketplace"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Marketplace
+                    </a>
+                                                        <a
+                        href="/pembeli"
+                        data-noire-nav
+                        data-nav-index="4"
+                        data-nav-path="/pembeli"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Pembeli
+                    </a>
+                            </nav>
+            <script>
+                (function () {
+                    var nav = document.getElementById('noire-main-nav');
+                    var pill = document.getElementById('noire-nav-pill');
+                    if (!nav || !pill) return;
+                    var active = nav.querySelector('a[aria-current="page"]');
+                    if (active && active.offsetWidth > 0) {
+                        pill.style.width = active.offsetWidth + 'px';
+                        pill.style.height = active.offsetHeight + 'px';
+                        pill.style.transform = 'translate3d(' + active.offsetLeft + 'px,' + active.offsetTop + 'px,0)';
+                        pill.style.opacity = '1';
+                    }
+                })();
+            </script>
+
+            
+            <div class="relative flex items-center gap-2">
+                <button
+                    type="button"
+                    @click="profileMenuOpen = !profileMenuOpen"
+                    @click.outside="profileMenuOpen = false"
+                    class="hidden h-[44px] cursor-pointer items-center gap-[10px] rounded-full bg-[#f4f4f6] py-[6px] pl-[6px] pr-[12px] transition-colors hover:bg-[#ececf0] sm:flex"
+                >
+                    <span class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white">
+                        IC
+                    </span>
+                    <span class="flex flex-col items-start text-left">
+                        <span class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Ibu Caca</span>
+                        <span class="font-sans text-[10px] font-medium leading-[12.5px] text-[#8e8e98]">Owner</span>
+                    </span>
+                    <span class="pl-[2px]">
+                        <img
+                            src="/images/icons/dashboard/chevron-down-profile.svg"
+                            alt=""
+                            class="block size-[14px] shrink-0 transition-transform duration-150"
+                            :class="profileMenuOpen && 'rotate-180'"
+                        >
+                    </span>
+                </button>
+
+                
+                <div
+                    x-show="profileMenuOpen"
+                    x-cloak
+                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                    x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                    x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                    x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                    class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
+                >
+                    <a
+                        href="/bot-sistem"
+                        data-noire-pjax
+                        @click="profileMenuOpen = false"
+                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                    >
+                        <span>Bot &amp; Pengaturan</span>
+                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                    </a>
+                    <button
+                        type="button"
+                        @click="profileMenuOpen = false; logoutModalOpen = true"
+                        class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
+                    >
+                        Keluar
+                    </button>
+                </div>
+
+                <button
+                    type="button"
+                    @click="mobileMenuOpen = !mobileMenuOpen"
+                    class="flex size-9 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[#111114] transition hover:bg-[#ececf0] sm:size-10 lg:hidden"
+                    aria-label="Buka menu navigasi"
+                >
+                    <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        
+        <nav
+            x-show="mobileMenuOpen"
+            x-cloak
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[130ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.98] -translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[90ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.98] -translate-y-1"
+            class="noire-card mt-2.5 flex origin-top flex-col gap-1 p-2.5 shadow-[0px_14px_34px_rgba(15,15,20,0.10)] lg:hidden"
+            aria-label="Navigasi Mobile"
+        >
+            
+            <div class="mb-1 flex items-center gap-2.5 rounded-2xl bg-[#f7f7f9] px-3 py-2.5 sm:hidden">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[11px] font-bold text-white">
+                    IC
+                </span>
+                <div class="min-w-0">
+                    <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]">Ibu Caca</p>
+                    <p class="font-sans text-[10.5px] font-medium leading-[14px] text-[#8e8e98]">Owner &bull; Noire Parfum</p>
+                </div>
+            </div>
+                                            <a
+                    href="/dashboard"
+                    data-noire-mobile-nav
+                    data-nav-path="/dashboard"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Dashboard
+                </a>
+                                            <a
+                    href="/penjualan"
+                    data-noire-mobile-nav
+                    data-nav-path="/penjualan"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors bg-[#0e0e11] text-white"
+                >
+                    Penjualan
+                </a>
+                                            <a
+                    href="/inventori"
+                    data-noire-mobile-nav
+                    data-nav-path="/inventori"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Inventori
+                </a>
+                                            <a
+                    href="/marketplace"
+                    data-noire-mobile-nav
+                    data-nav-path="/marketplace"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Marketplace
+                </a>
+                                            <a
+                    href="/pembeli"
+                    data-noire-mobile-nav
+                    data-nav-path="/pembeli"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Pembeli
+                </a>
+                        <div class="my-1 border-t border-[#0000000a]"></div>
+            <a
+                href="/bot-sistem"
+                data-noire-mobile-nav
+                data-nav-path="/bot-sistem"
+                @click="mobileMenuOpen = false"
+                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+            >
+                <span>Bot &amp; Pengaturan</span>
+                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+            </a>
+            <button
+                type="button"
+                @click="mobileMenuOpen = false; logoutModalOpen = true"
+                class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
+            >
+                Keluar
+            </button>
+        </nav>
+
+        
+        <main id="noire-main-content" class="noire-enter-fade mt-[14px] sm:mt-[20px]">
+            <div x-data="noirePos()" class="relative">
+    
+    <div
+        x-show="toast.show"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[140ms] will-change-transform"
+        x-transition:enter-start="opacity-0 translate-y-2 scale-[0.97]"
+        x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+        x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+        x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+        x-transition:leave-end="opacity-0 translate-y-1.5 scale-[0.97]"
+        class="fixed bottom-4 left-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-[#0e0e11] px-4 py-2.5 text-white shadow-[0px_8px_24px_rgba(14,14,17,0.22)] sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-md sm:rounded-full"
+    >
+        <span class="size-2 shrink-0 rounded-full bg-[#16a34a]"></span>
+        <span class="font-display text-xs font-semibold" x-text="toast.message"></span>
+    </div>
+
+    
+    <div class="flex items-center justify-between">
+        <div class="max-w-full overflow-x-auto no-scrollbar rounded-full">
+            <div
+                x-sliding-pill="activeTab"
+                class="inline-flex items-center gap-[2px] whitespace-nowrap rounded-full border border-[#0000000a] bg-white p-[4px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+            >
+                <button
+                    type="button"
+                    data-pill-key="pos"
+                    @click="activeTab = 'pos'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'pos' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Kasir (POS)
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="riwayat"
+                    @click="activeTab = 'riwayat'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'riwayat' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                    x-text="`Riwayat & Void (${transactions.length})`"
+                ></button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'pos'"
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 -translate-x-2"
+        x-transition:enter-end="opacity-100 translate-x-0"
+        class="mt-[16px] grid grid-cols-1 items-stretch gap-[16px] xl:grid-cols-12"
+    >
+        
+        <div class="flex flex-col rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-7">
+            
+            <div class="flex flex-col gap-[10px] sm:flex-row sm:items-center">
+                <div class="relative w-full sm:flex-1">
+                    <svg class="pointer-events-none absolute left-[14px] top-1/2 size-[14px] -translate-y-1/2 text-[#8e8e98]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+                    </svg>
+                    <input
+                        type="text"
+                        x-model="searchQuery"
+                        placeholder="Cari aroma atau kode SKU..."
+                        class="h-[38px] w-full rounded-full bg-[#f4f4f6] pl-[36px] pr-[34px] font-sans text-[13px] text-[#111114] placeholder:text-[#9ca3af] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10 sm:h-[34px] sm:text-[12px]"
+                    >
+                    <button
+                        x-show="searchQuery.length > 0"
+                        x-cloak
+                        type="button"
+                        @click="searchQuery = ''"
+                        aria-label="Hapus pencarian"
+                        class="absolute right-[10px] top-1/2 flex size-[20px] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#e5e5ec] text-[12px] text-[#111114] hover:bg-[#d6d6e0]"
+                    >&times;</button>
+                </div>
+
+                <div class="max-w-full self-start overflow-x-auto no-scrollbar rounded-full sm:self-auto">
+                    <div x-sliding-pill="categoryFilter" class="inline-flex h-[34px] shrink-0 items-center gap-[2px] whitespace-nowrap rounded-full bg-[#f4f4f6] p-[4px]">
+                        <template x-for="cat in ['Semua', 'Men', 'Women', 'Unisex']" :key="cat">
+                            <button
+                                type="button"
+                                :data-pill-key="cat"
+                                @click="categoryFilter = cat"
+                                class="relative z-10 flex h-full cursor-pointer items-center justify-center whitespace-nowrap rounded-full px-[11px] font-sans text-[11px] font-semibold leading-[16.5px] transition-colors duration-200 sm:px-[12px]"
+                                :class="categoryFilter === cat ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                                x-text="cat"
+                            ></button>
+                        </template>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mt-[16px] grid grid-cols-1 gap-[12px] sm:grid-cols-2 lg:grid-cols-3">
+                <template x-for="product in filteredProducts" :key="product.sku">
+                    <button
+                        type="button"
+                        @click="addToCart(product)"
+                        :disabled="product.stock <= 0"
+                        class="group flex min-h-[120.5px] cursor-pointer flex-col justify-between gap-[8px] rounded-[18px] p-[14px] text-left transition-all disabled:cursor-not-allowed disabled:opacity-50"
+                        :class="cartQty(product.sku) > 0
+                            ? 'border-[1.5px] border-[#0e0e11] bg-white shadow-[0px_4px_12px_rgba(14,14,17,0.06)]'
+                            : 'border border-transparent bg-[#f7f7f9] hover:bg-[#f1f1f5]'"
+                    >
+                        <div class="w-full">
+                            <div class="flex items-start justify-between gap-2">
+                                <span class="font-mono text-[10px] font-normal leading-[15px] text-[#8e8e98]" x-text="product.sku"></span>
+
+                                
+                                <template x-if="cartQty(product.sku) > 0">
+                                    <span class="rounded-full bg-[#0e0e11] px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[15px] text-white">
+                                        &#10003; <span x-text="cartQty(product.sku)"></span>x di Keranjang
+                                    </span>
+                                </template>
+                                <template x-if="cartQty(product.sku) === 0">
+                                    <span
+                                        class="rounded-full px-[8px] py-[2px] font-mono text-[10px] font-bold leading-[15px]"
+                                        :class="product.stock <= product.minStock ? 'bg-[#fff5f5] text-[#e5484d]' : 'bg-white text-[#111114]'"
+                                        x-text="`${product.stock} pcs`"
+                                    ></span>
+                                </template>
+                            </div>
+
+                            <p class="mt-[4px] font-display text-[14px] font-bold leading-[20px] text-[#111114]" x-text="product.name"></p>
+                            <p class="font-sans text-[11px] font-normal leading-[16.5px] text-[#8e8e98]" x-text="`${product.size} • ${product.category}`"></p>
+                        </div>
+
+                        <div class="w-full border-t border-[#0000000a] pt-[8px]">
+                            <p class="font-mono text-[12px] font-bold leading-[16px] text-[#111114]" x-text="formatRp(product.price)"></p>
+                        </div>
+                    </button>
+                </template>
+
+                <template x-if="filteredProducts.length === 0">
+                    <div class="col-span-full rounded-[18px] bg-[#f7f7f9] py-12 text-center font-sans text-[12px] text-[#8e8e98]">
+                        Tidak ada produk parfum yang cocok dengan pencarian "<span class="font-semibold text-[#111114]" x-text="searchQuery"></span>".
+                    </div>
+                </template>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-5">
+            
+            <div class="flex items-center justify-between gap-2">
+                <h2 class="font-display text-[16px] font-bold leading-[24px] text-[#111114]">Keranjang Transaksi</h2>
+
+                <button
+                    x-show="cart.length > 0"
+                    x-cloak
+                    type="button"
+                    @click="resetCart()"
+                    class="cursor-pointer rounded-full bg-[#fff5f5] px-[10px] py-[4px] font-mono text-[10.5px] font-bold text-[#e5484d] transition hover:bg-[#feecec]"
+                    x-text="`${totalBotol} Botol • Reset`"
+                ></button>
+            </div>
+
+            
+            <div class="mt-[16px] grid grid-cols-1 gap-[10px] sm:grid-cols-2">
+                
+                <div class="flex flex-col">
+                    <div class="mb-[4px] flex items-center justify-between">
+                        <label for="pos-buyer" class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Pembeli</label>
+                        <button
+                            type="button"
+                            @click="newBuyerModalOpen = true"
+                            class="cursor-pointer font-sans text-[12px] font-bold leading-[16px] text-[#111114] hover:underline"
+                        >
+                            + Baru
+                        </button>
+                    </div>
+                    <div class="relative" @click.outside="openDropdown === 'buyer' && (openDropdown = null)">
+                        <button
+                            id="pos-buyer"
+                            type="button"
+                            @click="openDropdown = openDropdown === 'buyer' ? null : 'buyer'"
+                            class="flex h-[34px] w-full cursor-pointer items-center justify-between gap-2 rounded-[16px] bg-[#f4f4f6] px-[16px] font-sans text-[12px] font-medium text-[#111114] transition hover:bg-[#ececf0]"
+                        >
+                            <span class="truncate" x-text="selectedBuyer"></span>
+                            <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0 transition-transform" :class="openDropdown === 'buyer' && 'rotate-180'">
+                        </button>
+                        <div
+                            x-show="openDropdown === 'buyer'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 max-h-52 origin-top overflow-y-auto p-1.5"
+                        >
+                            <template x-for="buyer in buyers" :key="buyer">
+                                <button
+                                    type="button"
+                                    @click="selectedBuyer = buyer; openDropdown = null"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="selectedBuyer === buyer ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                    x-text="buyer"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-col">
+                    <label for="pos-channel" class="mb-[4px] font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Channel</label>
+                    <div class="relative" @click.outside="openDropdown === 'channel' && (openDropdown = null)">
+                        <button
+                            id="pos-channel"
+                            type="button"
+                            @click="openDropdown = openDropdown === 'channel' ? null : 'channel'"
+                            class="flex h-[34px] w-full cursor-pointer items-center justify-between gap-2 rounded-[16px] bg-[#f4f4f6] px-[16px] font-sans text-[12px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                        >
+                            <span class="truncate" x-text="selectedChannel"></span>
+                            <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0 transition-transform" :class="openDropdown === 'channel' && 'rotate-180'">
+                        </button>
+                        <div
+                            x-show="openDropdown === 'channel'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 origin-top p-1.5"
+                        >
+                            <template x-for="ch in ['Offline', 'WhatsApp', 'Shopee', 'TikTok Shop', 'Tokopedia']" :key="ch">
+                                <button
+                                    type="button"
+                                    @click="selectedChannel = ch; openDropdown = null"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="selectedChannel === ch ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                    x-text="ch"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mt-[16px]">
+                
+                <div
+                    x-show="cart.length === 0"
+                    class="flex flex-col items-center justify-center rounded-[18px] bg-[#f7f7f9] px-4 py-[32px] text-center"
+                >
+                    <p class="font-sans text-[12px] font-normal leading-[16px] text-[#8e8e98]">
+                        Klik produk di sebelah kiri untuk menambahkan.
+                    </p>
+                </div>
+
+                
+                <div
+                    x-show="cart.length > 0"
+                    x-cloak
+                    class="flex max-h-[240px] flex-col gap-[8px] overflow-y-auto rounded-[18px] bg-[#f7f7f9] p-[10px]"
+                >
+                    <template x-for="item in cart" :key="item.sku">
+                        <div class="flex flex-wrap items-center justify-between gap-2 rounded-[14px] border border-[#00000008] bg-white px-[14px] py-[10px] sm:flex-nowrap">
+                            <div class="min-w-0 flex-1">
+                                <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]" x-text="`${item.name} ${item.size.replace(' ', '')}`"></p>
+                                <p class="mt-[2px] truncate font-mono text-[10px] text-[#8e8e98]" x-text="`${item.sku} • ${formatRp(item.price)}`"></p>
+                            </div>
+
+                            <div class="flex w-full shrink-0 items-center justify-between gap-[10px] sm:w-auto sm:justify-end">
+                                
+                                <div class="inline-flex items-center gap-[8px] rounded-full bg-[#f4f4f6] px-[8px] py-[3px]">
+                                    <button
+                                        type="button"
+                                        @click="decrementQty(item.sku)"
+                                        class="cursor-pointer font-mono text-[12px] font-bold leading-none text-[#111114] hover:text-[#e5484d]"
+                                    >&minus;</button>
+                                    <span class="min-w-[14px] text-center font-mono text-[11px] font-bold text-[#111114]" x-text="item.qty"></span>
+                                    <button
+                                        type="button"
+                                        @click="incrementQty(item.sku)"
+                                        class="cursor-pointer font-mono text-[12px] font-bold leading-none text-[#111114] hover:text-[#16a34a]"
+                                    >+</button>
+                                </div>
+
+                                <span class="min-w-[78px] text-right font-mono text-[12px] font-bold text-[#111114]" x-text="formatRp(item.price * item.qty)"></span>
+
+                                <button
+                                    type="button"
+                                    @click="removeFromCart(item.sku)"
+                                    class="cursor-pointer text-[13px] font-bold leading-none text-[#e5484d] hover:opacity-75"
+                                    title="Hapus item"
+                                >&times;</button>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+
+            
+            <div class="mt-[16px] border-t border-[#0000000d] pt-[12px]">
+                
+                <div class="grid grid-cols-1 gap-[10px] sm:grid-cols-2">
+                    
+                    <div class="flex flex-col">
+                        <label for="pos-discount" class="mb-[4px] font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Diskon Nota</label>
+                        <div class="flex items-center gap-[4px]">
+                            <input
+                                id="pos-discount"
+                                type="number"
+                                min="0"
+                                x-model.number="discountValue"
+                                class="h-[30px] min-w-0 flex-1 rounded-full bg-[#f4f4f6] px-[12px] font-mono text-[12px] text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                            >
+                            <div class="relative w-[54px] shrink-0" @click.outside="openDropdown === 'discount' && (openDropdown = null)">
+                                <button
+                                    type="button"
+                                    @click="openDropdown = openDropdown === 'discount' ? null : 'discount'"
+                                    class="flex h-[30px] w-full cursor-pointer items-center justify-between rounded-full bg-[#f4f4f6] px-[10px] font-sans text-[12px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                                >
+                                    <span x-text="discountType === 'rp' ? 'Rp' : '%'"></span>
+                                    <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0">
+                                </button>
+                                <div
+                                    x-show="openDropdown === 'discount'"
+                                    x-cloak
+                                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                                    x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                                    x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                                    x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                                    x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                                    x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                                    class="noire-dropdown absolute right-0 top-[calc(100%+6px)] z-30 w-20 origin-top-right p-1"
+                                >
+                                    <button type="button" @click="discountType = 'rp'; openDropdown = null" class="flex w-full cursor-pointer rounded-xl px-2.5 py-1.5 font-sans text-[12px] font-semibold" :class="discountType === 'rp' ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'">Rp</button>
+                                    <button type="button" @click="discountType = 'pct'; openDropdown = null" class="flex w-full cursor-pointer rounded-xl px-2.5 py-1.5 font-sans text-[12px] font-semibold" :class="discountType === 'pct' ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'">%</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="flex flex-col">
+                        <label for="pos-method" class="mb-[4px] font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Metode Bayar</label>
+                        <div class="relative" @click.outside="openDropdown === 'method' && (openDropdown = null)">
+                            <button
+                                id="pos-method"
+                                type="button"
+                                @click="openDropdown = openDropdown === 'method' ? null : 'method'"
+                                class="flex h-[30px] w-full cursor-pointer items-center justify-between gap-2 rounded-full bg-[#f4f4f6] px-[16px] font-sans text-[12px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                            >
+                                <span class="truncate" x-text="paymentMethod"></span>
+                                <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0 transition-transform" :class="openDropdown === 'method' && 'rotate-180'">
+                            </button>
+                            <div
+                                x-show="openDropdown === 'method'"
+                                x-cloak
+                                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                                x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                                x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                                x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                                class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 origin-top p-1.5"
+                            >
+                                <template x-for="m in ['QRIS', 'Transfer BCA', 'Transfer', 'Cash']" :key="m">
+                                    <button
+                                        type="button"
+                                        @click="paymentMethod = m; openDropdown = null"
+                                        class="flex w-full cursor-pointer items-center rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                        :class="paymentMethod === m ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                        x-text="m"
+                                    ></button>
+                                </template>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="mt-[12px] grid grid-cols-1 gap-[10px] sm:grid-cols-2">
+                    <div class="flex flex-col">
+                        <label for="pos-status" class="mb-[4px] font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]" x-text="paymentStatus === 'dp' ? 'Status Pembayaran' : 'Status'"></label>
+                        <div class="relative" @click.outside="openDropdown === 'status' && (openDropdown = null)">
+                            <button
+                                id="pos-status"
+                                type="button"
+                                @click="openDropdown = openDropdown === 'status' ? null : 'status'"
+                                class="flex h-[30px] w-full cursor-pointer items-center justify-between gap-2 rounded-full px-[16px] font-sans text-[12px] font-semibold transition-colors"
+                                :class="paymentStatus === 'dp'
+                                    ? 'border border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]'
+                                    : 'bg-[#f4f4f6] text-[#111114] hover:bg-[#ececf0]'"
+                            >
+                                <span class="truncate" x-text="paymentStatus === 'dp' ? 'DP (Bayar Sebagian)' : 'Lunas'"></span>
+                                <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0 transition-transform" :class="openDropdown === 'status' && 'rotate-180'">
+                            </button>
+                            <div
+                                x-show="openDropdown === 'status'"
+                                x-cloak
+                                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                                x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                                x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                                x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                                class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 origin-top p-1.5"
+                            >
+                                <button
+                                    type="button"
+                                    @click="paymentStatus = 'lunas'; openDropdown = null"
+                                    class="flex w-full cursor-pointer items-center rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="paymentStatus === 'lunas' ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                >
+                                    Lunas
+                                </button>
+                                <button
+                                    type="button"
+                                    @click="paymentStatus = 'dp'; openDropdown = null; if (!dpAmount && grandTotal > 0) dpAmount = Math.round(grandTotal / 2)"
+                                    class="flex w-full cursor-pointer items-center rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="paymentStatus === 'dp' ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#e5484d] hover:bg-[#fff5f5]'"
+                                >
+                                    DP (Bayar Sebagian)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div x-show="paymentStatus === 'dp'" x-cloak class="flex flex-col">
+                        <label for="pos-dp-amount" class="mb-[4px] font-sans text-[12px] font-semibold leading-[16px] text-[#111114]">
+                            Nominal DP Diterima <span class="text-[#e5484d]">*</span>
+                        </label>
+                        <div class="relative flex items-center">
+                            <span class="pointer-events-none absolute left-[14px] font-mono text-[12px] font-bold text-[#111114]">Rp</span>
+                            <input
+                                id="pos-dp-amount"
+                                type="number"
+                                min="0"
+                                :max="grandTotal"
+                                x-model.number="dpAmount"
+                                placeholder="350000"
+                                class="h-[30px] w-full rounded-full border-[1.5px] border-[#0e0e11] bg-white pl-[36px] pr-[14px] font-mono text-[12px] font-bold text-[#111114] focus:outline-none"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="mt-[12px] rounded-[16px] bg-[#0e0e11] p-[16px] text-white">
+                    <div class="flex items-center justify-between text-[11px] leading-[16px] text-[#ffffff99]">
+                        <span x-text="subtotalSummaryLabel"></span>
+                        <span class="font-mono" x-text="formatRp(subtotal)"></span>
+                    </div>
+
+                    <div class="mt-[6px] flex items-center justify-between border-t border-[#ffffff1a] pt-[8px]">
+                        <span class="font-sans text-[12px] font-semibold leading-[16px] text-white">Total Akhir</span>
+                        <span class="font-display text-[20px] font-bold leading-[28px] text-white" x-text="formatRp(grandTotal)"></span>
+                    </div>
+
+                    
+                    <div
+                        x-show="paymentStatus === 'dp'"
+                        x-cloak
+                        class="mt-[6px] flex items-center justify-between pt-[2px] text-[10.5px] leading-[14px]"
+                    >
+                        <span class="text-[#ffffff99]" x-text="`DP Diterima: ${formatRp(safeDpAmount)} • Sisa Tagihan:`"></span>
+                        <span class="font-mono text-[11.5px] font-bold text-[#ff8a3d]" x-text="formatRp(remainingBill)"></span>
+                    </div>
+                </div>
+
+                
+                <button
+                    type="button"
+                    @click="submitTransaction()"
+                    class="mt-[12px] flex h-[40px] w-full cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white transition hover:opacity-90 active:scale-[0.99]"
+                    x-text="paymentStatus === 'dp' ? 'Simpan Transaksi DP & Cetak Nota' : 'Simpan Transaksi'"
+                ></button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'riwayat'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-x-2"
+        x-transition:enter-end="opacity-100 translate-x-0"
+        class="mt-[16px] flex flex-col gap-[18px] rounded-[24px] border border-[#0f0f140a] bg-white px-[20px] py-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] sm:px-[24px]"
+    >
+        
+        <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+            <div class="flex w-full flex-col gap-[10px] sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
+                <div class="relative w-full sm:w-[260px]">
+                    <svg class="pointer-events-none absolute left-[14px] top-1/2 size-[14px] -translate-y-1/2 text-[#8e8e98]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+                    </svg>
+                    <input
+                        type="text"
+                        x-model="historySearch"
+                        placeholder="Cari no. invoice atau pembeli..."
+                        class="h-[38px] w-full rounded-full bg-[#f4f4f6] pl-[36px] pr-[34px] font-sans text-[13px] text-[#111114] placeholder:text-[#8e8e98] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10 sm:h-[36px] sm:text-[12px]"
+                    >
+                    <button
+                        x-show="historySearch.length > 0"
+                        x-cloak
+                        type="button"
+                        @click="historySearch = ''"
+                        aria-label="Hapus pencarian"
+                        class="absolute right-[10px] top-1/2 flex size-[20px] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#e5e5ec] text-[12px] text-[#111114] hover:bg-[#d6d6e0]"
+                    >&times;</button>
+                </div>
+
+                <div class="max-w-full overflow-x-auto no-scrollbar rounded-full">
+                    <div class="inline-flex items-center gap-[2px] whitespace-nowrap rounded-full bg-[#f4f4f6] p-[3px]">
+                        <button
+                            type="button"
+                            @click="historyStatusFilter = 'semua'"
+                            class="cursor-pointer whitespace-nowrap rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] transition-colors"
+                            :class="historyStatusFilter === 'semua' ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            x-text="`Semua (${transactions.length})`"
+                        ></button>
+                        <button
+                            type="button"
+                            @click="historyStatusFilter = 'lunas'"
+                            class="cursor-pointer whitespace-nowrap rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] transition-colors"
+                            :class="historyStatusFilter === 'lunas' ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            x-text="`Lunas (${countByStatus('lunas')})`"
+                        ></button>
+                        <button
+                            type="button"
+                            @click="historyStatusFilter = 'dp'"
+                            class="cursor-pointer whitespace-nowrap rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] transition-colors"
+                            :class="historyStatusFilter === 'dp' ? 'bg-[#0e0e11] text-white' : 'text-[#e5484d] hover:opacity-80'"
+                            x-text="`DP Belum Lunas (${countByStatus('dp')})`"
+                        ></button>
+                        <button
+                            type="button"
+                            @click="historyStatusFilter = 'void'"
+                            class="cursor-pointer whitespace-nowrap rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] transition-colors"
+                            :class="historyStatusFilter === 'void' ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            x-text="`Void (${countByStatus('void')})`"
+                        ></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-[12px]">
+                <div class="inline-flex items-center gap-[8px] rounded-full bg-[#f7f7f9] px-[14px] py-[7px]">
+                    <span class="font-sans text-[11px] font-medium leading-[15px] text-[#8e8e98]">Total Bulan Ini:</span>
+                    <span class="font-mono text-[12px] font-bold leading-[16px] text-[#111114]" x-text="formatRp(monthlyTotal)"></span>
+                </div>
+                <div x-data="{ exportMenuOpen: false }" class="relative inline-block" @click.outside="exportMenuOpen = false">
+    <button
+        type="button"
+        @click="exportMenuOpen = !exportMenuOpen"
+        class="inline-flex h-[32px] cursor-pointer items-center gap-[6px] rounded-full bg-[#f2f2f5] px-[14px] font-display text-[11.5px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
+        :aria-expanded="exportMenuOpen"
+    >
+        <span class="inline-flex items-center gap-[7px]">
+                        <span>Export Riwayat</span>
+        </span>
+        <svg
+            class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
+            :class="exportMenuOpen && 'rotate-180 text-[#111114]'"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="exportMenuOpen"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+        class="noire-dropdown absolute left-0 origin-top-left sm:left-auto sm:right-0 sm:origin-top-right top-[calc(100%+6px)] z-40 w-[220px] max-w-[calc(100vw-2rem)] p-[6px]"
+    >
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportRiwayat(&#039;excel&#039;)"
+            class="flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export Excel</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Spreadsheet rapi (.xlsx)</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#ecfdf5] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#16a34a]">XLSX</span>
+        </button>
+
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportRiwayat(&#039;pdf&#039;)"
+            class="mt-[2px] flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export PDF</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Dokumen rapi siap cetak</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#fff1f2] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#e5484d]">PDF</span>
+        </button>
+    </div>
+</div>
+            </div>
+        </div>
+
+        
+        <div class="overflow-x-auto">
+            <table class="w-full min-w-[1140px] border-collapse text-left">
+                <thead>
+                    <tr class="border-b border-[#f1f1f5]">
+                        <th class="w-[150px] px-[12px] py-[10px] font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">INVOICE</th>
+                        <th class="w-[125px] px-[12px] py-[10px] font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">TANGGAL</th>
+                        <th class="w-[195px] px-[12px] py-[10px] font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">PEMBELI</th>
+                        <th class="w-[120px] px-[12px] py-[10px] font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">CHANNEL</th>
+                        <th class="w-[190px] px-[12px] py-[10px] font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">ITEM</th>
+                        <th class="w-[95px] px-[12px] py-[10px] font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">METODE</th>
+                        <th class="w-[130px] px-[12px] py-[10px] text-right font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">TOTAL</th>
+                        <th class="w-[135px] px-[12px] py-[10px] text-center font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">STATUS</th>
+                        <th class="w-[180px] px-[12px] py-[10px] text-right font-sans text-[10px] font-semibold uppercase tracking-[0.02em] text-[#8e8e98]">AKSI</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-[#f1f1f5]">
+                    <template x-for="trx in filteredTransactions" :key="trx.invoice">
+                        <tr
+                            class="transition-colors"
+                            :class="trx.status === 'dp' ? 'bg-[#fffdfd] hover:bg-[#fff7f7]' : (trx.status === 'void' ? 'opacity-60' : 'hover:bg-[#fafafc]')"
+                        >
+                            <td class="px-[12px] py-[15px] font-mono text-[11.5px] font-bold text-[#111114]" x-text="trx.invoice"></td>
+                            <td class="px-[12px] py-[15px] font-sans text-[11.5px] text-[#8e8e98]" x-text="trx.date"></td>
+                            <td class="px-[12px] py-[15px] font-display text-[12.5px] font-bold text-[#111114]" x-text="trx.buyer"></td>
+                            <td class="px-[12px] py-[15px]">
+                                <span class="inline-flex items-center rounded-full bg-[#f4f4f6] px-[10px] py-[3px] font-sans text-[10.5px] font-medium text-[#111114]" x-text="trx.channel"></span>
+                            </td>
+                            <td class="px-[12px] py-[15px] font-sans text-[11.5px] text-[#8e8e98]" x-text="trx.itemsSummary"></td>
+                            <td class="px-[12px] py-[15px] font-sans text-[11.5px] font-medium text-[#111114]" x-text="trx.method"></td>
+                            <td class="px-[12px] py-[15px] text-right font-mono text-[12.5px] font-bold text-[#111114]" x-text="formatRp(trx.total)"></td>
+                            <td class="px-[12px] py-[15px] text-center">
+                                <template x-if="trx.status === 'lunas'">
+                                    <span class="inline-flex items-center rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#16a34a]">
+                                        Lunas
+                                    </span>
+                                </template>
+                                <template x-if="trx.status === 'dp'">
+                                    <span class="inline-flex items-center rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#e5484d]">
+                                        DP Belum Lunas
+                                    </span>
+                                </template>
+                                <template x-if="trx.status === 'void'">
+                                    <span class="inline-flex items-center rounded-full border border-[#e5e5ec] bg-[#f4f4f6] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#8e8e98]">
+                                        Void
+                                    </span>
+                                </template>
+                            </td>
+                            <td class="px-[12px] py-[15px]">
+                                <div class="flex items-center justify-end gap-[6px]">
+                                    <template x-if="trx.status === 'dp'">
+                                        <button
+                                            type="button"
+                                            @click="markPaid(trx.invoice)"
+                                            class="cursor-pointer rounded-full bg-[#0e0e11] px-[11px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] text-white transition hover:opacity-90"
+                                        >
+                                            Lunasi
+                                        </button>
+                                    </template>
+
+                                    <button
+                                        type="button"
+                                        @click="openReceipt(trx)"
+                                        class="cursor-pointer rounded-full bg-[#f2f2f5] py-[5px] font-sans text-[11px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
+                                        :class="trx.status === 'dp' ? 'px-[9px]' : 'px-[12px]'"
+                                        x-text="trx.status === 'dp' ? 'Nota' : 'Cetak Nota'"
+                                    ></button>
+
+                                    <template x-if="trx.status !== 'void'">
+                                        <button
+                                            type="button"
+                                            @click="voidTransaction(trx.invoice)"
+                                            class="cursor-pointer rounded-full bg-[#fff5f5] px-[10px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] text-[#e5484d] transition hover:bg-[#feecec]"
+                                        >
+                                            Void
+                                        </button>
+                                    </template>
+                                </div>
+                            </td>
+                        </tr>
+                    </template>
+
+                    <template x-if="filteredTransactions.length === 0">
+                        <tr>
+                            <td colspan="9" class="py-12 text-center font-sans text-[12px] text-[#8e8e98]">
+                                Tidak ada transaksi pada filter ini.
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="receiptModalOpen && activeReceipt"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="receiptModalOpen = false"
+        @keydown.escape.window="receiptModalOpen = false"
+    >
+        <div
+            x-show="receiptModalOpen && activeReceipt"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[464px] overflow-y-auto rounded-[24px] bg-white p-5 shadow-[0px_24px_60px_rgba(14,14,17,0.22)] sm:p-[24px]"
+        >
+            
+            <div class="flex items-start justify-between gap-3">
+                <div>
+                    <h3 class="font-display text-[17px] font-bold leading-[22px] text-[#111114]">Preview Nota Penjualan</h3>
+                    <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Format Thermal 80mm / Digital WhatsApp Receipt</p>
+                </div>
+                <button
+                    type="button"
+                    @click="receiptModalOpen = false"
+                    class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                    aria-label="Tutup preview nota"
+                >&times;</button>
+            </div>
+
+            
+            <template x-if="activeReceipt">
+                <div class="mt-[16px] rounded-[18px] border border-[#0000000d] bg-white p-[20px]">
+                    <div class="flex flex-col items-center text-center">
+                        <img
+                            src="/images/noire-logo.png?v=1797412136"
+                            alt="NOIRE Parfum"
+                            class="h-8 w-auto object-contain"
+                        >
+                        <p class="mt-[8px] font-sans text-[10px] text-[#8e8e98]">
+                            Eau de Parfum &bull; Bogor &bull; WA +62 812-3456-7890
+                        </p>
+                    </div>
+
+                    <div class="mt-[14px] space-y-[6px] border-t border-dashed border-[#e5e5ec] pt-[12px] text-[11px]">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[#8e8e98]">No. Invoice</span>
+                            <span class="font-mono font-bold text-[#111114]" x-text="activeReceipt.invoice"></span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-[#8e8e98]">Tanggal</span>
+                            <span class="font-sans font-medium text-[#111114]" x-text="activeReceipt.fullDate"></span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-[#8e8e98]">Pembeli</span>
+                            <span class="font-sans font-medium text-[#111114]" x-text="`${activeReceipt.buyer} (${activeReceipt.channel})`"></span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-[#8e8e98]">Kasir</span>
+                            <span class="font-sans font-medium text-[#111114]">Ibu Caca (Owner)</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="mt-[12px] space-y-[10px] border-t border-dashed border-[#e5e5ec] pt-[12px]">
+                        <template x-for="(line, idx) in activeReceipt.lines" :key="idx">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <p class="font-display text-[12px] font-bold text-[#111114]" x-text="line.name"></p>
+                                    <p class="font-mono text-[10px] text-[#8e8e98]" x-text="`${line.qty} × ${formatRp(line.price)} • ${line.sku}`"></p>
+                                </div>
+                                <span class="shrink-0 font-mono text-[12px] font-bold text-[#111114]" x-text="formatRp(line.qty * line.price)"></span>
+                            </div>
+                        </template>
+                    </div>
+
+                    
+                    <div class="mt-[14px] border-t border-dashed border-[#e5e5ec] pt-[12px]">
+                        <div class="flex items-center justify-between text-[11px]">
+                            <span class="text-[#8e8e98]" x-text="`Subtotal (${activeReceipt.totalQty} botol) • Diskon ${formatRp(activeReceipt.discount || 0)}`"></span>
+                            <span class="font-mono font-bold text-[#111114]" x-text="formatRp(activeReceipt.subtotal || activeReceipt.total)"></span>
+                        </div>
+
+                        <div class="mt-[8px] flex items-center justify-between">
+                            <span class="font-display text-[13px] font-bold text-[#111114]">TOTAL BAYAR</span>
+                            <span class="font-mono text-[18px] font-bold text-[#111114]" x-text="formatRp(activeReceipt.total)"></span>
+                        </div>
+
+                        <div class="mt-[8px] flex items-center justify-between">
+                            <span class="font-sans text-[11px] text-[#8e8e98]" x-text="`Metode: ${activeReceipt.receiptMethod || activeReceipt.method}`"></span>
+
+                            <template x-if="activeReceipt.status === 'lunas'">
+                                <span class="rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[10px] py-[2px] font-mono text-[10px] font-bold text-[#16a34a]">
+                                    &#10003; LUNAS
+                                </span>
+                            </template>
+                            <template x-if="activeReceipt.status === 'dp'">
+                                <span class="rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[2px] font-mono text-[10px] font-bold text-[#e5484d]">
+                                    DP &bull; Sisa <span x-text="formatRp(activeReceipt.remaining || 0)"></span>
+                                </span>
+                            </template>
+                            <template x-if="activeReceipt.status === 'void'">
+                                <span class="rounded-full border border-[#e5e5ec] bg-[#f4f4f6] px-[10px] py-[2px] font-mono text-[10px] font-bold text-[#8e8e98]">
+                                    VOID
+                                </span>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+            </template>
+
+            
+            <div class="mt-[18px] flex items-center gap-[8px]">
+                <button
+                    type="button"
+                    @click="exportReceiptPdf()"
+                    class="cursor-pointer rounded-full bg-[#f2f2f5] px-[14px] py-[10px] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                >
+                    Unduh PDF
+                </button>
+                <button
+                    type="button"
+                    @click="notify('Nota digital dikirim ke WhatsApp ' + activeReceipt.buyer)"
+                    class="cursor-pointer rounded-full bg-[#16a34a] px-[14px] py-[10px] font-display text-[12px] font-semibold text-white transition hover:opacity-90"
+                >
+                    Kirim via WA
+                </button>
+                <button
+                    type="button"
+                    @click="notify('Mengirim nota ' + activeReceipt.invoice + ' ke Printer Thermal 80mm...')"
+                    class="flex-1 cursor-pointer rounded-full bg-[#0e0e11] px-[16px] py-[10px] font-display text-[12px] font-bold text-white transition hover:opacity-90"
+                >
+                    Cetak Thermal 80mm
+                </button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="newBuyerModalOpen"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="newBuyerModalOpen = false"
+        @keydown.escape.window="newBuyerModalOpen = false"
+    >
+        <div
+            x-show="newBuyerModalOpen"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="w-full max-w-sm rounded-[24px] bg-white p-6 shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+        >
+            <div class="flex items-center justify-between">
+                <h3 class="font-display text-[15px] font-bold text-[#111114]">Tambah Pembeli Cepat</h3>
+                <button
+                    type="button"
+                    @click="newBuyerModalOpen = false"
+                    class="flex size-7 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-sm text-[#111114]"
+                >&times;</button>
+            </div>
+
+            <div class="mt-4 space-y-3">
+                <div>
+                    <label class="mb-1 block text-[11px] font-medium text-[#8e8e98]">Nama Pembeli</label>
+                    <input
+                        type="text"
+                        x-model="newBuyerName"
+                        @keydown.enter="saveNewBuyer()"
+                        placeholder="Contoh: Clara Wijaya"
+                        class="h-[36px] w-full rounded-full bg-[#f4f4f6] px-4 text-[12px] text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/15"
+                    >
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button
+                        type="button"
+                        @click="newBuyerModalOpen = false"
+                        class="cursor-pointer rounded-full bg-[#f2f2f5] px-4 py-2 font-display text-xs font-semibold text-[#111114]"
+                    >
+                        Batal
+                    </button>
+                    <button
+                        type="button"
+                        @click="saveNewBuyer()"
+                        class="cursor-pointer rounded-full bg-[#0e0e11] px-4 py-2 font-display text-xs font-bold text-white"
+                    >
+                        Simpan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+
+        
+        <div
+            x-show="logoutModalOpen"
+            x-cloak
+            x-transition:enter="transition-opacity ease-out duration-[130ms]"
+            x-transition:enter-start="opacity-0"
+            x-transition:enter-end="opacity-100"
+            x-transition:leave="transition-opacity ease-in duration-[90ms]"
+            x-transition:leave-start="opacity-100"
+            x-transition:leave-end="opacity-0"
+            class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="logout-modal-title"
+            @click.self="logoutModalOpen = false"
+            @keydown.escape.window="logoutModalOpen = false"
+        >
+            <div
+                x-show="logoutModalOpen"
+                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+                x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+                class="w-full max-w-[380px] rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+            >
+                <div class="flex items-start justify-between gap-3">
+                    <div class="flex size-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#e5484d]">
+                        <svg class="size-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+                        </svg>
+                    </div>
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        aria-label="Tutup"
+                        class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                    >&times;</button>
+                </div>
+
+                <h3 id="logout-modal-title" class="mt-[14px] font-display text-[17px] font-bold leading-[22px] text-[#111114]">
+                    Keluar dari Noire Parfum?
+                </h3>
+                <p class="mt-[6px] font-sans text-[12px] leading-[18px] text-[#8e8e98]">
+                    Sesi akun <span class="font-semibold text-[#111114]">Ibu Caca (Owner)</span> akan diakhiri dan Anda akan diarahkan kembali ke halaman login.
+                </p>
+
+                <div class="mt-[20px] flex items-center justify-end gap-[8px]">
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <a
+                        href="/login"
+                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                    >
+                        Ya, Keluar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="noire-page-scripts">
+        <script>
+    function noirePos() {
+        return {
+            activeTab: 'pos',
+            openDropdown: null,
+            searchQuery: '',
+            categoryFilter: 'Semua',
+            selectedBuyer: 'Dinda Permata',
+            selectedChannel: 'Offline',
+            discountValue: 0,
+            discountType: 'rp',
+            paymentMethod: 'QRIS',
+            paymentStatus: 'lunas',
+            dpAmount: 0,
+            cart: [],
+
+            historySearch: '',
+            historyStatusFilter: 'semua',
+
+            receiptModalOpen: false,
+            activeReceipt: null,
+
+            newBuyerModalOpen: false,
+            newBuyerName: '',
+
+            toast: { show: false, message: '', timer: null },
+
+            buyers: [
+                'Dinda Permata',
+                'Nadia Kusuma (Reseller)',
+                'Raka Pratama',
+                'Siti Rahmawati',
+                'Budi Santoso',
+                'Pembeli Umum',
+            ],
+
+            products: [
+                { sku: 'NP-ODR-50', name: 'Oud Royale', size: '50 ml', category: 'Unisex', price: 245000, stock: 3, minStock: 8 },
+                { sku: 'NP-ODR-100', name: 'Oud Royale', size: '100 ml', category: 'Unisex', price: 385000, stock: 12, minStock: 5 },
+                { sku: 'NP-VLR-30', name: 'Velvet Rose', size: '30 ml', category: 'Women', price: 155000, stock: 18, minStock: 6 },
+                { sku: 'NP-VLR-50', name: 'Velvet Rose', size: '50 ml', category: 'Women', price: 225000, stock: 2, minStock: 7 },
+                { sku: 'NP-BGN-50', name: 'Bergamot Noir', size: '50 ml', category: 'Men', price: 215000, stock: 15, minStock: 6 },
+                { sku: 'NP-VNA-30', name: 'Vanilla Amber', size: '30 ml', category: 'Women', price: 145000, stock: 22, minStock: 6 },
+                { sku: 'NP-VNA-100', name: 'Vanilla Amber', size: '100 ml', category: 'Women', price: 325000, stock: 9, minStock: 5 },
+                { sku: 'NP-CDM-50', name: 'Cedar Mist', size: '50 ml', category: 'Men', price: 205000, stock: 4, minStock: 6 },
+                { sku: 'NP-WMK-30', name: 'White Musk', size: '30 ml', category: 'Unisex', price: 150000, stock: 19, minStock: 6 },
+                { sku: 'NP-SFR-50', name: 'Saffron Elixir', size: '50 ml', category: 'Unisex', price: 265000, stock: 11, minStock: 5 },
+            ],
+
+            transactions: [
+                {
+                    invoice: 'INV-261217-07',
+                    date: '17 Des • 10:22',
+                    fullDate: '17 Des 2026 • 10:22 WIB',
+                    buyer: 'Pembeli Marketplace',
+                    channel: 'TikTok Shop',
+                    itemsSummary: '2 pcs • Oud Royale, Musk',
+                    method: 'API Auto',
+                    subtotal: 645000,
+                    discount: 0,
+                    total: 645000,
+                    remaining: 0,
+                    totalQty: 2,
+                    status: 'lunas',
+                    lines: [
+                        { name: 'Oud Royale 100ml', sku: 'NP-ODR-100', qty: 1, price: 385000 },
+                        { name: 'White Musk 30ml', sku: 'NP-WMK-30', qty: 1, price: 260000 },
+                    ],
+                },
+                {
+                    invoice: 'INV-261216-06',
+                    date: '16 Des • 17:05',
+                    fullDate: '16 Des 2026 • 17:05 WIB',
+                    buyer: 'Raka Pratama',
+                    channel: 'Offline',
+                    itemsSummary: '4 pcs • Bergamot, Cedar',
+                    method: 'Transfer',
+                    subtotal: 860000,
+                    discount: 0,
+                    total: 860000,
+                    remaining: 430000,
+                    totalQty: 4,
+                    status: 'dp',
+                    lines: [
+                        { name: 'Bergamot Noir 50ml', sku: 'NP-BGN-50', qty: 2, price: 215000 },
+                        { name: 'Cedar Mist 50ml', sku: 'NP-CDM-50', qty: 2, price: 215000 },
+                    ],
+                },
+                {
+                    invoice: 'INV-261215-05',
+                    date: '15 Des • 11:40',
+                    fullDate: '15 Des 2026 • 11:40 WIB',
+                    buyer: 'Siti Rahmawati',
+                    channel: 'WhatsApp',
+                    itemsSummary: '2 pcs • White Musk 30ml',
+                    method: 'QRIS',
+                    subtotal: 300000,
+                    discount: 0,
+                    total: 300000,
+                    remaining: 0,
+                    totalQty: 2,
+                    status: 'lunas',
+                    lines: [
+                        { name: 'White Musk 30ml', sku: 'NP-WMK-30', qty: 2, price: 150000 },
+                    ],
+                },
+                {
+                    invoice: 'INV-261214-04',
+                    date: '14 Des • 16:18',
+                    fullDate: '14 Des 2026 • 16:18 WIB',
+                    buyer: 'Nadia Kusuma',
+                    channel: 'WhatsApp',
+                    itemsSummary: '5 pcs • Saffron, Oud 50ml',
+                    method: 'Transfer',
+                    subtotal: 1240000,
+                    discount: 0,
+                    total: 1240000,
+                    remaining: 620000,
+                    totalQty: 5,
+                    status: 'dp',
+                    lines: [
+                        { name: 'Saffron Elixir 50ml', sku: 'NP-SFR-50', qty: 2, price: 265000 },
+                        { name: 'Oud Royale 50ml', sku: 'NP-ODR-50', qty: 3, price: 236667 },
+                    ],
+                },
+                {
+                    invoice: 'INV-261213-03',
+                    date: '13 Des • 13:50',
+                    fullDate: '13 Des 2026 • 13:50 WIB',
+                    buyer: 'Budi Santoso',
+                    channel: 'Offline',
+                    itemsSummary: '3 pcs • Vanilla 100ml, Rose',
+                    method: 'QRIS',
+                    subtotal: 815000,
+                    discount: 0,
+                    total: 815000,
+                    remaining: 0,
+                    totalQty: 3,
+                    status: 'lunas',
+                    lines: [
+                        { name: 'Vanilla Amber 100ml', sku: 'NP-VNA-100', qty: 2, price: 325000 },
+                        { name: 'Velvet Rose 30ml', sku: 'NP-VLR-30', qty: 1, price: 165000 },
+                    ],
+                },
+                {
+                    invoice: 'INV-261212-02',
+                    date: '12 Des • 19:10',
+                    fullDate: '12 Des 2026 • 19:10 WIB',
+                    buyer: 'Dinda Permata',
+                    channel: 'Offline',
+                    itemsSummary: '3 pcs • Velvet Rose 50ml',
+                    method: 'QRIS',
+                    receiptMethod: 'QRIS Instant',
+                    subtotal: 545000,
+                    discount: 0,
+                    total: 545000,
+                    remaining: 0,
+                    totalQty: 3,
+                    status: 'lunas',
+                    lines: [
+                        { name: 'Velvet Rose 50ml', sku: 'NP-VLR-50', qty: 1, price: 225000 },
+                        { name: 'Velvet Rose 30ml', sku: 'NP-VLR-30', qty: 1, price: 155000 },
+                        { name: 'White Musk 30ml', sku: 'NP-WMK-30', qty: 1, price: 165000 },
+                    ],
+                },
+                {
+                    invoice: 'INV-261211-01',
+                    date: '11 Des • 10:35',
+                    fullDate: '11 Des 2026 • 10:35 WIB',
+                    buyer: 'Dinda Permata',
+                    channel: 'Offline',
+                    itemsSummary: '1 pcs • Oud Royale 100ml',
+                    method: 'Cash',
+                    subtotal: 385000,
+                    discount: 0,
+                    total: 385000,
+                    remaining: 0,
+                    totalQty: 1,
+                    status: 'lunas',
+                    lines: [
+                        { name: 'Oud Royale 100ml', sku: 'NP-ODR-100', qty: 1, price: 385000 },
+                    ],
+                },
+            ],
+
+            get filteredProducts() {
+                const q = this.searchQuery.trim().toLowerCase();
+                return this.products.filter((p) => {
+                    if (this.categoryFilter !== 'Semua' && p.category !== this.categoryFilter) return false;
+                    if (!q) return true;
+                    return p.name.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+                });
+            },
+
+            get totalBotol() {
+                return this.cart.reduce((sum, item) => sum + item.qty, 0);
+            },
+
+            get subtotal() {
+                return this.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            },
+
+            get discountNominal() {
+                const val = Number(this.discountValue) || 0;
+                if (val <= 0) return 0;
+                if (this.discountType === 'pct') {
+                    return Math.min(this.subtotal, Math.round((this.subtotal * val) / 100));
+                }
+                return Math.min(this.subtotal, val);
+            },
+
+            get grandTotal() {
+                return Math.max(0, this.subtotal - this.discountNominal);
+            },
+
+            get safeDpAmount() {
+                const val = Number(this.dpAmount) || 0;
+                return Math.max(0, Math.min(this.grandTotal, val));
+            },
+
+            get remainingBill() {
+                return Math.max(0, this.grandTotal - this.safeDpAmount);
+            },
+
+            get subtotalSummaryLabel() {
+                if (this.cart.length === 0) return 'Subtotal';
+                const disc = this.discountNominal > 0 ? ` • Diskon -${this.formatRp(this.discountNominal)}` : '';
+                return `Subtotal (${this.totalBotol} pcs)${disc}`;
+            },
+
+            get filteredTransactions() {
+                const q = this.historySearch.trim().toLowerCase();
+                return this.transactions.filter((t) => {
+                    if (this.historyStatusFilter !== 'semua' && t.status !== this.historyStatusFilter) return false;
+                    if (!q) return true;
+                    return t.invoice.toLowerCase().includes(q) || t.buyer.toLowerCase().includes(q) || t.itemsSummary.toLowerCase().includes(q);
+                });
+            },
+
+            get monthlyTotal() {
+                return this.transactions
+                    .filter((t) => t.status !== 'void')
+                    .reduce((sum, t) => sum + t.total, 0);
+            },
+
+            countByStatus(status) {
+                return this.transactions.filter((t) => t.status === status).length;
+            },
+
+            cartQty(sku) {
+                const found = this.cart.find((i) => i.sku === sku);
+                return found ? found.qty : 0;
+            },
+
+            addToCart(product) {
+                const existing = this.cart.find((i) => i.sku === product.sku);
+                if (existing) {
+                    if (existing.qty >= product.stock) {
+                        this.notify(`Stok ${product.name} ${product.size} maksimal ${product.stock} pcs`);
+                        return;
+                    }
+                    existing.qty += 1;
+                } else {
+                    this.cart.push({
+                        sku: product.sku,
+                        name: product.name,
+                        size: product.size,
+                        price: product.price,
+                        maxStock: product.stock,
+                        qty: 1,
+                    });
+                }
+                if (this.paymentStatus === 'dp' && (!this.dpAmount || this.dpAmount === 0)) {
+                    this.dpAmount = Math.round(this.grandTotal / 2);
+                }
+            },
+
+            incrementQty(sku) {
+                const item = this.cart.find((i) => i.sku === sku);
+                if (!item) return;
+                if (item.qty >= item.maxStock) {
+                    this.notify(`Stok tersedia hanya ${item.maxStock} pcs`);
+                    return;
+                }
+                item.qty += 1;
+            },
+
+            decrementQty(sku) {
+                const item = this.cart.find((i) => i.sku === sku);
+                if (!item) return;
+                if (item.qty <= 1) {
+                    this.removeFromCart(sku);
+                } else {
+                    item.qty -= 1;
+                }
+            },
+
+            removeFromCart(sku) {
+                this.cart = this.cart.filter((i) => i.sku !== sku);
+            },
+
+            resetCart() {
+                this.cart = [];
+                this.discountValue = 0;
+                this.dpAmount = 0;
+                this.paymentStatus = 'lunas';
+            },
+
+            submitTransaction() {
+                if (this.cart.length === 0) {
+                    this.notify('Tambahkan minimal 1 produk ke keranjang terlebih dahulu');
+                    return;
+                }
+
+                if (this.paymentStatus === 'dp' && this.safeDpAmount <= 0) {
+                    this.notify('Masukkan nominal DP yang diterima terlebih dahulu');
+                    return;
+                }
+
+                const nextNum = String(this.transactions.length + 1).padStart(2, '0');
+                const invoice = `INV-261217-${nextNum}`;
+                const now = new Date();
+                const hh = String(now.getHours()).padStart(2, '0');
+                const mm = String(now.getMinutes()).padStart(2, '0');
+
+                const namesSummary = this.cart.map((i) => i.name).slice(0, 2).join(', ');
+                const newTrx = {
+                    invoice,
+                    date: `17 Des • ${hh}:${mm}`,
+                    fullDate: `17 Des 2026 • ${hh}:${mm} WIB`,
+                    buyer: this.selectedBuyer.replace(' (Reseller)', ''),
+                    channel: this.selectedChannel,
+                    itemsSummary: `${this.totalBotol} pcs • ${namesSummary}`,
+                    method: this.paymentMethod,
+                    subtotal: this.subtotal,
+                    discount: this.discountNominal,
+                    total: this.grandTotal,
+                    remaining: this.paymentStatus === 'dp' ? this.remainingBill : 0,
+                    totalQty: this.totalBotol,
+                    status: this.paymentStatus,
+                    lines: this.cart.map((i) => ({
+                        name: `${i.name} ${i.size.replace(' ', '')}`,
+                        sku: i.sku,
+                        qty: i.qty,
+                        price: i.price,
+                    })),
+                };
+
+                // Deduct local preview stock
+                this.cart.forEach((item) => {
+                    const p = this.products.find((prod) => prod.sku === item.sku);
+                    if (p) p.stock = Math.max(0, p.stock - item.qty);
+                });
+
+                this.transactions.unshift(newTrx);
+                this.activeReceipt = newTrx;
+                this.receiptModalOpen = true;
+                this.resetCart();
+                this.notify(`Transaksi ${invoice} berhasil disimpan`);
+            },
+
+            openReceipt(trx) {
+                this.activeReceipt = trx;
+                this.receiptModalOpen = true;
+            },
+
+            markPaid(invoice) {
+                const trx = this.transactions.find((t) => t.invoice === invoice);
+                if (!trx) return;
+                trx.status = 'lunas';
+                trx.remaining = 0;
+                this.notify(`Tagihan ${invoice} berhasil dilunasi`);
+            },
+
+            voidTransaction(invoice) {
+                const trx = this.transactions.find((t) => t.invoice === invoice);
+                if (!trx) return;
+                trx.status = 'void';
+                this.notify(`Transaksi ${invoice} di-void dan stok dikembalikan`);
+            },
+
+            saveNewBuyer() {
+                const name = this.newBuyerName.trim();
+                if (!name) return;
+                if (!this.buyers.includes(name)) {
+                    this.buyers.unshift(name);
+                }
+                this.selectedBuyer = name;
+                this.newBuyerName = '';
+                this.newBuyerModalOpen = false;
+                this.notify(`Pembeli "${name}" ditambahkan`);
+            },
+
+            formatRp(amount) {
+                const n = Math.round(Number(amount) || 0);
+                return 'Rp ' + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+            },
+
+            exportRiwayat(format) {
+                const list = this.filteredTransactions;
+                const file = window.noireExport.run(format, {
+                    filename: 'noire-riwayat-penjualan',
+                    title: 'Laporan Riwayat Penjualan',
+                    subtitle: `Filter Status: ${this.historyStatusFilter.toUpperCase()} (${list.length} transaksi)`,
+                    summary: [
+                        { label: 'Jumlah Transaksi', value: `${list.length} transaksi` },
+                        { label: 'Total Bulan Ini', value: this.formatRp(this.monthlyTotal) },
+                    ],
+                    headers: ['Invoice', 'Tanggal', 'Pembeli', 'Channel', 'Metode', 'Total', 'Status'],
+                    rows: list.map((t) => [
+                        t.invoice,
+                        t.date,
+                        t.buyer,
+                        t.channel,
+                        t.method,
+                        this.formatRp(t.total),
+                        t.status === 'dp' ? `DP (Sisa ${this.formatRp(t.remaining)})` : t.status.toUpperCase(),
+                    ]),
+                });
+                this.notify(`Berhasil mengunduh ${file}`);
+            },
+
+            exportReceiptPdf() {
+                if (!this.activeReceipt) return;
+                const r = this.activeReceipt;
+                const items = (r.items || []).map((i) => [
+                    i.name,
+                    `${i.qty} pcs`,
+                    this.formatRp(i.price),
+                    this.formatRp(i.qty * i.price),
+                ]);
+                const file = window.noireExport.toPdf({
+                    filename: `nota-${r.invoice.toLowerCase()}`,
+                    title: `Nota Penjualan ${r.invoice}`,
+                    subtitle: `${r.buyer} - ${r.date}`,
+                    summary: [
+                        { label: 'Pembeli', value: r.buyer },
+                        { label: 'Metode', value: r.receiptMethod || r.method },
+                        { label: 'Total', value: this.formatRp(r.total) },
+                        { label: 'Status', value: r.status === 'dp' ? `DP (Sisa ${this.formatRp(r.remaining)})` : r.status.toUpperCase() },
+                    ],
+                    headers: ['Item Parfum', 'Qty', 'Harga Satuan', 'Subtotal'],
+                    rows: items.length ? items : [[r.itemSummary || 'Paket Parfum Noire', '1', this.formatRp(r.total), this.formatRp(r.total)]],
+                });
+                this.notify(`Nota PDF ${file} berhasil diunduh`);
+            },
+
+            notify(message) {
+                this.toast.message = message;
+                this.toast.show = true;
+                clearTimeout(this.toast.timer);
+                this.toast.timer = setTimeout(() => {
+                    this.toast.show = false;
+                }, 2800);
+            },
+        };
+    }
+</script>
+    </div>
+</body>
+</html>

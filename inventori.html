@@ -1,0 +1,2327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+
+    <title>Inventori — Noire Parfum</title>
+
+    <style>
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-C38fXH4l.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-CyCys3Eg.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-Cerq10X2.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-BL9OpVg8.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-LgqL8muc.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-CiBQ2DWP.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-Yt3aPRUw.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-BLAVimhd.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-plus-jakarta-sans {
+  font-family: var(--font-plus-jakarta-sans);
+}
+</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+<body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
+    
+    <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
+        <header class="noire-header sticky top-3 z-30 flex h-[56px] items-center justify-between px-3.5 sm:top-5 sm:h-[64px] sm:px-[16px]">
+            
+            <a href="/dashboard" data-noire-pjax class="flex shrink-0 items-center pl-1 sm:pl-[4px]">
+                <img
+                    src="/images/noire-logo.png?v=1797412136"
+                    alt="NOIRE Parfum"
+                    class="h-8 w-auto object-contain"
+                >
+            </a>
+
+            
+                        <nav
+                id="noire-main-nav"
+                class="relative hidden h-[44px] items-center gap-[2px] rounded-full bg-[#f4f4f6] p-[4px] lg:flex"
+                aria-label="Navigasi Utama"
+                data-current-nav="2"
+            >
+                <span id="noire-nav-pill" class="noire-nav-pill" style="opacity: 0;" aria-hidden="true"></span>
+                                                        <a
+                        href="/dashboard"
+                        data-noire-nav
+                        data-nav-index="0"
+                        data-nav-path="/dashboard"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Dashboard
+                    </a>
+                                                        <a
+                        href="/penjualan"
+                        data-noire-nav
+                        data-nav-index="1"
+                        data-nav-path="/penjualan"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Penjualan
+                    </a>
+                                                        <a
+                        href="/inventori"
+                        data-noire-nav
+                        data-nav-index="2"
+                        data-nav-path="/inventori"
+                         aria-current="page"                         class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-white"
+                    >
+                        Inventori
+                    </a>
+                                                        <a
+                        href="/marketplace"
+                        data-noire-nav
+                        data-nav-index="3"
+                        data-nav-path="/marketplace"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Marketplace
+                    </a>
+                                                        <a
+                        href="/pembeli"
+                        data-noire-nav
+                        data-nav-index="4"
+                        data-nav-path="/pembeli"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Pembeli
+                    </a>
+                            </nav>
+            <script>
+                (function () {
+                    var nav = document.getElementById('noire-main-nav');
+                    var pill = document.getElementById('noire-nav-pill');
+                    if (!nav || !pill) return;
+                    var active = nav.querySelector('a[aria-current="page"]');
+                    if (active && active.offsetWidth > 0) {
+                        pill.style.width = active.offsetWidth + 'px';
+                        pill.style.height = active.offsetHeight + 'px';
+                        pill.style.transform = 'translate3d(' + active.offsetLeft + 'px,' + active.offsetTop + 'px,0)';
+                        pill.style.opacity = '1';
+                    }
+                })();
+            </script>
+
+            
+            <div class="relative flex items-center gap-2">
+                <button
+                    type="button"
+                    @click="profileMenuOpen = !profileMenuOpen"
+                    @click.outside="profileMenuOpen = false"
+                    class="hidden h-[44px] cursor-pointer items-center gap-[10px] rounded-full bg-[#f4f4f6] py-[6px] pl-[6px] pr-[12px] transition-colors hover:bg-[#ececf0] sm:flex"
+                >
+                    <span class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white">
+                        IC
+                    </span>
+                    <span class="flex flex-col items-start text-left">
+                        <span class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Ibu Caca</span>
+                        <span class="font-sans text-[10px] font-medium leading-[12.5px] text-[#8e8e98]">Owner</span>
+                    </span>
+                    <span class="pl-[2px]">
+                        <img
+                            src="/images/icons/dashboard/chevron-down-profile.svg"
+                            alt=""
+                            class="block size-[14px] shrink-0 transition-transform duration-150"
+                            :class="profileMenuOpen && 'rotate-180'"
+                        >
+                    </span>
+                </button>
+
+                
+                <div
+                    x-show="profileMenuOpen"
+                    x-cloak
+                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                    x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                    x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                    x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                    class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
+                >
+                    <a
+                        href="/bot-sistem"
+                        data-noire-pjax
+                        @click="profileMenuOpen = false"
+                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                    >
+                        <span>Bot &amp; Pengaturan</span>
+                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                    </a>
+                    <button
+                        type="button"
+                        @click="profileMenuOpen = false; logoutModalOpen = true"
+                        class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
+                    >
+                        Keluar
+                    </button>
+                </div>
+
+                <button
+                    type="button"
+                    @click="mobileMenuOpen = !mobileMenuOpen"
+                    class="flex size-9 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[#111114] transition hover:bg-[#ececf0] sm:size-10 lg:hidden"
+                    aria-label="Buka menu navigasi"
+                >
+                    <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        
+        <nav
+            x-show="mobileMenuOpen"
+            x-cloak
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[130ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.98] -translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[90ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.98] -translate-y-1"
+            class="noire-card mt-2.5 flex origin-top flex-col gap-1 p-2.5 shadow-[0px_14px_34px_rgba(15,15,20,0.10)] lg:hidden"
+            aria-label="Navigasi Mobile"
+        >
+            
+            <div class="mb-1 flex items-center gap-2.5 rounded-2xl bg-[#f7f7f9] px-3 py-2.5 sm:hidden">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[11px] font-bold text-white">
+                    IC
+                </span>
+                <div class="min-w-0">
+                    <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]">Ibu Caca</p>
+                    <p class="font-sans text-[10.5px] font-medium leading-[14px] text-[#8e8e98]">Owner &bull; Noire Parfum</p>
+                </div>
+            </div>
+                                            <a
+                    href="/dashboard"
+                    data-noire-mobile-nav
+                    data-nav-path="/dashboard"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Dashboard
+                </a>
+                                            <a
+                    href="/penjualan"
+                    data-noire-mobile-nav
+                    data-nav-path="/penjualan"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Penjualan
+                </a>
+                                            <a
+                    href="/inventori"
+                    data-noire-mobile-nav
+                    data-nav-path="/inventori"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors bg-[#0e0e11] text-white"
+                >
+                    Inventori
+                </a>
+                                            <a
+                    href="/marketplace"
+                    data-noire-mobile-nav
+                    data-nav-path="/marketplace"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Marketplace
+                </a>
+                                            <a
+                    href="/pembeli"
+                    data-noire-mobile-nav
+                    data-nav-path="/pembeli"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Pembeli
+                </a>
+                        <div class="my-1 border-t border-[#0000000a]"></div>
+            <a
+                href="/bot-sistem"
+                data-noire-mobile-nav
+                data-nav-path="/bot-sistem"
+                @click="mobileMenuOpen = false"
+                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+            >
+                <span>Bot &amp; Pengaturan</span>
+                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+            </a>
+            <button
+                type="button"
+                @click="mobileMenuOpen = false; logoutModalOpen = true"
+                class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
+            >
+                Keluar
+            </button>
+        </nav>
+
+        
+        <main id="noire-main-content" class="noire-enter-fade mt-[14px] sm:mt-[20px]">
+            <div x-data="noireInventory()" class="relative">
+    
+    <div
+        x-show="toast.show"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[140ms] will-change-transform"
+        x-transition:enter-start="opacity-0 translate-y-2 scale-[0.97]"
+        x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+        x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+        x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+        x-transition:leave-end="opacity-0 translate-y-1.5 scale-[0.97]"
+        class="fixed bottom-4 left-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-[#0e0e11] px-4 py-2.5 text-white shadow-[0px_8px_24px_rgba(14,14,17,0.22)] sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-md sm:rounded-full"
+    >
+        <span class="size-2 shrink-0 rounded-full bg-[#16a34a]"></span>
+        <span class="font-display text-xs font-semibold" x-text="toast.message"></span>
+    </div>
+
+    
+    <div class="flex items-center justify-between gap-3">
+        <div class="max-w-full overflow-x-auto no-scrollbar rounded-full">
+            <div
+                x-sliding-pill="activeTab"
+                class="inline-flex items-center gap-[2px] whitespace-nowrap rounded-full border border-[#0000000a] bg-white p-[4px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+            >
+                <button
+                    type="button"
+                    data-pill-key="master"
+                    @click="activeTab = 'master'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'master' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Master Produk
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="restock"
+                    @click="activeTab = 'restock'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'restock' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Barang Masuk (Restock)
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="kartu-stok"
+                    @click="activeTab = 'kartu-stok'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'kartu-stok' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Penyesuaian &amp; Kartu Stok
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="audit"
+                    @click="activeTab = 'audit'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'audit' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                    x-text="`Audit Log (${auditLogs.length})`"
+                ></button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'master'"
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+    >
+        
+        <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+            <div class="flex w-full flex-col gap-[8px] sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
+                <div class="relative w-full sm:w-[230px]">
+                    <svg class="pointer-events-none absolute left-[14px] top-1/2 size-[14px] -translate-y-1/2 text-[#8e8e98]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+                    </svg>
+                    <input
+                        type="text"
+                        x-model="searchQuery"
+                        placeholder="Cari aroma atau SKU..."
+                        class="h-[38px] w-full rounded-full bg-[#f4f4f6] pl-[36px] pr-[34px] font-sans text-[13px] text-[#111114] placeholder:text-[#9ca3af] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10 sm:h-[34px] sm:text-[12px]"
+                    >
+                    <button
+                        x-show="searchQuery.length > 0"
+                        x-cloak
+                        type="button"
+                        @click="searchQuery = ''"
+                        aria-label="Hapus pencarian"
+                        class="absolute right-[10px] top-1/2 flex size-[20px] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#e5e5ec] text-[12px] text-[#111114] hover:bg-[#d6d6e0]"
+                    >&times;</button>
+                </div>
+
+                
+                <div class="relative w-full sm:w-auto" @click.outside="openDropdown === 'masterCat' && (openDropdown = null)">
+                    <button
+                        type="button"
+                        @click="openDropdown = openDropdown === 'masterCat' ? null : 'masterCat'"
+                        class="flex h-[38px] w-full cursor-pointer items-center justify-between gap-3 rounded-full bg-[#f4f4f6] pl-[16px] pr-[14px] font-sans text-[12.5px] font-semibold text-[#111114] transition hover:bg-[#ececf0] sm:h-[34px] sm:w-auto sm:min-w-[140px] sm:text-[12px]"
+                    >
+                        <span x-text="categoryFilter === 'Semua' ? 'Semua Kategori' : categoryFilter"></span>
+                        <img
+                            src="/images/icons/dashboard/chevron-down-sm.svg"
+                            alt=""
+                            class="block h-[6px] w-[10px] shrink-0 transition-transform"
+                            :class="openDropdown === 'masterCat' && 'rotate-180'"
+                        >
+                    </button>
+                    <div
+                        x-show="openDropdown === 'masterCat'"
+                        x-cloak
+                        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                        class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 origin-top p-1.5 sm:right-auto sm:w-48 sm:origin-top-left"
+                    >
+                        <template x-for="cat in ['Semua', 'Unisex', 'Men', 'Women']" :key="cat">
+                            <button
+                                type="button"
+                                @click="categoryFilter = cat; openDropdown = null"
+                                class="flex w-full cursor-pointer items-center rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                :class="categoryFilter === cat ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                x-text="cat === 'Semua' ? 'Semua Kategori' : cat"
+                            ></button>
+                        </template>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-[8px]">
+                <button
+                    type="button"
+                    @click="csvModalOpen = true"
+                    class="cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] py-[8px] font-display text-[12px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                >
+                    Import CSV Produk
+                </button>
+                <button
+                    type="button"
+                    @click="openAddModal()"
+                    class="cursor-pointer rounded-full bg-[#0e0e11] px-[16px] py-[8px] font-display text-[12px] font-semibold leading-[16px] text-white transition hover:opacity-90"
+                >
+                    + Tambah Produk
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="mt-[16px] overflow-x-auto">
+            <table class="w-full min-w-[780px] border-collapse text-left">
+                <thead>
+                    <tr class="border-b border-[#0000000d]">
+                        <th class="w-[16%] px-[12px] py-[10px] font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">SKU</th>
+                        <th class="w-[22%] px-[12px] py-[10px] font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">VARIAN</th>
+                        <th class="w-[12%] px-[12px] py-[10px] font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">KATEGORI</th>
+                        <th class="w-[14%] px-[12px] py-[10px] text-right font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">HARGA JUAL</th>
+                        <th class="w-[14%] px-[12px] py-[10px] text-right font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">HPP AVG</th>
+                        <th class="w-[12%] px-[12px] py-[10px] text-center font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">STOK</th>
+                        <th class="w-[10%] px-[12px] py-[10px] text-right font-sans text-[11px] font-bold uppercase leading-[16.5px] text-[#8e8e98]">AKSI</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-[#0000000a]">
+                    <template x-for="prod in filteredProducts" :key="prod.sku">
+                        <tr class="h-[49px] transition-colors hover:bg-[#f4f4f680]">
+                            <td class="px-[12px] py-[12px] font-mono text-[12px] font-semibold leading-[16px] text-[#8e8e98]" x-text="prod.sku"></td>
+                            <td class="px-[12px] py-[12px] font-display text-[12px] leading-[16px]">
+                                <span class="font-bold text-[#111114]" x-text="prod.name"></span>
+                                <span class="ml-1 font-normal text-[#8e8e98]" x-text="prod.ml + 'ml'"></span>
+                            </td>
+                            <td class="px-[12px] py-[12px] font-sans text-[12px] font-normal leading-[16px] text-[#8e8e98]" x-text="prod.category"></td>
+                            <td class="px-[12px] py-[12px] text-right font-mono text-[12px] font-bold leading-[16px] text-[#111114]" x-text="formatRp(prod.price)"></td>
+                            <td class="px-[12px] py-[12px] text-right font-mono text-[12px] font-normal leading-[16px] text-[#8e8e98]" x-text="formatRp(prod.hpp)"></td>
+                            <td class="px-[12px] py-[12px] text-center font-mono leading-[16px]">
+                                <span
+                                    class="text-[12px] font-bold"
+                                    :class="prod.stock < prod.minStock ? 'text-[#e5484d]' : 'text-[#16a34a]'"
+                                    x-text="prod.stock"
+                                ></span>
+                                <span class="ml-0.5 text-[10px] font-normal text-[#8e8e98]" x-text="`/min ${prod.minStock}`"></span>
+                            </td>
+                            <td class="px-[12px] py-[12px] text-right">
+                                <button
+                                    type="button"
+                                    @click="openEditModal(prod)"
+                                    class="inline-flex h-[24px] cursor-pointer items-center justify-center rounded-full bg-[#f2f2f5] px-[12px] font-sans text-[11px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
+                                >
+                                    Edit
+                                </button>
+                            </td>
+                        </tr>
+                    </template>
+
+                    <template x-if="filteredProducts.length === 0">
+                        <tr>
+                            <td colspan="7" class="py-12 text-center font-sans text-[12px] text-[#8e8e98]">
+                                Tidak ada SKU yang cocok dengan filter pencarian.
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'restock'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] grid grid-cols-1 items-start gap-[16px] xl:grid-cols-12"
+    >
+        
+        <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-5">
+            <h2 class="font-display text-[16px] font-bold leading-[22px] text-[#111114]">Catat Barang Masuk (Restock)</h2>
+            <p class="mt-[3px] font-sans text-[11.5px] text-[#8e8e98]">Otomatis menambah stok, menghitung ulang HPP Avg &amp; push ke Marketplace</p>
+
+            <div class="mt-[18px] space-y-[14px]">
+                
+                <div>
+                    <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Pilih Varian SKU <span class="text-[#e5484d]">*</span></label>
+                    <div class="relative" @click.outside="openDropdown === 'restockSku' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'restockSku' ? null : 'restockSku'"
+                            class="flex h-[42px] w-full cursor-pointer items-center justify-between gap-2 rounded-[16px] border-[1.5px] border-[#0e0e11] bg-white px-[14px] text-left"
+                        >
+                            <span class="truncate font-sans text-[12.5px] font-semibold text-[#111114]" x-text="`${restockProduct.sku} — ${restockProduct.name} ${restockProduct.ml}ml`"></span>
+                            <span
+                                class="shrink-0 rounded-full border px-[9px] py-[2px] font-mono text-[10px] font-bold"
+                                :class="restockProduct.stock < restockProduct.minStock ? 'border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]' : 'border-[#bbf7d0] bg-[#f0fdf4] text-[#16a34a]'"
+                                x-text="`Sisa ${restockProduct.stock} / min ${restockProduct.minStock}`"
+                            ></span>
+                        </button>
+                        <div
+                            x-show="openDropdown === 'restockSku'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 max-h-60 origin-top overflow-y-auto p-1.5"
+                        >
+                            <template x-for="p in products" :key="p.sku">
+                                <button
+                                    type="button"
+                                    @click="selectRestockSku(p.sku); openDropdown = null"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left text-[12px] transition"
+                                    :class="restockForm.sku === p.sku ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                >
+                                    <span x-text="`${p.sku} — ${p.name} ${p.ml}ml`"></span>
+                                    <span class="font-mono text-[10.5px] opacity-80" x-text="`${p.stock} pcs`"></span>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div>
+                    <div class="mb-[6px] flex items-center justify-between">
+                        <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Supplier / Atelier <span class="text-[#e5484d]">*</span></label>
+                        <span class="font-sans text-[10.5px] text-[#8e8e98]">Pemasok utama</span>
+                    </div>
+                    <input
+                        type="text"
+                        x-model="restockForm.supplier"
+                        class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-sans text-[12px] font-medium text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                    >
+                </div>
+
+                
+                <div class="grid grid-cols-1 gap-[10px] sm:grid-cols-2">
+                    <div>
+                        <div class="mb-[6px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Jumlah Masuk <span class="text-[#e5484d]">*</span></label>
+                            <span class="font-sans text-[10px] font-semibold text-[#16a34a]" x-text="`Saran AI: min ${restockSuggestedQty}`"></span>
+                        </div>
+                        <div class="relative flex items-center">
+                            <input
+                                type="number"
+                                min="1"
+                                x-model.number="restockForm.qty"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[14px] pr-[42px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                            >
+                            <span class="pointer-events-none absolute right-[14px] font-sans text-[11px] text-[#8e8e98]">pcs</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Harga Beli / Unit <span class="text-[#e5484d]">*</span></label>
+                        <div class="relative flex items-center">
+                            <span class="pointer-events-none absolute left-[14px] font-sans text-[11.5px] text-[#8e8e98]">Rp</span>
+                            <input
+                                type="number"
+                                min="0"
+                                step="1000"
+                                x-model.number="restockForm.buyPrice"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[36px] pr-[14px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="rounded-[16px] border border-[#0000000a] bg-[#f7f7f9] p-[14px]">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="font-display text-[11.5px] font-bold text-[#111114]">Kalkulasi HPP Avg Otomatis</span>
+                        <span class="rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[9px] py-[2px] font-sans text-[10px] font-semibold text-[#16a34a]" x-text="`Stok Baru: ${restockNewStock} pcs (Aman)`"></span>
+                    </div>
+                    <div class="mt-[10px] space-y-[6px] text-[11px]">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[#8e8e98]" x-text="`HPP Lama: ${formatRp(restockProduct.hpp)} → HPP Baru:`"></span>
+                            <span class="font-mono text-[12px] font-bold text-[#111114]" x-text="formatRp(restockNewHpp)"></span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-[#8e8e98]" x-text="`Total Nilai Pembelian (${Number(restockForm.qty) || 0} pcs):`"></span>
+                            <span class="font-mono text-[12px] font-bold text-[#111114]" x-text="formatRp(restockTotalCost)"></span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div>
+                    <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">No. PO / Batch &amp; Catatan</label>
+                    <input
+                        type="text"
+                        x-model="restockForm.note"
+                        class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-sans text-[12px] text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                    >
+                </div>
+
+                
+                <button
+                    type="button"
+                    @click="submitRestock()"
+                    class="flex h-[42px] w-full cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12.5px] font-bold text-white transition hover:opacity-90"
+                >
+                    Simpan Barang Masuk &amp; Push Stok
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col gap-[16px] xl:col-span-7">
+            
+            <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="font-display text-[14px] font-bold text-[#111114]" x-text="`Prioritas Restock Segera (${lowStockProducts.length} SKU)`"></h3>
+                    <span class="font-sans text-[11px] text-[#8e8e98]">Klik kartu untuk isi form cepat</span>
+                </div>
+
+                <div class="mt-[12px] grid grid-cols-1 gap-[10px] sm:grid-cols-3">
+                    <template x-for="item in lowStockProducts" :key="'prio-'+item.sku">
+                        <button
+                            type="button"
+                            @click="selectRestockSku(item.sku)"
+                            class="flex cursor-pointer flex-col justify-between gap-2 rounded-[16px] p-[14px] text-left transition"
+                            :class="restockForm.sku === item.sku
+                                ? 'border-[1.5px] border-[#e5484d] bg-[#fff9f9]'
+                                : 'border border-[#00000008] bg-[#f7f7f9] hover:bg-[#f1f1f5]'"
+                        >
+                            <div class="flex items-center justify-between gap-1">
+                                <span class="font-mono text-[10px] text-[#8e8e98]" x-text="item.sku"></span>
+                                <span class="font-mono text-[10.5px] font-bold text-[#e5484d]" x-text="`${item.stock} / min ${item.minStock}`"></span>
+                            </div>
+                            <p class="font-display text-[13px] font-bold text-[#111114]" x-text="`${item.name} ${item.ml}ml`"></p>
+                            <div class="flex items-center justify-between pt-1">
+                                <span class="font-sans text-[10.5px] text-[#8e8e98]">Saran restock</span>
+                                <span
+                                    class="rounded-full px-[9px] py-[2px] font-mono text-[10px] font-bold"
+                                    :class="restockForm.sku === item.sku ? 'bg-[#0e0e11] text-white' : 'bg-white text-[#111114]'"
+                                    x-text="`+${suggestedRestock(item)} pcs`"
+                                ></span>
+                            </div>
+                        </button>
+                    </template>
+                </div>
+            </div>
+
+            
+            <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-display text-[14px] font-bold text-[#111114]">Riwayat Barang Masuk Terakhir</h3>
+                    <span class="rounded-full bg-[#f4f4f6] px-[12px] py-[4px] font-mono text-[10.5px] font-bold text-[#111114]" x-text="`Bulan Ini: +${totalRestockMonth} pcs`"></span>
+                </div>
+
+                <div class="mt-[14px] flex flex-col gap-[10px]">
+                    <template x-for="entry in restockHistory" :key="entry.po">
+                        <div class="flex flex-wrap items-center justify-between gap-3 rounded-[16px] bg-[#f7f7f9] px-[16px] py-[13px]">
+                            <div>
+                                <p class="font-display text-[13px] font-bold text-[#111114]" x-text="entry.variant"></p>
+                                <p class="mt-[2px] font-mono text-[10.5px] text-[#8e8e98]" x-text="`${entry.po} • ${entry.sku} • ${entry.date}`"></p>
+                            </div>
+                            <div class="flex items-center gap-[16px]">
+                                <span class="rounded-full bg-[#f0fdf4] px-[10px] py-[3px] font-mono text-[11px] font-bold text-[#16a34a]" x-text="`+${entry.qty} pcs`"></span>
+                                <div class="text-right">
+                                    <p class="font-mono text-[12.5px] font-bold text-[#111114]" x-text="formatRp(entry.total)"></p>
+                                    <p class="font-mono text-[10px] text-[#8e8e98]" x-text="`${formatRp(entry.unitPrice)} / unit`"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'kartu-stok'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] grid grid-cols-1 items-start gap-[16px] xl:grid-cols-12"
+    >
+        
+        <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-4">
+            <h2 class="font-display text-[16px] font-bold leading-[22px] text-[#111114]">Penyesuaian &amp; Stock Opname</h2>
+            <p class="mt-[3px] font-sans text-[11.5px] text-[#8e8e98]">Koreksi selisih stok fisik, tester toko, atau botol rusak</p>
+
+            <div class="mt-[18px] space-y-[14px]">
+                
+                <div>
+                    <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Pilih Varian SKU <span class="text-[#e5484d]">*</span></label>
+                    <div class="relative" @click.outside="openDropdown === 'opnameSku' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'opnameSku' ? null : 'opnameSku'"
+                            class="flex h-[42px] w-full cursor-pointer items-center justify-between gap-2 rounded-[16px] border-[1.5px] border-[#0e0e11] bg-white px-[14px] text-left"
+                        >
+                            <span class="truncate font-sans text-[12px] font-semibold text-[#111114]" x-text="`${opnameProduct.sku} — ${opnameProduct.name} ${opnameProduct.ml}ml`"></span>
+                            <span class="shrink-0 rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[9px] py-[2px] font-mono text-[10px] font-bold text-[#e5484d]" x-text="`Sistem: ${opnameProduct.stock} pcs`"></span>
+                        </button>
+                        <div
+                            x-show="openDropdown === 'opnameSku'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 max-h-60 origin-top overflow-y-auto p-1.5"
+                        >
+                            <template x-for="p in products" :key="'op-'+p.sku">
+                                <button
+                                    type="button"
+                                    @click="selectOpnameSku(p.sku); openDropdown = null"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left text-[12px] transition"
+                                    :class="opnameForm.sku === p.sku ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                >
+                                    <span x-text="`${p.sku} — ${p.name} ${p.ml}ml`"></span>
+                                    <span class="font-mono text-[10.5px] opacity-80" x-text="`${p.stock} pcs`"></span>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-2 gap-[10px]">
+                    <div>
+                        <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Stok Sistem</label>
+                        <div class="flex h-[38px] items-center justify-between rounded-[14px] bg-[#f4f4f6] px-[14px]">
+                            <span class="font-mono text-[12.5px] font-bold text-[#8e8e98]" x-text="opnameProduct.stock"></span>
+                            <span class="font-sans text-[11px] text-[#8e8e98]">pcs</span>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Stok Fisik Aktual <span class="text-[#e5484d]">*</span></label>
+                        <div class="relative flex items-center">
+                            <input
+                                type="number"
+                                min="0"
+                                x-model.number="opnameForm.actualStock"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[14px] pr-[42px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                            >
+                            <span class="pointer-events-none absolute right-[14px] font-sans text-[11px] text-[#8e8e98]">pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div
+                    class="flex items-center justify-between rounded-[14px] border px-[14px] py-[11px]"
+                    :class="opnameDiff > 0
+                        ? 'border-[#bbf7d0] bg-[#f0fdf4] text-[#16a34a]'
+                        : (opnameDiff < 0 ? 'border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]' : 'border-[#e5e5ec] bg-[#f7f7f9] text-[#8e8e98]')"
+                >
+                    <span class="font-sans text-[11.5px] font-semibold">Selisih Penyesuaian Stok</span>
+                    <span class="font-mono text-[11.5px] font-bold" x-text="opnameDiffLabel"></span>
+                </div>
+
+                
+                <div>
+                    <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Alasan Penyesuaian <span class="text-[#e5484d]">*</span></label>
+                    <div class="grid grid-cols-3 gap-[4px] rounded-full bg-[#f4f4f6] p-[4px]">
+                        <template x-for="reason in ['Opname Fisik', 'Tester Toko', 'Botol Rusak']" :key="reason">
+                            <button
+                                type="button"
+                                @click="opnameForm.reason = reason"
+                                class="cursor-pointer rounded-full px-2 py-[6px] font-display text-[11px] font-semibold transition-colors"
+                                :class="opnameForm.reason === reason ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                                x-text="reason"
+                            ></button>
+                        </template>
+                    </div>
+                </div>
+
+                
+                <div>
+                    <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Catatan Pemeriksaan <span class="text-[#e5484d]">*</span></label>
+                    <input
+                        type="text"
+                        x-model="opnameForm.note"
+                        class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-sans text-[11.5px] text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                    >
+                </div>
+
+                
+                <div class="flex items-center justify-between rounded-[14px] bg-[#f7f7f9] px-[14px] py-[10px]">
+                    <span class="font-sans text-[10.5px] text-[#8e8e98]">Tercatat otomatis di Audit Log &amp; Push Marketplace</span>
+                    <span class="rounded-full bg-white px-[9px] py-[2px] font-display text-[10px] font-bold text-[#111114]">PIC: Ibu Caca</span>
+                </div>
+
+                
+                <button
+                    type="button"
+                    @click="submitOpname()"
+                    class="flex h-[42px] w-full cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12.5px] font-bold text-white transition hover:opacity-90"
+                >
+                    Simpan Penyesuaian Stok
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-8">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                    <h2 class="font-display text-[16px] font-bold leading-[22px] text-[#111114]">Kartu Stok &mdash; Mutasi Real-Time</h2>
+                    <p class="mt-[2px] font-sans text-[11.5px] text-[#8e8e98]">Jejak pergerakan stok masuk, keluar POS, webhook marketplace &amp; opname</p>
+                </div>
+
+                <div class="flex items-center gap-[8px]">
+                    
+                    <div class="relative" @click.outside="openDropdown === 'mutSku' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'mutSku' ? null : 'mutSku'"
+                            class="flex h-[32px] cursor-pointer items-center gap-2 rounded-full bg-[#f4f4f6] px-[14px] font-sans text-[11.5px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                        >
+                            <span x-text="mutationSkuFilter === 'Semua' ? 'Semua SKU' : mutationSkuFilter"></span>
+                            <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0">
+                        </button>
+                        <div
+                            x-show="openDropdown === 'mutSku'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 top-[calc(100%+6px)] z-30 max-h-56 w-52 max-w-[calc(100vw-2rem)] origin-top-left overflow-y-auto p-1.5 sm:left-auto sm:right-0 sm:origin-top-right"
+                        >
+                            <button
+                                type="button"
+                                @click="mutationSkuFilter = 'Semua'; openDropdown = null"
+                                class="flex w-full cursor-pointer rounded-xl px-3 py-1.5 text-left text-[11.5px] font-semibold"
+                                :class="mutationSkuFilter === 'Semua' ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                            >
+                                Semua SKU
+                            </button>
+                            <template x-for="p in products" :key="'msku-'+p.sku">
+                                <button
+                                    type="button"
+                                    @click="mutationSkuFilter = p.sku; openDropdown = null"
+                                    class="flex w-full cursor-pointer rounded-xl px-3 py-1.5 text-left font-mono text-[11px]"
+                                    :class="mutationSkuFilter === p.sku ? 'bg-[#0e0e11] font-bold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                    x-text="p.sku"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+
+                    <div x-data="{ exportMenuOpen: false }" class="relative inline-block" @click.outside="exportMenuOpen = false">
+    <button
+        type="button"
+        @click="exportMenuOpen = !exportMenuOpen"
+        class="inline-flex h-[32px] cursor-pointer items-center gap-[6px] rounded-full bg-[#f2f2f5] px-[14px] font-display text-[11.5px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
+        :aria-expanded="exportMenuOpen"
+    >
+        <span class="inline-flex items-center gap-[7px]">
+                        <span>Export Kartu Stok</span>
+        </span>
+        <svg
+            class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
+            :class="exportMenuOpen && 'rotate-180 text-[#111114]'"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="exportMenuOpen"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+        class="noire-dropdown absolute left-0 origin-top-left sm:left-auto sm:right-0 sm:origin-top-right top-[calc(100%+6px)] z-40 w-[220px] max-w-[calc(100vw-2rem)] p-[6px]"
+    >
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportKartuStok(&#039;excel&#039;)"
+            class="flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export Excel</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Spreadsheet rapi (.xlsx)</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#ecfdf5] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#16a34a]">XLSX</span>
+        </button>
+
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportKartuStok(&#039;pdf&#039;)"
+            class="mt-[2px] flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export PDF</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Dokumen rapi siap cetak</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#fff1f2] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#e5484d]">PDF</span>
+        </button>
+    </div>
+</div>
+                </div>
+            </div>
+
+            
+            <div class="mt-[14px] inline-flex flex-wrap items-center gap-[4px] rounded-full bg-[#f4f4f6] p-[3px]">
+                <template x-for="tab in ['Semua Mutasi', 'Restock', 'Penjualan POS', 'Webhook API', 'Opname']" :key="tab">
+                    <button
+                        type="button"
+                        @click="mutationTypeFilter = tab"
+                        class="cursor-pointer rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold transition-colors"
+                        :class="mutationTypeFilter === tab ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        x-text="tab"
+                    ></button>
+                </template>
+            </div>
+
+            
+            <div class="mt-[14px] overflow-x-auto">
+                <table class="w-full min-w-[680px] border-collapse text-left">
+                    <thead>
+                        <tr class="border-b border-[#0000000d]">
+                            <th class="px-[10px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">WAKTU</th>
+                            <th class="px-[10px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">SKU &amp; VARIAN</th>
+                            <th class="px-[10px] py-[10px] text-center font-sans text-[10px] font-bold uppercase text-[#8e8e98]">TIPE</th>
+                            <th class="px-[10px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">REFERENSI</th>
+                            <th class="px-[10px] py-[10px] text-right font-sans text-[10px] font-bold uppercase text-[#8e8e98]">PERUBAHAN</th>
+                            <th class="px-[10px] py-[10px] text-right font-sans text-[10px] font-bold uppercase text-[#8e8e98]">SALDO</th>
+                            <th class="px-[10px] py-[10px] text-right font-sans text-[10px] font-bold uppercase text-[#8e8e98]">PIC</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#0000000a]">
+                        <template x-for="(m, idx) in filteredMutations" :key="idx">
+                            <tr class="hover:bg-[#fafafc]">
+                                <td class="px-[10px] py-[13px] font-mono text-[11px] text-[#8e8e98]" x-text="m.time"></td>
+                                <td class="px-[10px] py-[13px]">
+                                    <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]" x-text="m.variant"></p>
+                                    <p class="font-mono text-[10px] text-[#8e8e98]" x-text="m.sku"></p>
+                                </td>
+                                <td class="px-[10px] py-[13px] text-center">
+                                    <span
+                                        class="inline-flex rounded-full px-[10px] py-[3px] font-sans text-[10px] font-semibold"
+                                        :class="m.badgeClass"
+                                        x-text="m.typeLabel"
+                                    ></span>
+                                </td>
+                                <td class="px-[10px] py-[13px] font-mono text-[11px] text-[#111114]" x-text="m.ref"></td>
+                                <td
+                                    class="px-[10px] py-[13px] text-right font-mono text-[11.5px] font-bold"
+                                    :class="m.delta >= 0 ? 'text-[#16a34a]' : 'text-[#e5484d]'"
+                                    x-text="`${m.delta >= 0 ? '+' : ''}${m.delta} pcs`"
+                                ></td>
+                                <td class="px-[10px] py-[13px] text-right font-mono text-[11.5px] font-bold text-[#111114]" x-text="`${m.balance} pcs`"></td>
+                                <td class="px-[10px] py-[13px] text-right font-sans text-[11px] text-[#8e8e98]" x-text="m.pic"></td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'audit'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] flex flex-col gap-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+    >
+        
+        <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+            <div class="flex w-full flex-col gap-[8px] sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
+                <div class="relative w-full sm:w-[240px]">
+                    <svg class="pointer-events-none absolute left-[14px] top-1/2 size-[14px] -translate-y-1/2 text-[#8e8e98]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+                    </svg>
+                    <input
+                        type="text"
+                        x-model="auditSearch"
+                        placeholder="Cari aktivitas, SKU, atau user..."
+                        class="h-[38px] w-full rounded-full bg-[#f4f4f6] pl-[36px] pr-[34px] font-sans text-[13px] text-[#111114] placeholder:text-[#8e8e98] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10 sm:h-[34px] sm:text-[12px]"
+                    >
+                    <button
+                        x-show="auditSearch.length > 0"
+                        x-cloak
+                        type="button"
+                        @click="auditSearch = ''"
+                        aria-label="Hapus pencarian"
+                        class="absolute right-[10px] top-1/2 flex size-[20px] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#e5e5ec] text-[12px] text-[#111114] hover:bg-[#d6d6e0]"
+                    >&times;</button>
+                </div>
+
+                <div class="grid grid-cols-2 gap-[8px] sm:flex sm:items-center">
+                    
+                    <div class="relative" @click.outside="openDropdown === 'auditActor' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'auditActor' ? null : 'auditActor'"
+                            class="flex h-[36px] w-full cursor-pointer items-center justify-between gap-2 rounded-full bg-[#f4f4f6] px-[14px] font-sans text-[11.5px] font-semibold text-[#111114] hover:bg-[#ececf0] sm:h-[34px] sm:w-auto"
+                        >
+                            <span class="truncate" x-text="auditActorFilter === 'Semua' ? 'Semua Aktor' : auditActorFilter"></span>
+                            <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0">
+                        </button>
+                        <div x-show="openDropdown === 'auditActor'" x-cloak x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform" x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1" x-transition:enter-end="opacity-100 scale-100 translate-y-0" x-transition:leave="transition ease-in duration-[85ms] will-change-transform" x-transition:leave-start="opacity-100 scale-100 translate-y-0" x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1" class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 min-w-[160px] origin-top-left p-1.5 sm:right-auto sm:w-44">
+                            <template x-for="a in ['Semua', 'Ibu Caca', 'Dimas Pratama']" :key="a">
+                                <button
+                                    type="button"
+                                    @click="auditActorFilter = a; openDropdown = null"
+                                    class="flex w-full cursor-pointer rounded-xl px-3 py-1.5 text-left text-[11.5px] font-semibold"
+                                    :class="auditActorFilter === a ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                    x-text="a === 'Semua' ? 'Semua Aktor' : a"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+
+                    
+                    <div class="relative" @click.outside="openDropdown === 'auditMod' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'auditMod' ? null : 'auditMod'"
+                            class="flex h-[36px] w-full cursor-pointer items-center justify-between gap-2 rounded-full bg-[#f4f4f6] px-[14px] font-sans text-[11.5px] font-semibold text-[#111114] hover:bg-[#ececf0] sm:h-[34px] sm:w-auto"
+                        >
+                            <span class="truncate" x-text="auditModuleFilter === 'Semua' ? 'Semua Modul' : auditModuleFilter"></span>
+                            <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0">
+                        </button>
+                        <div x-show="openDropdown === 'auditMod'" x-cloak x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform" x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1" x-transition:enter-end="opacity-100 scale-100 translate-y-0" x-transition:leave="transition ease-in duration-[85ms] will-change-transform" x-transition:leave-start="opacity-100 scale-100 translate-y-0" x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1" class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 min-w-[160px] origin-top-right p-1.5 sm:left-0 sm:right-auto sm:w-44 sm:origin-top-left">
+                            <template x-for="m in ['Semua', 'Master Produk', 'Barang Masuk', 'Stock Opname']" :key="m">
+                                <button
+                                    type="button"
+                                    @click="auditModuleFilter = m; openDropdown = null"
+                                    class="flex w-full cursor-pointer rounded-xl px-3 py-1.5 text-left text-[11.5px] font-semibold"
+                                    :class="auditModuleFilter === m ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                    x-text="m === 'Semua' ? 'Semua Modul' : m"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-[8px]">
+                <span class="inline-flex h-[32px] items-center rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[14px] font-sans text-[11px] font-semibold text-[#16a34a]">
+                    Log Immutable &bull; Terenkripsi
+                </span>
+                <div x-data="{ exportMenuOpen: false }" class="relative inline-block" @click.outside="exportMenuOpen = false">
+    <button
+        type="button"
+        @click="exportMenuOpen = !exportMenuOpen"
+        class="inline-flex h-[32px] cursor-pointer items-center gap-[6px] rounded-full bg-[#f2f2f5] px-[14px] font-display text-[11.5px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
+        :aria-expanded="exportMenuOpen"
+    >
+        <span class="inline-flex items-center gap-[7px]">
+                        <span>Export Audit Log</span>
+        </span>
+        <svg
+            class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
+            :class="exportMenuOpen && 'rotate-180 text-[#111114]'"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="exportMenuOpen"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+        class="noire-dropdown absolute left-0 origin-top-left sm:left-auto sm:right-0 sm:origin-top-right top-[calc(100%+6px)] z-40 w-[220px] max-w-[calc(100vw-2rem)] p-[6px]"
+    >
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportAuditLog(&#039;excel&#039;)"
+            class="flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export Excel</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Spreadsheet rapi (.xlsx)</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#ecfdf5] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#16a34a]">XLSX</span>
+        </button>
+
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportAuditLog(&#039;pdf&#039;)"
+            class="mt-[2px] flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export PDF</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Dokumen rapi siap cetak</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#fff1f2] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#e5484d]">PDF</span>
+        </button>
+    </div>
+</div>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col gap-[12px]">
+            <template x-for="log in filteredAuditLogs" :key="log.id">
+                <div class="rounded-[18px] border border-[#0000000a] bg-[#f7f7f9] p-[18px]">
+                    <div class="flex flex-wrap items-start justify-between gap-3">
+                        <div class="flex items-start gap-[12px]">
+                            <span
+                                class="flex size-[36px] shrink-0 items-center justify-center rounded-full font-display text-[12px] font-bold"
+                                :class="log.initials === 'IC' ? 'bg-[#0e0e11] text-white' : 'bg-[#e5e5ec] text-[#111114]'"
+                                x-text="log.initials"
+                            ></span>
+                            <div>
+                                <div class="flex flex-wrap items-center gap-[8px]">
+                                    <h3 class="font-display text-[13.5px] font-bold text-[#111114]" x-text="log.title"></h3>
+                                    <span class="rounded-full px-[9px] py-[2px] font-sans text-[10px] font-semibold" :class="log.moduleClass" x-text="log.module"></span>
+                                </div>
+                                <p class="mt-[2px] font-sans text-[11.5px] text-[#8e8e98]" x-text="`${log.actor} • Target: ${log.target}`"></p>
+                            </div>
+                        </div>
+
+                        <div class="text-right">
+                            <p class="font-mono text-[11px] font-bold text-[#111114]" x-text="log.id"></p>
+                            <p class="mt-[2px] font-mono text-[10.5px] text-[#8e8e98]" x-text="log.timestamp"></p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="mt-[12px] flex flex-wrap items-center gap-[8px]">
+                        <template x-for="(chip, cIdx) in log.chips" :key="cIdx">
+                            <div class="inline-flex items-center gap-[6px] rounded-full border border-[#00000008] bg-white px-[12px] py-[5px] text-[11px]">
+                                <span class="font-sans text-[#8e8e98]" x-text="chip.label"></span>
+                                <template x-if="chip.before">
+                                    <span class="font-mono text-[#8e8e98]" x-text="chip.before + ' →'"></span>
+                                </template>
+                                <span
+                                    class="font-mono font-bold"
+                                    :class="chip.highlight === 'green' ? 'text-[#16a34a]' : 'text-[#111114]'"
+                                    x-text="chip.after"
+                                ></span>
+                            </div>
+                        </template>
+                    </div>
+
+                    <p class="mt-[10px] font-mono text-[10px] text-[#8e8e98]" x-text="log.meta"></p>
+                </div>
+            </template>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="productModalOpen"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="productModalOpen = false"
+        @keydown.escape.window="productModalOpen = false"
+    >
+        <div
+            x-show="productModalOpen"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[560px] overflow-y-auto rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+        >
+            
+            <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-[12px]">
+                    <span class="flex size-[38px] shrink-0 items-center justify-center rounded-[12px] bg-[#0e0e11] font-display text-[18px] font-bold text-white" x-text="editingSku ? '✎' : '+'"></span>
+                    <div>
+                        <h3 class="font-display text-[16px] font-bold leading-[20px] text-[#111114]" x-text="editingSku ? 'Edit Produk Parfum' : 'Tambah Produk Baru'"></h3>
+                        <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]" x-text="editingSku ? 'Perbarui harga, HPP Avg, atau batas stok minimum SKU' : 'Tambahkan varian parfum baru ke Master Produk, POS & Marketplace'"></p>
+                    </div>
+                </div>
+                <button
+                    type="button"
+                    @click="productModalOpen = false"
+                    class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                >&times;</button>
+            </div>
+
+            
+            <div class="mt-[18px] space-y-[14px]">
+                
+                <div class="grid grid-cols-1 gap-[12px] sm:grid-cols-2">
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Nama Aroma <span class="text-[#e5484d]">*</span></label>
+                        <input
+                            type="text"
+                            x-model="productForm.name"
+                            placeholder="Amber Noir"
+                            class="h-[38px] w-full rounded-[14px] border-[1.5px] border-[#0e0e11] bg-white px-[14px] font-sans text-[12.5px] font-medium text-[#111114] focus:outline-none"
+                        >
+                    </div>
+                    <div>
+                        <div class="mb-[5px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Kode SKU <span class="text-[#e5484d]">*</span></label>
+                            <span class="font-sans text-[10px] text-[#8e8e98]">Format: NP-XXX-ML</span>
+                        </div>
+                        <div class="relative flex items-center">
+                            <input
+                                type="text"
+                                x-model="productForm.sku"
+                                :readonly="!!editingSku"
+                                placeholder="NP-AMN-50"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[14px] pr-[58px] font-mono text-[12px] font-bold text-[#111114] focus:outline-none"
+                                :class="editingSku && 'opacity-70 cursor-not-allowed'"
+                            >
+                            <button
+                                x-show="!editingSku"
+                                type="button"
+                                @click="generateAutoSku()"
+                                class="absolute right-[6px] cursor-pointer rounded-full bg-white px-[10px] py-[4px] font-sans text-[10px] font-semibold text-[#111114] shadow-xs hover:bg-[#e5e5ec]"
+                            >
+                                Auto
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 gap-[12px] sm:grid-cols-2">
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Kategori <span class="text-[#e5484d]">*</span></label>
+                        <div class="grid grid-cols-3 gap-[3px] rounded-full bg-[#f4f4f6] p-[3px]">
+                            <template x-for="c in ['Unisex', 'Men', 'Women']" :key="c">
+                                <button
+                                    type="button"
+                                    @click="productForm.category = c"
+                                    class="cursor-pointer rounded-full py-[6px] font-display text-[11.5px] font-semibold transition-colors"
+                                    :class="productForm.category === c ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                                    x-text="c"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Ukuran Botol <span class="text-[#e5484d]">*</span></label>
+                        <div class="grid grid-cols-4 gap-[3px] rounded-full bg-[#f4f4f6] p-[3px]">
+                            <template x-for="sz in [30, 50, 100]" :key="sz">
+                                <button
+                                    type="button"
+                                    @click="isCustomMl = false; productForm.ml = sz"
+                                    class="cursor-pointer rounded-full py-[6px] font-display text-[11px] font-semibold transition-colors"
+                                    :class="!isCustomMl && productForm.ml === sz ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                                    x-text="`${sz} ml`"
+                                ></button>
+                            </template>
+                            <button
+                                type="button"
+                                @click="isCustomMl = true; $nextTick(() => $refs.customMlInput?.focus())"
+                                class="cursor-pointer rounded-full py-[6px] font-display text-[11px] font-semibold transition-colors"
+                                :class="isCustomMl ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            >
+                                Custom
+                            </button>
+                        </div>
+                        <div
+                            x-show="isCustomMl"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 -translate-y-1 scale-[0.98]"
+                            x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+                            x-transition:leave-end="opacity-0 -translate-y-1 scale-[0.98]"
+                            class="relative mt-[8px] flex items-center"
+                        >
+                            <input
+                                x-ref="customMlInput"
+                                type="number"
+                                min="1"
+                                max="5000"
+                                step="1"
+                                x-model.number="productForm.ml"
+                                placeholder="Masukkan ukuran (mis. 15, 35, 75)"
+                                class="h-[36px] w-full rounded-[14px] border-[1.5px] border-[#0e0e11] bg-white pl-[14px] pr-[40px] font-mono text-[12px] font-bold text-[#111114] placeholder:font-sans placeholder:font-normal placeholder:text-[#8e8e98] focus:outline-none"
+                            >
+                            <span class="pointer-events-none absolute right-[14px] font-sans text-[11px] font-semibold text-[#8e8e98]">ml</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 gap-[12px] sm:grid-cols-2">
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Harga Jual <span class="text-[#e5484d]">*</span></label>
+                        <div class="relative flex items-center">
+                            <span class="pointer-events-none absolute left-[14px] font-sans text-[11.5px] text-[#8e8e98]">Rp</span>
+                            <input
+                                type="number"
+                                min="0"
+                                step="1000"
+                                x-model.number="productForm.price"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[36px] pr-[14px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none"
+                            >
+                        </div>
+                    </div>
+                    <div>
+                        <div class="mb-[5px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">HPP / Modal Awal <span class="text-[#e5484d]">*</span></label>
+                            <span class="font-sans text-[10px] text-[#8e8e98]">Dasar hitung laba kotor</span>
+                        </div>
+                        <div class="relative flex items-center">
+                            <span class="pointer-events-none absolute left-[14px] font-sans text-[11.5px] text-[#8e8e98]">Rp</span>
+                            <input
+                                type="number"
+                                min="0"
+                                step="1000"
+                                x-model.number="productForm.hpp"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[36px] pr-[14px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex items-center justify-between rounded-[14px] border border-[#bbf7d0] bg-[#f0fdf4] px-[14px] py-[10px]">
+                    <div class="flex items-center gap-[8px]">
+                        <span class="size-[7px] rounded-full bg-[#16a34a]"></span>
+                        <span class="font-sans text-[11.5px] font-semibold text-[#16a34a]">Estimasi Laba Kotor per Botol</span>
+                    </div>
+                    <div class="flex items-center gap-[8px]">
+                        <span class="font-mono text-[12px] font-bold text-[#16a34a]" x-text="`+${formatRp(formProfit)}`"></span>
+                        <span class="rounded-full bg-[#dcfce7] px-[8px] py-[2px] font-mono text-[10.5px] font-bold text-[#16a34a]" x-text="`${formMargin}%`"></span>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 gap-[12px] sm:grid-cols-2">
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]" x-text="editingSku ? 'Stok Saat Ini *' : 'Stok Awal *'"></label>
+                        <div class="relative flex items-center">
+                            <input
+                                type="number"
+                                min="0"
+                                x-model.number="productForm.stock"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[14px] pr-[42px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none"
+                            >
+                            <span class="pointer-events-none absolute right-[14px] font-sans text-[11px] text-[#8e8e98]">pcs</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="mb-[5px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Batas Stok Minim <span class="text-[#e5484d]">*</span></label>
+                            <span class="font-sans text-[10px] text-[#8e8e98]">Alert Telegram aktif</span>
+                        </div>
+                        <div class="relative flex items-center">
+                            <input
+                                type="number"
+                                min="1"
+                                x-model.number="productForm.minStock"
+                                class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] pl-[14px] pr-[42px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none"
+                            >
+                            <span class="pointer-events-none absolute right-[14px] font-sans text-[11px] text-[#8e8e98]">pcs</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div>
+                    <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Catatan Aroma / Notes (Opsional)</label>
+                    <input
+                        type="text"
+                        x-model="productForm.notes"
+                        placeholder="Top: Saffron, Bergamot • Base: Amberwood, White Musk"
+                        class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-sans text-[12px] text-[#111114] focus:outline-none"
+                    >
+                </div>
+
+                
+                <div class="flex items-center justify-between gap-3 rounded-[16px] bg-[#f7f7f9] px-[14px] py-[12px]">
+                    <div>
+                        <p class="font-display text-[12px] font-bold text-[#111114]">Auto-Push Stok ke Marketplace</p>
+                        <p class="font-sans text-[10.5px] text-[#8e8e98]">Otomatis petakan SKU ke TikTok Shop &amp; Tokopedia setelah disimpan</p>
+                    </div>
+                    <button
+                        type="button"
+                        @click="productForm.autoPush = !productForm.autoPush"
+                        class="relative inline-flex h-[22px] w-[40px] shrink-0 cursor-pointer items-center rounded-full transition-colors"
+                        :class="productForm.autoPush ? 'bg-[#0e0e11]' : 'bg-[#d4d4dc]'"
+                        aria-label="Toggle Auto-Push Marketplace"
+                    >
+                        <span
+                            class="inline-block size-[16px] rounded-full bg-white transition-transform"
+                            :class="productForm.autoPush ? 'translate-x-[21px]' : 'translate-x-[3px]'"
+                        ></span>
+                    </button>
+                </div>
+            </div>
+
+            
+            <div class="mt-[20px] flex flex-wrap items-center justify-between gap-3 pt-1">
+                <button
+                    x-show="!editingSku"
+                    type="button"
+                    @click="saveProduct(true)"
+                    class="cursor-pointer font-sans text-[11.5px] font-semibold text-[#8e8e98] hover:text-[#111114]"
+                >
+                    + Simpan &amp; Tambah Lagi
+                </button>
+                <span x-show="editingSku"></span>
+
+                <div class="flex items-center gap-[8px]">
+                    <button
+                        type="button"
+                        @click="productModalOpen = false"
+                        class="cursor-pointer rounded-full bg-[#f2f2f5] px-[18px] py-[9px] font-display text-[12px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <button
+                        type="button"
+                        @click="saveProduct(false)"
+                        class="cursor-pointer rounded-full bg-[#0e0e11] px-[20px] py-[9px] font-display text-[12px] font-bold text-white hover:opacity-90"
+                        x-text="editingSku ? 'Simpan Perubahan' : 'Simpan Produk'"
+                    ></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="csvModalOpen"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="csvModalOpen = false"
+        @keydown.escape.window="csvModalOpen = false"
+    >
+        <div
+            x-show="csvModalOpen"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[600px] overflow-y-auto rounded-[24px] bg-white p-5 shadow-[0px_24px_60px_rgba(14,14,17,0.22)] sm:p-[24px]"
+        >
+            
+            <div class="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                    <h3 class="font-display text-[17px] font-bold leading-[22px] text-[#111114]">Import Massal Produk via CSV</h3>
+                    <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Unggah file CSV katalog parfum untuk menambahkan banyak SKU sekaligus</p>
+                </div>
+                <div class="flex items-center gap-[8px]">
+                    <button
+                        type="button"
+                        @click="notify('Template CSV katalog Noire Parfum diunduh')"
+                        class="cursor-pointer rounded-full bg-[#f2f2f5] px-[12px] py-[6px] font-display text-[11px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                    >
+                        Unduh Template CSV
+                    </button>
+                    <button
+                        type="button"
+                        @click="csvModalOpen = false"
+                        class="flex size-[30px] cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                    >&times;</button>
+                </div>
+            </div>
+
+            
+            <div class="mt-[16px] flex items-center justify-between gap-3 rounded-[16px] border border-dashed border-[#0e0e11] bg-[#fafafc] p-[14px]">
+                <div class="flex items-center gap-[12px]">
+                    <span class="flex size-[38px] shrink-0 items-center justify-center rounded-[11px] bg-[#0e0e11] font-mono text-[10px] font-bold text-white">CSV</span>
+                    <div>
+                        <p class="font-display text-[12.5px] font-bold text-[#111114]">katalog-noire-des2026.csv</p>
+                        <p class="font-sans text-[10.5px] text-[#8e8e98]">4,8 KB &bull; 4 baris terdeteksi &bull; Encoding UTF-8</p>
+                    </div>
+                </div>
+                <button
+                    type="button"
+                    @click="notify('File CSV siap divalidasi ulang')"
+                    class="cursor-pointer rounded-full bg-white px-[14px] py-[7px] font-display text-[11px] font-semibold text-[#111114] shadow-xs ring-1 ring-[#0000000d] hover:bg-[#f4f4f6]"
+                >
+                    Ganti File
+                </button>
+            </div>
+
+            
+            <div class="mt-[16px] flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-[8px]">
+                    <span class="font-display text-[12px] font-bold text-[#111114]">Preview Validasi Baris</span>
+                    <span class="rounded-full bg-[#f0fdf4] px-[9px] py-[2px] font-sans text-[10px] font-semibold text-[#16a34a]">3 Siap Import</span>
+                    <span class="rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[9px] py-[2px] font-sans text-[10px] font-semibold text-[#e5484d]">1 Duplikat Dilewati</span>
+                </div>
+                <span class="font-mono text-[9.5px] text-[#8e8e98]">Kolom: sku, nama, ml, kategori, harga, hpp, stok</span>
+            </div>
+
+            <div class="mt-[10px] flex flex-col gap-[8px] rounded-[18px] bg-[#f7f7f9] p-[10px]">
+                <template x-for="row in csvPreviewRows" :key="row.sku">
+                    <div
+                        class="flex flex-wrap items-center justify-between gap-2 rounded-[14px] px-[14px] py-[10px]"
+                        :class="row.valid ? 'bg-white border border-[#00000008]' : 'bg-[#fff9f9] border border-[#f3b3b3]'"
+                    >
+                        <div class="flex items-center gap-[10px]">
+                            <span class="font-mono text-[11px] font-bold text-[#111114]" x-text="row.sku"></span>
+                            <span class="font-display text-[12px] font-bold text-[#111114]" x-text="`${row.name} ${row.ml}ml`"></span>
+                            <span class="rounded-full bg-[#f4f4f6] px-[8px] py-[2px] font-sans text-[10px] text-[#8e8e98]" x-text="row.category"></span>
+                        </div>
+                        <div class="flex items-center gap-[12px]">
+                            <span class="font-mono text-[11.5px] font-bold text-[#111114]" x-text="formatRp(row.price)"></span>
+                            <span class="font-mono text-[10.5px] text-[#8e8e98]" x-text="`${row.stock} pcs`"></span>
+                            <template x-if="row.valid">
+                                <span class="rounded-full bg-[#f0fdf4] px-[9px] py-[2px] font-sans text-[10px] font-semibold text-[#16a34a]">Valid &#10003;</span>
+                            </template>
+                            <template x-if="!row.valid">
+                                <span class="rounded-full bg-[#fff5f5] px-[9px] py-[2px] font-sans text-[10px] font-semibold text-[#e5484d]">SKU Sudah Ada</span>
+                            </template>
+                        </div>
+                    </div>
+                </template>
+            </div>
+
+            
+            <div class="mt-[18px] flex flex-wrap items-center justify-between gap-3">
+                <p class="font-sans text-[10.5px] text-[#8e8e98]">Baris duplikat otomatis dilewati tanpa menimpa stok aktif</p>
+                <div class="flex items-center gap-[8px]">
+                    <button
+                        type="button"
+                        @click="csvModalOpen = false"
+                        class="cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] py-[9px] font-display text-[12px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <button
+                        type="button"
+                        @click="confirmCsvImport()"
+                        class="cursor-pointer rounded-full bg-[#0e0e11] px-[18px] py-[9px] font-display text-[12px] font-bold text-white hover:opacity-90"
+                    >
+                        Import 3 Produk Valid
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+
+        
+        <div
+            x-show="logoutModalOpen"
+            x-cloak
+            x-transition:enter="transition-opacity ease-out duration-[130ms]"
+            x-transition:enter-start="opacity-0"
+            x-transition:enter-end="opacity-100"
+            x-transition:leave="transition-opacity ease-in duration-[90ms]"
+            x-transition:leave-start="opacity-100"
+            x-transition:leave-end="opacity-0"
+            class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="logout-modal-title"
+            @click.self="logoutModalOpen = false"
+            @keydown.escape.window="logoutModalOpen = false"
+        >
+            <div
+                x-show="logoutModalOpen"
+                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+                x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+                class="w-full max-w-[380px] rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+            >
+                <div class="flex items-start justify-between gap-3">
+                    <div class="flex size-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#e5484d]">
+                        <svg class="size-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+                        </svg>
+                    </div>
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        aria-label="Tutup"
+                        class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                    >&times;</button>
+                </div>
+
+                <h3 id="logout-modal-title" class="mt-[14px] font-display text-[17px] font-bold leading-[22px] text-[#111114]">
+                    Keluar dari Noire Parfum?
+                </h3>
+                <p class="mt-[6px] font-sans text-[12px] leading-[18px] text-[#8e8e98]">
+                    Sesi akun <span class="font-semibold text-[#111114]">Ibu Caca (Owner)</span> akan diakhiri dan Anda akan diarahkan kembali ke halaman login.
+                </p>
+
+                <div class="mt-[20px] flex items-center justify-end gap-[8px]">
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <a
+                        href="/login"
+                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                    >
+                        Ya, Keluar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="noire-page-scripts">
+        <script>
+    function noireInventory() {
+        return {
+            activeTab: 'master',
+            openDropdown: null,
+            searchQuery: '',
+            categoryFilter: 'Semua',
+
+            productModalOpen: false,
+            editingSku: null,
+            productForm: {
+                sku: 'NP-AMN-50',
+                name: 'Amber Noir',
+                ml: 50,
+                category: 'Unisex',
+                price: 265000,
+                hpp: 125000,
+                stock: 15,
+                minStock: 6,
+                notes: 'Top: Saffron, Bergamot • Base: Amberwood, White Musk',
+                autoPush: true,
+            },
+            isCustomMl: false,
+
+            csvModalOpen: false,
+            csvPreviewRows: [
+                { sku: 'NP-AMN-50', name: 'Amber Noir', ml: 50, category: 'Unisex', price: 265000, hpp: 125000, stock: 15, minStock: 6, valid: true },
+                { sku: 'NP-SWT-30', name: 'Sandalwood Tea', ml: 30, category: 'Unisex', price: 160000, hpp: 74000, stock: 20, minStock: 8, valid: true },
+                { sku: 'NP-MNG-50', name: 'Midnight Fig', ml: 50, category: 'Women', price: 235000, hpp: 110000, stock: 12, minStock: 6, valid: true },
+                { sku: 'NP-ODR-50', name: 'Oud Royale', ml: 50, category: 'Unisex', price: 245000, hpp: 118000, stock: 10, minStock: 8, valid: false },
+            ],
+
+            restockForm: {
+                sku: 'NP-ODR-50',
+                supplier: 'Atelier Fragrance Indonesia',
+                qty: 13,
+                buyPrice: 115000,
+                note: 'PO-2612-08 • Batch Produksi Des 2026',
+            },
+
+            opnameForm: {
+                sku: 'NP-VLR-50',
+                actualStock: 3,
+                reason: 'Opname Fisik',
+                note: 'Ditemukan 1 botol cadangan di rak display depan saat opname',
+            },
+
+            mutationTypeFilter: 'Semua Mutasi',
+            mutationSkuFilter: 'Semua',
+
+            auditSearch: '',
+            auditActorFilter: 'Semua',
+            auditModuleFilter: 'Semua',
+
+            toast: { show: false, message: '', timer: null },
+
+            products: [
+                { sku: 'NP-ODR-50', name: 'Oud Royale', ml: 50, category: 'Unisex', price: 245000, hpp: 118000, stock: 3, minStock: 8, notes: 'Oud, Saffron, Amberwood' },
+                { sku: 'NP-ODR-100', name: 'Oud Royale', ml: 100, category: 'Unisex', price: 385000, hpp: 185000, stock: 12, minStock: 5, notes: 'Oud, Saffron, Amberwood' },
+                { sku: 'NP-VLR-30', name: 'Velvet Rose', ml: 30, category: 'Women', price: 155000, hpp: 72000, stock: 18, minStock: 8, notes: 'Damask Rose, Peony, Musk' },
+                { sku: 'NP-VLR-50', name: 'Velvet Rose', ml: 50, category: 'Women', price: 225000, hpp: 106000, stock: 2, minStock: 7, notes: 'Damask Rose, Peony, Musk' },
+                { sku: 'NP-BGN-50', name: 'Bergamot Noir', ml: 50, category: 'Men', price: 215000, hpp: 102000, stock: 15, minStock: 6, notes: 'Bergamot, Black Pepper, Vetiver' },
+                { sku: 'NP-VNA-30', name: 'Vanilla Amber', ml: 30, category: 'Women', price: 145000, hpp: 68000, stock: 22, minStock: 8, notes: 'Madagascar Vanilla, Tonka, Amber' },
+                { sku: 'NP-VNA-100', name: 'Vanilla Amber', ml: 100, category: 'Women', price: 325000, hpp: 155000, stock: 9, minStock: 5, notes: 'Madagascar Vanilla, Tonka, Amber' },
+                { sku: 'NP-CDM-50', name: 'Cedar Mist', ml: 50, category: 'Men', price: 205000, hpp: 96000, stock: 4, minStock: 7, notes: 'Atlas Cedar, Sea Salt, Sage' },
+                { sku: 'NP-WMK-30', name: 'White Musk', ml: 30, category: 'Unisex', price: 150000, hpp: 70000, stock: 19, minStock: 8, notes: 'White Musk, Jasmine, Cotton' },
+                { sku: 'NP-SFR-50', name: 'Saffron Elixir', ml: 50, category: 'Unisex', price: 265000, hpp: 128000, stock: 11, minStock: 5, notes: 'Saffron, Leather, Cedarwood' },
+            ],
+
+            restockHistory: [
+                { variant: 'Vanilla Amber 30ml', po: 'PO-2612-07', sku: 'NP-VNA-30', date: '15 Des 2026', qty: 25, total: 1700000, unitPrice: 68000 },
+                { variant: 'White Musk 30ml', po: 'PO-2612-06', sku: 'NP-WMK-30', date: '11 Des 2026', qty: 20, total: 1400000, unitPrice: 70000 },
+                { variant: 'Velvet Rose 30ml', po: 'PO-2612-05', sku: 'NP-VLR-30', date: '08 Des 2026', qty: 20, total: 1440000, unitPrice: 72000 },
+                { variant: 'Bergamot Noir 50ml', po: 'PO-2612-04', sku: 'NP-BGN-50', date: '02 Des 2026', qty: 20, total: 2040000, unitPrice: 102000 },
+            ],
+
+            mutations: [
+                { time: '17 Des 14:22', variant: 'Oud Royale 50ml', sku: 'NP-ODR-50', typeGroup: 'Webhook API', typeLabel: 'Webhook API', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261217-07', delta: -1, balance: 3, pic: 'TikTok API' },
+                { time: '16 Des 17:05', variant: 'Cedar Mist 50ml', sku: 'NP-CDM-50', typeGroup: 'Penjualan POS', typeLabel: 'POS Offline', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261216-06', delta: -2, balance: 4, pic: 'Sari Dewi' },
+                { time: '15 Des 15:10', variant: 'Vanilla Amber 30', sku: 'NP-VNA-30', typeGroup: 'Restock', typeLabel: 'Restock', badgeClass: 'bg-[#f0fdf4] text-[#16a34a]', ref: 'PO-2612-07', delta: 25, balance: 22, pic: 'Dimas P.' },
+                { time: '14 Des 16:18', variant: 'Velvet Rose 50ml', sku: 'NP-VLR-50', typeGroup: 'Penjualan POS', typeLabel: 'POS WA', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261214-04', delta: -3, balance: 2, pic: 'Ibu Caca' },
+                { time: '13 Des 13:50', variant: 'Vanilla Amber 100', sku: 'NP-VNA-100', typeGroup: 'Penjualan POS', typeLabel: 'POS Offline', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261213-03', delta: -2, balance: 9, pic: 'Sari Dewi' },
+                { time: '12 Des 09:30', variant: 'Velvet Rose 50ml', sku: 'NP-VLR-50', typeGroup: 'Opname', typeLabel: 'Opname', badgeClass: 'bg-[#fff7ed] text-[#ea580c]', ref: 'OPN-2612-02', delta: 1, balance: 5, pic: 'Ibu Caca' },
+                { time: '11 Des 11:00', variant: 'White Musk 30ml', sku: 'NP-WMK-30', typeGroup: 'Restock', typeLabel: 'Restock', badgeClass: 'bg-[#f0fdf4] text-[#16a34a]', ref: 'PO-2612-06', delta: 20, balance: 19, pic: 'Dimas P.' },
+            ],
+
+            auditLogs: [
+                {
+                    id: 'AUD-2026-003',
+                    initials: 'IC',
+                    actorName: 'Ibu Caca',
+                    actor: 'Ibu Caca (Owner)',
+                    title: 'Perubahan Harga Jual & Batas Stok Minimum',
+                    module: 'Master Produk',
+                    moduleClass: 'bg-[#e5e5ec] text-[#111114]',
+                    target: 'NP-ODR-50 • Oud Royale 50ml',
+                    timestamp: '17 Des 2026 • 10:14 WIB',
+                    chips: [
+                        { label: 'Harga Jual:', before: 'Rp 235.000', after: 'Rp 245.000', highlight: 'green' },
+                        { label: 'Batas Min Stok:', before: '6 pcs', after: '8 pcs', highlight: 'green' },
+                    ],
+                    meta: 'IP 103.144.22.18 • Web Dashboard',
+                },
+                {
+                    id: 'AUD-2026-002',
+                    initials: 'DP',
+                    actorName: 'Dimas Pratama',
+                    actor: 'Dimas Pratama (Admin Gudang)',
+                    title: 'Pencatatan Barang Masuk (Restock PO-2612-07)',
+                    module: 'Barang Masuk',
+                    moduleClass: 'bg-[#f0fdf4] text-[#16a34a]',
+                    target: 'NP-VNA-30 • Vanilla Amber 30ml',
+                    timestamp: '15 Des 2026 • 15:10 WIB',
+                    chips: [
+                        { label: 'Stok Tersedia:', before: '0 pcs', after: '25 pcs (+25)', highlight: 'green' },
+                        { label: 'HPP Avg:', before: 'Rp 70.000', after: 'Rp 68.000', highlight: 'green' },
+                    ],
+                    meta: 'IP 103.144.22.19 • Auto-Push ke 2 Marketplace (Sukses)',
+                },
+                {
+                    id: 'AUD-2026-001',
+                    initials: 'IC',
+                    actorName: 'Ibu Caca',
+                    actor: 'Ibu Caca (Owner)',
+                    title: 'Penyesuaian Stock Opname Fisik (OPN-2612-02)',
+                    module: 'Stock Opname',
+                    moduleClass: 'bg-[#fff7ed] text-[#ea580c]',
+                    target: 'NP-VLR-50 • Velvet Rose 50ml',
+                    timestamp: '12 Des 2026 • 09:30 WIB',
+                    chips: [
+                        { label: 'Stok Sistem:', before: '4 pcs', after: '5 pcs (+1)', highlight: 'green' },
+                        { label: 'Alasan:', before: '', after: '1 botol cadangan ditemukan di rak display', highlight: 'dark' },
+                    ],
+                    meta: 'IP 103.144.22.18 • Diverifikasi Owner',
+                },
+            ],
+
+            get filteredProducts() {
+                const q = this.searchQuery.trim().toLowerCase();
+                return this.products.filter((p) => {
+                    if (this.categoryFilter !== 'Semua' && p.category !== this.categoryFilter) return false;
+                    if (!q) return true;
+                    return p.name.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+                });
+            },
+
+            get lowStockProducts() {
+                return this.products.filter((p) => p.stock < p.minStock);
+            },
+
+            get restockProduct() {
+                return this.products.find((p) => p.sku === this.restockForm.sku) || this.products[0];
+            },
+
+            get restockSuggestedQty() {
+                return this.suggestedRestock(this.restockProduct);
+            },
+
+            get restockNewStock() {
+                return this.restockProduct.stock + (Number(this.restockForm.qty) || 0);
+            },
+
+            get restockTotalCost() {
+                return (Number(this.restockForm.qty) || 0) * (Number(this.restockForm.buyPrice) || 0);
+            },
+
+            get restockNewHpp() {
+                const oldQty = this.restockProduct.stock;
+                const addQty = Number(this.restockForm.qty) || 0;
+                const totalQty = oldQty + addQty;
+                if (totalQty <= 0) return this.restockProduct.hpp;
+                const totalVal = oldQty * this.restockProduct.hpp + addQty * (Number(this.restockForm.buyPrice) || 0);
+                return Math.round(totalVal / totalQty);
+            },
+
+            get totalRestockMonth() {
+                return this.restockHistory.reduce((sum, item) => sum + item.qty, 0);
+            },
+
+            get opnameProduct() {
+                return this.products.find((p) => p.sku === this.opnameForm.sku) || this.products[0];
+            },
+
+            get opnameDiff() {
+                return (Number(this.opnameForm.actualStock) || 0) - this.opnameProduct.stock;
+            },
+
+            get opnameDiffLabel() {
+                if (this.opnameDiff > 0) return `+${this.opnameDiff} pcs (Surplus Fisik)`;
+                if (this.opnameDiff < 0) return `${this.opnameDiff} pcs (Selisih Kurang)`;
+                return '0 pcs (Stok Sesuai)';
+            },
+
+            get filteredMutations() {
+                return this.mutations.filter((m) => {
+                    if (this.mutationTypeFilter !== 'Semua Mutasi' && m.typeGroup !== this.mutationTypeFilter) return false;
+                    if (this.mutationSkuFilter !== 'Semua' && m.sku !== this.mutationSkuFilter) return false;
+                    return true;
+                });
+            },
+
+            get filteredAuditLogs() {
+                const q = this.auditSearch.trim().toLowerCase();
+                return this.auditLogs.filter((l) => {
+                    if (this.auditActorFilter !== 'Semua' && l.actorName !== this.auditActorFilter) return false;
+                    if (this.auditModuleFilter !== 'Semua' && l.module !== this.auditModuleFilter) return false;
+                    if (!q) return true;
+                    return l.title.toLowerCase().includes(q) || l.target.toLowerCase().includes(q) || l.actor.toLowerCase().includes(q) || l.id.toLowerCase().includes(q);
+                });
+            },
+
+            get formProfit() {
+                return Math.max(0, (Number(this.productForm.price) || 0) - (Number(this.productForm.hpp) || 0));
+            },
+
+            get formMargin() {
+                const price = Number(this.productForm.price) || 0;
+                if (price <= 0) return '0,0';
+                return ((this.formProfit / price) * 100).toFixed(1).replace('.', ',');
+            },
+
+            suggestedRestock(product) {
+                return Math.max(5, product.minStock * 2 - product.stock);
+            },
+
+            selectRestockSku(sku) {
+                const p = this.products.find((item) => item.sku === sku);
+                if (!p) return;
+                this.restockForm.sku = p.sku;
+                this.restockForm.qty = this.suggestedRestock(p);
+                this.restockForm.buyPrice = Math.max(50000, p.hpp - 3000);
+            },
+
+            selectOpnameSku(sku) {
+                const p = this.products.find((item) => item.sku === sku);
+                if (!p) return;
+                this.opnameForm.sku = p.sku;
+                this.opnameForm.actualStock = p.stock + 1;
+            },
+
+            openAddModal() {
+                this.editingSku = null;
+                this.isCustomMl = false;
+                this.productForm = {
+                    sku: 'NP-AMN-50',
+                    name: 'Amber Noir',
+                    ml: 50,
+                    category: 'Unisex',
+                    price: 265000,
+                    hpp: 125000,
+                    stock: 15,
+                    minStock: 6,
+                    notes: 'Top: Saffron, Bergamot • Base: Amberwood, White Musk',
+                    autoPush: true,
+                };
+                this.productModalOpen = true;
+            },
+
+            openEditModal(prod) {
+                this.editingSku = prod.sku;
+                this.isCustomMl = ![30, 50, 100].includes(Number(prod.ml));
+                this.productForm = {
+                    sku: prod.sku,
+                    name: prod.name,
+                    ml: prod.ml,
+                    category: prod.category,
+                    price: prod.price,
+                    hpp: prod.hpp,
+                    stock: prod.stock,
+                    minStock: prod.minStock,
+                    notes: prod.notes || '',
+                    autoPush: true,
+                };
+                this.productModalOpen = true;
+            },
+
+            generateAutoSku() {
+                const clean = (this.productForm.name || 'PAR').replace(/[^a-zA-Z]/g, '').toUpperCase();
+                const code = (clean.slice(0, 3) || 'NEW').padEnd(3, 'X');
+                const ml = Number(this.productForm.ml) > 0 ? Math.round(Number(this.productForm.ml)) : 50;
+                this.productForm.sku = `NP-${code}-${ml}`;
+            },
+
+            saveProduct(keepOpen) {
+                const sku = this.productForm.sku.trim().toUpperCase();
+                const name = this.productForm.name.trim();
+                const ml = Math.round(Number(this.productForm.ml) || 0);
+                if (!sku || !name) {
+                    this.notify('Nama Aroma dan Kode SKU wajib diisi');
+                    return;
+                }
+                if (ml < 1) {
+                    this.notify('Ukuran botol wajib diisi minimal 1 ml');
+                    return;
+                }
+
+                if (this.editingSku) {
+                    const target = this.products.find((p) => p.sku === this.editingSku);
+                    if (target) {
+                        const oldPrice = target.price;
+                        const oldMin = target.minStock;
+                        target.name = name;
+                        target.ml = ml;
+                        target.category = this.productForm.category;
+                        target.price = Number(this.productForm.price) || 0;
+                        target.hpp = Number(this.productForm.hpp) || 0;
+                        target.stock = Number(this.productForm.stock) || 0;
+                        target.minStock = Number(this.productForm.minStock) || 1;
+                        target.notes = this.productForm.notes;
+
+                        this.pushAuditLog(
+                            'Perubahan Data Master Produk',
+                            'Master Produk',
+                            'bg-[#e5e5ec] text-[#111114]',
+                            `${target.sku} • ${target.name} ${target.ml}ml`,
+                            [
+                                { label: 'Harga Jual:', before: this.formatRp(oldPrice), after: this.formatRp(target.price), highlight: 'green' },
+                                { label: 'Batas Min Stok:', before: `${oldMin} pcs`, after: `${target.minStock} pcs`, highlight: 'green' },
+                            ]
+                        );
+                    }
+                    this.productModalOpen = false;
+                    this.notify(`Perubahan ${sku} berhasil disimpan`);
+                } else {
+                    if (this.products.some((p) => p.sku === sku)) {
+                        this.notify(`SKU ${sku} sudah terdaftar di Master Produk`);
+                        return;
+                    }
+                    const newProd = {
+                        sku,
+                        name,
+                        ml,
+                        category: this.productForm.category,
+                        price: Number(this.productForm.price) || 0,
+                        hpp: Number(this.productForm.hpp) || 0,
+                        stock: Number(this.productForm.stock) || 0,
+                        minStock: Number(this.productForm.minStock) || 1,
+                        notes: this.productForm.notes,
+                    };
+                    this.products.unshift(newProd);
+                    this.pushAuditLog(
+                        'Penambahan Varian Produk Baru',
+                        'Master Produk',
+                        'bg-[#e5e5ec] text-[#111114]',
+                        `${newProd.sku} • ${newProd.name} ${newProd.ml}ml`,
+                        [
+                            { label: 'Stok Awal:', before: '', after: `${newProd.stock} pcs`, highlight: 'green' },
+                            { label: 'Harga Jual:', before: '', after: this.formatRp(newProd.price), highlight: 'dark' },
+                        ]
+                    );
+                    this.notify(`Produk ${newProd.name} (${sku}) berhasil ditambahkan`);
+                    if (keepOpen) {
+                        this.productForm.name = '';
+                        this.productForm.sku = '';
+                    } else {
+                        this.productModalOpen = false;
+                    }
+                }
+            },
+
+            confirmCsvImport() {
+                let imported = 0;
+                this.csvPreviewRows.forEach((row) => {
+                    if (row.valid && !this.products.some((p) => p.sku === row.sku)) {
+                        this.products.push({
+                            sku: row.sku,
+                            name: row.name,
+                            ml: row.ml,
+                            category: row.category,
+                            price: row.price,
+                            hpp: row.hpp,
+                            stock: row.stock,
+                            minStock: row.minStock,
+                            notes: 'Imported via CSV',
+                        });
+                        row.valid = false;
+                        imported++;
+                    }
+                });
+                this.csvModalOpen = false;
+                if (imported > 0) {
+                    this.notify(`${imported} produk valid dari CSV berhasil diimpor`);
+                } else {
+                    this.notify('Semua SKU valid dari CSV sudah diimpor');
+                }
+            },
+
+            submitRestock() {
+                const qty = Number(this.restockForm.qty) || 0;
+                if (qty <= 0) {
+                    this.notify('Jumlah masuk harus minimal 1 pcs');
+                    return;
+                }
+                const p = this.restockProduct;
+                const oldStock = p.stock;
+                const oldHpp = p.hpp;
+                const newHpp = this.restockNewHpp;
+                const totalCost = this.restockTotalCost;
+                const poCode = (this.restockForm.note.split('•')[0] || 'PO-2612-08').trim();
+
+                p.stock = oldStock + qty;
+                p.hpp = newHpp;
+
+                this.restockHistory.unshift({
+                    variant: `${p.name} ${p.ml}ml`,
+                    po: poCode,
+                    sku: p.sku,
+                    date: '17 Des 2026',
+                    qty,
+                    total: totalCost,
+                    unitPrice: Number(this.restockForm.buyPrice) || 0,
+                });
+
+                this.mutations.unshift({
+                    time: '17 Des 16:50',
+                    variant: `${p.name} ${p.ml}ml`,
+                    sku: p.sku,
+                    typeGroup: 'Restock',
+                    typeLabel: 'Restock',
+                    badgeClass: 'bg-[#f0fdf4] text-[#16a34a]',
+                    ref: poCode,
+                    delta: qty,
+                    balance: p.stock,
+                    pic: 'Ibu Caca',
+                });
+
+                this.pushAuditLog(
+                    `Pencatatan Barang Masuk (${poCode})`,
+                    'Barang Masuk',
+                    'bg-[#f0fdf4] text-[#16a34a]',
+                    `${p.sku} • ${p.name} ${p.ml}ml`,
+                    [
+                        { label: 'Stok Tersedia:', before: `${oldStock} pcs`, after: `${p.stock} pcs (+${qty})`, highlight: 'green' },
+                        { label: 'HPP Avg:', before: this.formatRp(oldHpp), after: this.formatRp(newHpp), highlight: 'green' },
+                    ]
+                );
+
+                this.notify(`Restock +${qty} pcs ${p.name} disimpan & stok di-push ke Marketplace`);
+            },
+
+            submitOpname() {
+                const p = this.opnameProduct;
+                const oldStock = p.stock;
+                const actual = Math.max(0, Number(this.opnameForm.actualStock) || 0);
+                const diff = actual - oldStock;
+                const refCode = `OPN-2612-0${this.auditLogs.length + 1}`;
+
+                p.stock = actual;
+
+                this.mutations.unshift({
+                    time: '17 Des 16:52',
+                    variant: `${p.name} ${p.ml}ml`,
+                    sku: p.sku,
+                    typeGroup: 'Opname',
+                    typeLabel: 'Opname',
+                    badgeClass: 'bg-[#fff7ed] text-[#ea580c]',
+                    ref: refCode,
+                    delta: diff,
+                    balance: actual,
+                    pic: 'Ibu Caca',
+                });
+
+                this.pushAuditLog(
+                    `Penyesuaian ${this.opnameForm.reason} (${refCode})`,
+                    'Stock Opname',
+                    'bg-[#fff7ed] text-[#ea580c]',
+                    `${p.sku} • ${p.name} ${p.ml}ml`,
+                    [
+                        { label: 'Stok Sistem:', before: `${oldStock} pcs`, after: `${actual} pcs (${diff >= 0 ? '+' : ''}${diff})`, highlight: 'green' },
+                        { label: 'Alasan:', before: '', after: this.opnameForm.note || this.opnameForm.reason, highlight: 'dark' },
+                    ]
+                );
+
+                this.notify(`Penyesuaian stok ${p.sku} (${diff >= 0 ? '+' : ''}${diff} pcs) tercatat di Audit Log`);
+            },
+
+            pushAuditLog(title, module, moduleClass, target, chips) {
+                const nextId = `AUD-2026-${String(this.auditLogs.length + 1).padStart(3, '0')}`;
+                this.auditLogs.unshift({
+                    id: nextId,
+                    initials: 'IC',
+                    actorName: 'Ibu Caca',
+                    actor: 'Ibu Caca (Owner)',
+                    title,
+                    module,
+                    moduleClass,
+                    target,
+                    timestamp: '17 Des 2026 • Baru saja',
+                    chips,
+                    meta: 'IP 103.144.22.18 • Web Dashboard',
+                });
+            },
+
+            formatRp(amount) {
+                const n = Math.round(Number(amount) || 0);
+                return 'Rp ' + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+            },
+
+            exportKartuStok(format) {
+                const rows = this.filteredMutations;
+                const file = window.noireExport.run(format, {
+                    filename: 'noire-kartu-stok',
+                    title: 'Laporan Kartu Stok - Mutasi Real-Time',
+                    subtitle: `Filter: ${this.mutationTypeFilter} | SKU: ${this.mutationSkuFilter}`,
+                    summary: [
+                        { label: 'Total Mutasi', value: `${rows.length} catatan` },
+                        { label: 'Gudang', value: 'WH-BGR-01 Bogor' },
+                    ],
+                    headers: ['Waktu', 'SKU', 'Varian', 'Tipe', 'Referensi', 'Perubahan', 'Saldo', 'PIC'],
+                    rows: rows.map((m) => [
+                        m.time,
+                        m.sku,
+                        m.product,
+                        m.type,
+                        m.ref,
+                        `${m.delta > 0 ? '+' : ''}${m.delta} pcs`,
+                        `${m.balance} pcs`,
+                        m.pic,
+                    ]),
+                });
+                this.notify(`Berhasil mengunduh ${file}`);
+            },
+
+            exportAuditLog(format) {
+                const rows = this.filteredAuditLogs;
+                const file = window.noireExport.run(format, {
+                    filename: 'noire-audit-log',
+                    title: 'Laporan Audit Log Sistem Inventori',
+                    subtitle: `Filter Modul: ${this.auditModuleFilter} (${rows.length} aktivitas)`,
+                    summary: [
+                        { label: 'Total Aktivitas', value: `${rows.length} log` },
+                        { label: 'Keamanan', value: 'Immutable & Terenkripsi' },
+                    ],
+                    headers: ['ID Audit', 'Waktu', 'Aktor', 'Modul', 'Aktivitas', 'Target'],
+                    rows: rows.map((l) => [l.id, l.timestamp, l.actor, l.module, l.title, l.target]),
+                });
+                this.notify(`Berhasil mengunduh ${file}`);
+            },
+
+            notify(message) {
+                this.toast.message = message;
+                this.toast.show = true;
+                clearTimeout(this.toast.timer);
+                this.toast.timer = setTimeout(() => {
+                    this.toast.show = false;
+                }, 2800);
+            },
+        };
+    }
+</script>
+    </div>
+</body>
+</html>

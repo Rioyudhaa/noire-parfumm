@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+
+    <title>Marketplace — Noire Parfum</title>
+
+    <style>
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-C38fXH4l.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-CyCys3Eg.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-Cerq10X2.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-BL9OpVg8.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-LgqL8muc.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-CiBQ2DWP.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-Yt3aPRUw.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-BLAVimhd.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-plus-jakarta-sans {
+  font-family: var(--font-plus-jakarta-sans);
+}
+</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+<body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
+    
+    <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
+        <header class="noire-header sticky top-3 z-30 flex h-[56px] items-center justify-between px-3.5 sm:top-5 sm:h-[64px] sm:px-[16px]">
+            
+            <a href="/dashboard" data-noire-pjax class="flex shrink-0 items-center pl-1 sm:pl-[4px]">
+                <img
+                    src="/images/noire-logo.png?v=1797412136"
+                    alt="NOIRE Parfum"
+                    class="h-8 w-auto object-contain"
+                >
+            </a>
+
+            
+                        <nav
+                id="noire-main-nav"
+                class="relative hidden h-[44px] items-center gap-[2px] rounded-full bg-[#f4f4f6] p-[4px] lg:flex"
+                aria-label="Navigasi Utama"
+                data-current-nav="3"
+            >
+                <span id="noire-nav-pill" class="noire-nav-pill" style="opacity: 0;" aria-hidden="true"></span>
+                                                        <a
+                        href="/dashboard"
+                        data-noire-nav
+                        data-nav-index="0"
+                        data-nav-path="/dashboard"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Dashboard
+                    </a>
+                                                        <a
+                        href="/penjualan"
+                        data-noire-nav
+                        data-nav-index="1"
+                        data-nav-path="/penjualan"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Penjualan
+                    </a>
+                                                        <a
+                        href="/inventori"
+                        data-noire-nav
+                        data-nav-index="2"
+                        data-nav-path="/inventori"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Inventori
+                    </a>
+                                                        <a
+                        href="/marketplace"
+                        data-noire-nav
+                        data-nav-index="3"
+                        data-nav-path="/marketplace"
+                         aria-current="page"                         class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-white"
+                    >
+                        Marketplace
+                    </a>
+                                                        <a
+                        href="/pembeli"
+                        data-noire-nav
+                        data-nav-index="4"
+                        data-nav-path="/pembeli"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Pembeli
+                    </a>
+                            </nav>
+            <script>
+                (function () {
+                    var nav = document.getElementById('noire-main-nav');
+                    var pill = document.getElementById('noire-nav-pill');
+                    if (!nav || !pill) return;
+                    var active = nav.querySelector('a[aria-current="page"]');
+                    if (active && active.offsetWidth > 0) {
+                        pill.style.width = active.offsetWidth + 'px';
+                        pill.style.height = active.offsetHeight + 'px';
+                        pill.style.transform = 'translate3d(' + active.offsetLeft + 'px,' + active.offsetTop + 'px,0)';
+                        pill.style.opacity = '1';
+                    }
+                })();
+            </script>
+
+            
+            <div class="relative flex items-center gap-2">
+                <button
+                    type="button"
+                    @click="profileMenuOpen = !profileMenuOpen"
+                    @click.outside="profileMenuOpen = false"
+                    class="hidden h-[44px] cursor-pointer items-center gap-[10px] rounded-full bg-[#f4f4f6] py-[6px] pl-[6px] pr-[12px] transition-colors hover:bg-[#ececf0] sm:flex"
+                >
+                    <span class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white">
+                        IC
+                    </span>
+                    <span class="flex flex-col items-start text-left">
+                        <span class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Ibu Caca</span>
+                        <span class="font-sans text-[10px] font-medium leading-[12.5px] text-[#8e8e98]">Owner</span>
+                    </span>
+                    <span class="pl-[2px]">
+                        <img
+                            src="/images/icons/dashboard/chevron-down-profile.svg"
+                            alt=""
+                            class="block size-[14px] shrink-0 transition-transform duration-150"
+                            :class="profileMenuOpen && 'rotate-180'"
+                        >
+                    </span>
+                </button>
+
+                
+                <div
+                    x-show="profileMenuOpen"
+                    x-cloak
+                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                    x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                    x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                    x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                    class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
+                >
+                    <a
+                        href="/bot-sistem"
+                        data-noire-pjax
+                        @click="profileMenuOpen = false"
+                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                    >
+                        <span>Bot &amp; Pengaturan</span>
+                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                    </a>
+                    <button
+                        type="button"
+                        @click="profileMenuOpen = false; logoutModalOpen = true"
+                        class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
+                    >
+                        Keluar
+                    </button>
+                </div>
+
+                <button
+                    type="button"
+                    @click="mobileMenuOpen = !mobileMenuOpen"
+                    class="flex size-9 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[#111114] transition hover:bg-[#ececf0] sm:size-10 lg:hidden"
+                    aria-label="Buka menu navigasi"
+                >
+                    <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        
+        <nav
+            x-show="mobileMenuOpen"
+            x-cloak
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[130ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.98] -translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[90ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.98] -translate-y-1"
+            class="noire-card mt-2.5 flex origin-top flex-col gap-1 p-2.5 shadow-[0px_14px_34px_rgba(15,15,20,0.10)] lg:hidden"
+            aria-label="Navigasi Mobile"
+        >
+            
+            <div class="mb-1 flex items-center gap-2.5 rounded-2xl bg-[#f7f7f9] px-3 py-2.5 sm:hidden">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[11px] font-bold text-white">
+                    IC
+                </span>
+                <div class="min-w-0">
+                    <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]">Ibu Caca</p>
+                    <p class="font-sans text-[10.5px] font-medium leading-[14px] text-[#8e8e98]">Owner &bull; Noire Parfum</p>
+                </div>
+            </div>
+                                            <a
+                    href="/dashboard"
+                    data-noire-mobile-nav
+                    data-nav-path="/dashboard"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Dashboard
+                </a>
+                                            <a
+                    href="/penjualan"
+                    data-noire-mobile-nav
+                    data-nav-path="/penjualan"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Penjualan
+                </a>
+                                            <a
+                    href="/inventori"
+                    data-noire-mobile-nav
+                    data-nav-path="/inventori"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Inventori
+                </a>
+                                            <a
+                    href="/marketplace"
+                    data-noire-mobile-nav
+                    data-nav-path="/marketplace"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors bg-[#0e0e11] text-white"
+                >
+                    Marketplace
+                </a>
+                                            <a
+                    href="/pembeli"
+                    data-noire-mobile-nav
+                    data-nav-path="/pembeli"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Pembeli
+                </a>
+                        <div class="my-1 border-t border-[#0000000a]"></div>
+            <a
+                href="/bot-sistem"
+                data-noire-mobile-nav
+                data-nav-path="/bot-sistem"
+                @click="mobileMenuOpen = false"
+                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+            >
+                <span>Bot &amp; Pengaturan</span>
+                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+            </a>
+            <button
+                type="button"
+                @click="mobileMenuOpen = false; logoutModalOpen = true"
+                class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
+            >
+                Keluar
+            </button>
+        </nav>
+
+        
+        <main id="noire-main-content" class="noire-enter-fade mt-[14px] sm:mt-[20px]">
+            <div x-data="noireMarketplace()" class="relative">
+    
+    <div
+        x-show="toast.show"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[140ms] will-change-transform"
+        x-transition:enter-start="opacity-0 translate-y-2 scale-[0.97]"
+        x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+        x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+        x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+        x-transition:leave-end="opacity-0 translate-y-1.5 scale-[0.97]"
+        class="fixed bottom-4 left-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-[#0e0e11] px-4 py-2.5 text-white shadow-[0px_8px_24px_rgba(14,14,17,0.22)] sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-md sm:rounded-full"
+    >
+        <span class="size-2 shrink-0 rounded-full bg-[#16a34a]"></span>
+        <span class="font-display text-xs font-semibold" x-text="toast.message"></span>
+    </div>
+
+    
+    <section class="grid grid-cols-1 gap-[16px] sm:grid-cols-2 xl:grid-cols-4">
+        
+        <div class="flex min-h-[102px] flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <p class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">OAuth Partner Center</p>
+            <div class="flex items-center justify-between pt-[12px]">
+                <p class="font-display text-[18px] font-bold leading-[28px] text-[#111114]" x-text="`${connectedStoresCount} Toko Aktif`"></p>
+                <span class="rounded-full bg-[#dcfce7] px-[10px] py-[2px] font-sans text-[10px] font-semibold leading-[15px] text-[#16a34a]">
+                    OAuth 2.0
+                </span>
+            </div>
+        </div>
+
+        
+        <button
+            type="button"
+            @click="activeTab = 'sku'"
+            class="flex min-h-[102px] cursor-pointer flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] text-left shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] transition hover:border-[#0f0f141a]"
+        >
+            <p class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">SKU Live Terpetakan</p>
+            <div class="flex items-baseline gap-[8px] pt-[12px]">
+                <p class="font-display text-[24px] font-bold leading-[32px] text-[#111114]" x-text="`${mappedCount}/${skuMappings.length}`"></p>
+                <span class="font-sans text-[12px] font-semibold leading-[16px] text-[#16a34a]">Auto-Push</span>
+            </div>
+        </button>
+
+        
+        <button
+            type="button"
+            @click="activeTab = 'queue'"
+            class="flex min-h-[102px] cursor-pointer flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] text-left shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] transition hover:border-[#0f0f141a]"
+        >
+            <p class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Antrean Queue Worker</p>
+            <div class="flex items-baseline gap-[8px] pt-[12px]">
+                <p
+                    class="font-display text-[24px] font-bold leading-[32px]"
+                    :class="failedJobsCount > 0 ? 'text-[#e5484d]' : 'text-[#16a34a]'"
+                    x-text="`${failedJobsCount} Gagal`"
+                ></p>
+                <span class="font-sans text-[12px] font-normal leading-[16px] text-[#8e8e98]" x-text="`dari ${queueJobs.length} job`"></span>
+            </div>
+        </button>
+
+        
+        <div class="flex min-h-[102px] flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <p class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Rate Limit &amp; Sync (15m)</p>
+            <div class="flex items-center gap-[8px] pt-[12px]">
+                <div class="h-[8px] flex-1 overflow-hidden rounded-full bg-[#f4f4f6]">
+                    <div
+                        class="noire-bar-fill-x h-[8px] rounded-full bg-gradient-to-b from-[#ffd479] via-[#ff7a2f] via-[55%] to-[#e63b1a] transition-all duration-300"
+                        :style="`width: ${Math.min(100, rateLimitUsed)}%; --chart-delay: 100ms;`"
+                    ></div>
+                </div>
+                <span class="shrink-0 font-mono text-[12px] font-bold leading-[16px] text-[#111114]" x-text="`${rateLimitUsed}/100`"></span>
+            </div>
+        </div>
+    </section>
+
+    
+    <div class="mt-[16px] flex flex-wrap items-center justify-between gap-3">
+        <div class="max-w-full overflow-x-auto no-scrollbar rounded-full">
+            <div
+                x-sliding-pill="activeTab"
+                class="inline-flex items-center whitespace-nowrap rounded-full border border-[#0000000a] bg-white p-[4px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+            >
+                <button
+                    type="button"
+                    data-pill-key="oauth"
+                    @click="activeTab = 'oauth'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'oauth' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    OAuth &amp; Webhook
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="sku"
+                    @click="activeTab = 'sku'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'sku' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Pemetaan SKU
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="queue"
+                    @click="activeTab = 'queue'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'queue' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                    x-text="`Queue Worker (${failedJobsCount})`"
+                ></button>
+            </div>
+        </div>
+
+        
+        <div x-show="activeTab !== 'sku'" class="flex items-center gap-[8px]">
+            <button
+                type="button"
+                @click="syncAllNow()"
+                class="inline-flex cursor-pointer items-center gap-[6px] rounded-full bg-[#0e0e11] px-[16px] py-[8px] font-display text-[12px] font-semibold leading-[16px] text-white transition hover:opacity-90"
+            >
+                <img
+                    src="/images/icons/marketplace/refresh-sync.svg"
+                    alt=""
+                    class="block size-[14px] shrink-0"
+                    :class="isSyncing && 'animate-spin'"
+                >
+                <span>Sinkron Ulang Semua</span>
+            </button>
+        </div>
+
+        
+        <div x-show="activeTab === 'sku'" x-cloak class="flex flex-wrap items-center gap-[8px]">
+            <button
+                type="button"
+                @click="autoMatchSku()"
+                class="cursor-pointer rounded-full border border-[#0000000a] bg-white px-[16px] py-[8px] font-display text-[12px] font-semibold leading-[16px] text-[#111114] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] transition hover:bg-[#fafafc]"
+            >
+                Auto-Match SKU
+            </button>
+            <button
+                type="button"
+                @click="pushAllMapped()"
+                class="cursor-pointer rounded-full bg-[#0e0e11] px-[16px] py-[8px] font-display text-[12px] font-semibold leading-[16px] text-white transition hover:opacity-90"
+                x-text="`Push Stok Semua (${mappedCount} SKU)`"
+            ></button>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'oauth'"
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] grid grid-cols-1 items-stretch gap-[16px] lg:grid-cols-2"
+    >
+        
+        <div class="flex flex-col rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <div class="flex h-[32px] items-center justify-between gap-2">
+                <h2 class="font-display text-[16px] font-bold leading-[24px] text-[#111114]">Koneksi OAuth Toko</h2>
+                <button
+                    type="button"
+                    @click="connectModalOpen = true"
+                    class="cursor-pointer rounded-full bg-[#0e0e11] px-[14px] py-[7px] font-sans text-[11.5px] font-semibold leading-[16px] text-white transition hover:opacity-90"
+                >
+                    + Hubungkan Toko
+                </button>
+            </div>
+
+            <div class="mt-[12px] flex flex-col gap-[12px]">
+                <template x-for="store in stores" :key="store.id">
+                    <div class="flex flex-wrap items-center justify-between gap-3 rounded-[18px] bg-[#f7f7f9] p-[16px]">
+                        <div>
+                            <div class="flex items-center gap-[8px]">
+                                <span class="font-display text-[12px] font-bold leading-[16px] text-[#111114]" x-text="store.name"></span>
+                                <span
+                                    class="rounded-full px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[15px]"
+                                    :class="store.connected ? 'bg-[#dcfce7] text-[#16a34a]' : 'bg-[#f4f4f6] text-[#8e8e98]'"
+                                    x-text="store.connected ? 'Connected' : 'Terputus'"
+                                ></span>
+                            </div>
+                            <p class="mt-[2px] font-mono text-[11px] font-normal leading-[16.5px] text-[#8e8e98]" x-text="`${store.storeId} • Exp ${store.expiry}`"></p>
+                        </div>
+
+                        <button
+                            type="button"
+                            @click="toggleStoreConnection(store.id)"
+                            class="cursor-pointer rounded-full px-[14px] py-[6px] font-sans text-[11px] font-semibold leading-[16.5px] transition"
+                            :class="store.connected ? 'bg-[#fff5f5] text-[#e5484d] hover:bg-[#feecec]' : 'bg-[#0e0e11] text-white hover:opacity-90'"
+                            x-text="store.connected ? 'Putus' : 'Hubungkan'"
+                        ></button>
+                    </div>
+                </template>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <div>
+                <h2 class="font-display text-[16px] font-bold leading-[24px] text-[#111114]">Simulasi Webhook &amp; Import CSV</h2>
+                <p class="font-sans text-[12px] font-normal leading-[16px] text-[#8e8e98]">
+                    Potong stok otomatis saat pesanan masuk dari TikTok Shop / Tokopedia
+                </p>
+
+                
+                <div class="mt-[16px] grid grid-cols-1 gap-[10px] sm:grid-cols-2">
+                    
+                    <div class="relative" @click.outside="openDropdown === 'webhookCh' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'webhookCh' ? null : 'webhookCh'"
+                            class="flex h-[34px] w-full cursor-pointer items-center justify-between gap-2 rounded-[16px] bg-[#f4f4f6] px-[16px] font-sans text-[12px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                        >
+                            <span x-text="webhookForm.channel"></span>
+                            <img
+                                src="/images/icons/dashboard/chevron-down-sm.svg"
+                                alt=""
+                                class="block h-[6px] w-[10px] shrink-0 transition-transform"
+                                :class="openDropdown === 'webhookCh' && 'rotate-180'"
+                            >
+                        </button>
+                        <div
+                            x-show="openDropdown === 'webhookCh'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 origin-top p-1.5"
+                        >
+                            <template x-for="ch in ['TikTok Shop', 'Tokopedia', 'Shopee']" :key="ch">
+                                <button
+                                    type="button"
+                                    @click="webhookForm.channel = ch; openDropdown = null"
+                                    class="flex w-full cursor-pointer rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="webhookForm.channel === ch ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                    x-text="ch"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+
+                    
+                    <input
+                        type="number"
+                        min="1"
+                        x-model.number="webhookForm.qty"
+                        class="h-[34px] w-full rounded-[16px] bg-[#f4f4f6] px-[14px] font-mono text-[12px] text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                    >
+
+                    
+                    <div class="relative sm:col-span-2" @click.outside="openDropdown === 'webhookSku' && (openDropdown = null)">
+                        <button
+                            type="button"
+                            @click="openDropdown = openDropdown === 'webhookSku' ? null : 'webhookSku'"
+                            class="flex h-[34px] w-full cursor-pointer items-center justify-between gap-2 rounded-[16px] bg-[#f4f4f6] px-[16px] font-sans text-[12px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                        >
+                            <span class="truncate" x-text="`${selectedWebhookSku.sku} — ${selectedWebhookSku.variant} (Stok: ${selectedWebhookSku.stock})`"></span>
+                            <img
+                                src="/images/icons/dashboard/chevron-down-sm.svg"
+                                alt=""
+                                class="block h-[6px] w-[10px] shrink-0 transition-transform"
+                                :class="openDropdown === 'webhookSku' && 'rotate-180'"
+                            >
+                        </button>
+                        <div
+                            x-show="openDropdown === 'webhookSku'"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 max-h-56 origin-top overflow-y-auto p-1.5"
+                        >
+                            <template x-for="item in skuMappings" :key="'wh-'+item.sku">
+                                <button
+                                    type="button"
+                                    @click="webhookForm.sku = item.sku; openDropdown = null"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="webhookForm.sku === item.sku ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                >
+                                    <span x-text="`${item.sku} — ${item.variant}`"></span>
+                                    <span class="font-mono text-[10.5px] opacity-80" x-text="`Stok: ${item.stock}`"></span>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mt-[16px] grid grid-cols-1 gap-[8px] sm:grid-cols-2">
+                <button
+                    type="button"
+                    @click="sendSimulatedWebhook()"
+                    class="flex h-[36px] cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-semibold leading-[16px] text-white transition hover:opacity-90"
+                >
+                    Kirim Webhook Order
+                </button>
+                <button
+                    type="button"
+                    @click="notify('Import CSV Seller Center siap diproses')"
+                    class="flex h-[36px] cursor-pointer items-center justify-center rounded-full bg-[#f2f2f5] font-display text-[12px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
+                >
+                    Import CSV Seller Center
+                </button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'sku'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+    >
+        <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-[8px]">
+                <h2 class="font-display text-[15px] font-bold text-[#111114]">Pemetaan SKU Internal &harr; Marketplace</h2>
+                <span class="rounded-full bg-[#f0fdf4] px-[10px] py-[2px] font-sans text-[10.5px] font-semibold text-[#16a34a]" x-text="`${mappedCount}/${skuMappings.length} Terpetakan`"></span>
+                <span
+                    x-show="unmappedCount > 0"
+                    class="rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[2px] font-sans text-[10.5px] font-semibold text-[#e5484d]"
+                    x-text="`${unmappedCount} Belum Dipetakan`"
+                ></span>
+            </div>
+            <span class="font-mono text-[10.5px] text-[#8e8e98]" x-text="`Terakhir sinkron: ${lastSyncedAt}`"></span>
+        </div>
+
+        <div class="mt-[16px] overflow-x-auto">
+            <table class="w-full min-w-[960px] border-collapse text-left">
+                <thead>
+                    <tr class="border-b border-[#0000000d]">
+                        <th class="px-[12px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">SKU INTERNAL</th>
+                        <th class="px-[12px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">VARIAN NOIRE PARFUM</th>
+                        <th class="px-[12px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">TIKTOK SHOP SELLER SKU</th>
+                        <th class="px-[12px] py-[10px] font-sans text-[10px] font-bold uppercase text-[#8e8e98]">TOKOPEDIA UNIFIED SKU</th>
+                        <th class="px-[12px] py-[10px] text-right font-sans text-[10px] font-bold uppercase text-[#8e8e98]">STOK LIVE</th>
+                        <th class="px-[12px] py-[10px] text-center font-sans text-[10px] font-bold uppercase text-[#8e8e98]">STATUS SYNC</th>
+                        <th class="px-[12px] py-[10px] text-right font-sans text-[10px] font-bold uppercase text-[#8e8e98]">AKSI</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-[#f1f1f5]">
+                    <template x-for="item in skuMappings" :key="item.sku">
+                        <tr :class="!item.mapped ? 'bg-[#fff9f9]' : 'hover:bg-[#fafafc]'">
+                            <td class="px-[12px] py-[14px] font-mono text-[11.5px] font-bold text-[#111114]" x-text="item.sku"></td>
+                            <td class="px-[12px] py-[14px] font-display text-[12.5px] font-bold text-[#111114]" x-text="item.variant"></td>
+                            <td class="px-[12px] py-[14px] font-mono text-[11px]" :class="item.mapped ? 'text-[#111114]' : 'text-[#e5484d]'" x-text="item.mapped ? item.tiktokSku : '— Belum terhubung —'"></td>
+                            <td class="px-[12px] py-[14px] font-mono text-[11px]" :class="item.mapped ? 'text-[#111114]' : 'text-[#e5484d]'" x-text="item.mapped ? item.tokopediaSku : '— Belum terhubung —'"></td>
+                            <td class="px-[12px] py-[14px] text-right font-mono text-[11.5px] font-bold" :class="item.stock < item.minStock ? 'text-[#e5484d]' : 'text-[#16a34a]'" x-text="`${item.stock} pcs`"></td>
+                            <td class="px-[12px] py-[14px] text-center">
+                                <template x-if="item.mapped">
+                                    <span class="inline-flex rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#16a34a]">
+                                        Auto-Push Aktif
+                                    </span>
+                                </template>
+                                <template x-if="!item.mapped">
+                                    <span class="inline-flex rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#e5484d]">
+                                        Belum Dipetakan
+                                    </span>
+                                </template>
+                            </td>
+                            <td class="px-[12px] py-[14px] text-right">
+                                <template x-if="!item.mapped">
+                                    <button
+                                        type="button"
+                                        @click="openMapModal(item)"
+                                        class="cursor-pointer rounded-full bg-[#0e0e11] px-[14px] py-[6px] font-display text-[11px] font-semibold text-white transition hover:opacity-90"
+                                    >
+                                        Petakan SKU
+                                    </button>
+                                </template>
+                                <template x-if="item.mapped">
+                                    <div class="inline-flex items-center gap-[6px]">
+                                        <button
+                                            type="button"
+                                            @click="pushSingleSku(item)"
+                                            class="cursor-pointer rounded-full bg-[#f2f2f5] px-[12px] py-[5px] font-sans text-[11px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                                        >
+                                            Push
+                                        </button>
+                                        <button
+                                            type="button"
+                                            @click="openMapModal(item)"
+                                            class="cursor-pointer rounded-full bg-[#f2f2f5] px-[12px] py-[5px] font-sans text-[11px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                                        >
+                                            Ubah
+                                        </button>
+                                    </div>
+                                </template>
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'queue'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-y-1.5"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        class="mt-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+    >
+        <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-[10px]">
+                <h2 class="font-display text-[15px] font-bold text-[#111114]">Antrean Sinkronisasi &amp; Webhook Worker</h2>
+                <span class="rounded-full bg-[#f0fdf4] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#16a34a]">
+                    Worker Online &bull; Redis Queue
+                </span>
+            </div>
+            <span class="font-mono text-[10.5px] text-[#8e8e98]" x-text="`Auto-retry eksponensial (maks 3x) • Rate limit ${rateLimitUsed}/100 req/15m`"></span>
+        </div>
+
+        <div class="mt-[16px] flex flex-col gap-[12px]">
+            <template x-for="job in queueJobs" :key="job.id">
+                <div
+                    class="rounded-[18px] border p-[16px] transition"
+                    :class="job.status === 'failed' ? 'border-[#f3b3b3] bg-[#fff9f9]' : 'border-[#0000000a] bg-[#f7f7f9]'"
+                >
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap items-center gap-[10px]">
+                            <span
+                                class="rounded-full px-[10px] py-[3px] font-mono text-[10px] font-bold"
+                                :class="job.status === 'failed' ? 'bg-[#0e0e11] text-white' : 'bg-[#e5e5ec] text-[#111114]'"
+                                x-text="job.id"
+                            ></span>
+                            <p class="font-display text-[13px] font-bold text-[#111114]" x-text="job.title"></p>
+                        </div>
+
+                        <div class="flex items-center gap-[8px]">
+                            <template x-if="job.status === 'failed'">
+                                <span class="rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#e5484d]" x-text="job.statusLabel"></span>
+                            </template>
+                            <template x-if="job.status === 'done'">
+                                <span class="rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#16a34a]">Selesai</span>
+                            </template>
+
+                            <template x-if="job.status === 'failed'">
+                                <button
+                                    type="button"
+                                    @click="retryJob(job.id)"
+                                    class="cursor-pointer rounded-full bg-[#0e0e11] px-[14px] py-[6px] font-display text-[11px] font-semibold text-white transition hover:opacity-90"
+                                >
+                                    Retry Sekarang
+                                </button>
+                            </template>
+                            <template x-if="job.status === 'done'">
+                                <button
+                                    type="button"
+                                    @click="openPayload(job)"
+                                    class="cursor-pointer rounded-full border border-[#0000000a] bg-white px-[12px] py-[5px] font-sans text-[11px] font-semibold text-[#111114] transition hover:bg-[#f2f2f5]"
+                                >
+                                    Log Payload
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+
+                    <div class="mt-[10px] flex flex-wrap items-center justify-between gap-2 rounded-[12px] bg-white px-[14px] py-[10px]">
+                        <p
+                            class="font-sans text-[11px]"
+                            :class="job.status === 'failed' ? 'font-medium text-[#e5484d]' : 'text-[#8e8e98]'"
+                            x-text="job.detail"
+                        ></p>
+                        <span class="font-mono text-[10px] text-[#8e8e98]" x-text="job.meta"></span>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="connectModalOpen"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="connectModalOpen = false"
+        @keydown.escape.window="connectModalOpen = false"
+    >
+        <div
+            x-show="connectModalOpen"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[580px] overflow-y-auto rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+        >
+            
+            <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-[12px]">
+                    <span class="flex size-[38px] shrink-0 items-center justify-center rounded-[12px] bg-[#0e0e11] text-white">
+                        <svg class="size-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                        </svg>
+                    </span>
+                    <div>
+                        <h3 class="font-display text-[16px] font-bold leading-[20px] text-[#111114]">Hubungkan Toko &amp; Konfigurasi API</h3>
+                        <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Otorisasi OAuth 2.0, Webhook HMAC &amp; aturan stok anti-oversell</p>
+                    </div>
+                </div>
+                <button
+                    type="button"
+                    @click="connectModalOpen = false"
+                    class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                >&times;</button>
+            </div>
+
+            <div class="mt-[18px] space-y-[16px]">
+                
+                <div>
+                    <p class="mb-[8px] font-sans text-[11.5px] font-semibold text-[#111114]">1. Pilih Platform Marketplace <span class="text-[#e5484d]">*</span></p>
+                    <div class="grid grid-cols-1 gap-[10px] sm:grid-cols-2">
+                        <button
+                            type="button"
+                            @click="connectForm.platform = 'tiktok-tokopedia'"
+                            class="cursor-pointer rounded-[16px] p-[14px] text-left transition"
+                            :class="connectForm.platform === 'tiktok-tokopedia' ? 'border-[1.5px] border-[#0e0e11] bg-white' : 'border border-[#00000008] bg-[#f7f7f9] hover:bg-[#f1f1f5]'"
+                        >
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-display text-[12.5px] font-bold text-[#111114]">TikTok Shop &times; Tokopedia</span>
+                                <span class="rounded-full bg-[#0e0e11] px-[8px] py-[2px] font-sans text-[9.5px] font-semibold text-white">Unified API</span>
+                            </div>
+                            <p class="mt-[4px] font-sans text-[10.5px] text-[#8e8e98]">OAuth 2.0 Partner Center &bull; Sync Stok &amp; Order</p>
+                        </button>
+
+                        <button
+                            type="button"
+                            @click="connectForm.platform = 'shopee'"
+                            class="cursor-pointer rounded-[16px] p-[14px] text-left transition"
+                            :class="connectForm.platform === 'shopee' ? 'border-[1.5px] border-[#0e0e11] bg-white' : 'border border-[#00000008] bg-[#f7f7f9] hover:bg-[#f1f1f5]'"
+                        >
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-display text-[12.5px] font-bold text-[#111114]">Shopee Open Platform</span>
+                                <span class="rounded-full bg-[#e5e5ec] px-[8px] py-[2px] font-sans text-[9.5px] font-semibold text-[#8e8e98]">OAuth v2</span>
+                            </div>
+                            <p class="mt-[4px] font-sans text-[10.5px] text-[#8e8e98]">Sinkronisasi SKU, Stok Gudang &amp; Pesanan Masuk</p>
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 gap-[12px] sm:grid-cols-2">
+                    <div>
+                        <p class="mb-[6px] font-sans text-[11.5px] font-semibold text-[#111114]">Mode Integrasi</p>
+                        <div class="grid grid-cols-2 gap-[3px] rounded-full bg-[#f4f4f6] p-[3px]">
+                            <button
+                                type="button"
+                                @click="connectForm.mode = 'live'"
+                                class="cursor-pointer rounded-full py-[7px] font-display text-[11.5px] font-semibold transition-colors"
+                                :class="connectForm.mode === 'live' ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            >
+                                Produksi (Live)
+                            </button>
+                            <button
+                                type="button"
+                                @click="connectForm.mode = 'sandbox'"
+                                class="cursor-pointer rounded-full py-[7px] font-display text-[11.5px] font-semibold transition-colors"
+                                :class="connectForm.mode === 'sandbox' ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            >
+                                Sandbox (Uji)
+                            </button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="mb-[6px] font-sans text-[11.5px] font-semibold text-[#111114]">Warehouse Gudang Utama <span class="text-[#e5484d]">*</span></p>
+                        <div class="relative" @click.outside="openDropdown === 'warehouse' && (openDropdown = null)">
+                            <button
+                                type="button"
+                                @click="openDropdown = openDropdown === 'warehouse' ? null : 'warehouse'"
+                                class="flex h-[38px] w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] bg-[#f4f4f6] px-[14px] font-sans text-[12px] font-semibold text-[#111114]"
+                            >
+                                <span class="truncate" x-text="connectForm.warehouse"></span>
+                                <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0">
+                            </button>
+                            <div x-show="openDropdown === 'warehouse'" x-cloak x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform" x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1" x-transition:enter-end="opacity-100 scale-100 translate-y-0" x-transition:leave="transition ease-in duration-[85ms] will-change-transform" x-transition:leave-start="opacity-100 scale-100 translate-y-0" x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1" class="noire-dropdown absolute left-0 right-0 top-[calc(100%+6px)] z-30 origin-top p-1.5">
+                                <template x-for="wh in ['WH-BGR-01 — Noire Parfum Bogor']" :key="wh">
+                                    <button
+                                        type="button"
+                                        @click="connectForm.warehouse = wh; openDropdown = null"
+                                        class="flex w-full cursor-pointer rounded-xl px-3 py-1.5 text-left text-[11.5px] font-semibold"
+                                        :class="connectForm.warehouse === wh ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                        x-text="wh"
+                                    ></button>
+                                </template>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <p class="font-display text-[11.5px] font-bold text-[#111114]">2. Webhook Callback URL (Tempel di Partner Center)</p>
+                        <span class="rounded-full bg-[#f0fdf4] px-[9px] py-[2px] font-mono text-[9.5px] font-bold text-[#16a34a]">HMAC-SHA256 Aktif</span>
+                    </div>
+
+                    <div class="mt-[10px] flex items-center justify-between gap-2 rounded-[14px] border border-[#0000000a] bg-white px-[14px] py-[8px]">
+                        <span class="truncate font-mono text-[11.5px] font-semibold text-[#111114]" x-text="webhookCallbackUrl"></span>
+                        <button
+                            type="button"
+                            @click="copyWebhookUrl()"
+                            class="shrink-0 cursor-pointer rounded-full bg-[#f4f4f6] px-[12px] py-[5px] font-sans text-[11px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                        >
+                            Salin URL
+                        </button>
+                    </div>
+
+                    <div class="mt-[10px] flex flex-wrap items-center gap-[6px]">
+                        <span class="rounded-full bg-white px-[10px] py-[3px] font-mono text-[9.5px] text-[#8e8e98]">&#10003; ORDER_STATUS_CHANGE</span>
+                        <span class="rounded-full bg-white px-[10px] py-[3px] font-mono text-[9.5px] text-[#8e8e98]">&#10003; ORDER_CANCELLED</span>
+                        <span class="rounded-full bg-white px-[10px] py-[3px] font-mono text-[9.5px] text-[#8e8e98]">&#10003; INVENTORY_SYNC</span>
+                    </div>
+                </div>
+
+                
+                <div class="space-y-[12px] rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                    <div class="flex items-center justify-between gap-3">
+                        <div>
+                            <p class="font-display text-[12px] font-bold text-[#111114]">Buffer Stok Khusus Offline / WA (Anti-Oversell)</p>
+                            <p class="font-sans text-[10.5px] text-[#8e8e98]">Jumlah botol yang ditahan dari stok marketplace agar terhindar penalti batal</p>
+                        </div>
+                        <div class="relative flex w-[74px] shrink-0 items-center">
+                            <input
+                                type="number"
+                                min="0"
+                                max="10"
+                                x-model.number="connectForm.bufferQty"
+                                class="h-[34px] w-full rounded-[12px] border border-[#0e0e11] bg-white pl-[12px] pr-[30px] font-mono text-[12px] font-bold text-[#111114] focus:outline-none"
+                            >
+                            <span class="pointer-events-none absolute right-[10px] font-sans text-[10px] text-[#8e8e98]">pcs</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-3 border-t border-[#0000000a] pt-[12px]">
+                        <div>
+                            <p class="font-display text-[12px] font-bold text-[#111114]">Auto-Restock saat Order Dibatalkan</p>
+                            <p class="font-sans text-[10.5px] text-[#8e8e98]">Otomatis kembalikan stok jika pembeli membatalkan pesanan sebelum dikirim</p>
+                        </div>
+                        <button
+                            type="button"
+                            @click="connectForm.autoRestock = !connectForm.autoRestock"
+                            class="relative inline-flex h-[22px] w-[40px] shrink-0 cursor-pointer items-center rounded-full transition-colors"
+                            :class="connectForm.autoRestock ? 'bg-[#0e0e11]' : 'bg-[#d4d4dc]'"
+                            aria-label="Toggle Auto-Restock"
+                        >
+                            <span
+                                class="inline-block size-[16px] rounded-full bg-white transition-transform"
+                                :class="connectForm.autoRestock ? 'translate-x-[21px]' : 'translate-x-[3px]'"
+                            ></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mt-[18px] flex flex-wrap items-center justify-between gap-3">
+                <span class="font-sans text-[10.5px] text-[#8e8e98]">Token akses di-refresh otomatis tiap 01:00 WIB</span>
+                <div class="flex items-center gap-[8px]">
+                    <button
+                        type="button"
+                        @click="connectModalOpen = false"
+                        class="cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] py-[9px] font-display text-[12px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <button
+                        type="button"
+                        @click="authorizeStore()"
+                        class="cursor-pointer rounded-full bg-[#0e0e11] px-[18px] py-[9px] font-display text-[12px] font-bold text-white hover:opacity-90"
+                    >
+                        Otorisasi di Partner Center &#8599;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="mapModalOpen && activeMapItem"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="mapModalOpen = false"
+        @keydown.escape.window="mapModalOpen = false"
+    >
+        <div
+            x-show="mapModalOpen && activeMapItem"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[540px] overflow-y-auto rounded-[24px] bg-white p-5 shadow-[0px_24px_60px_rgba(14,14,17,0.22)] sm:p-[24px]"
+        >
+            <template x-if="activeMapItem">
+                <div>
+                    
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <div class="flex items-center gap-[8px]">
+                                <h3 class="font-display text-[16px] font-bold text-[#111114]">Petakan SKU ke Marketplace</h3>
+                                <span class="rounded-full bg-[#0e0e11] px-[9px] py-[2px] font-mono text-[10px] font-bold text-white" x-text="activeMapItem.sku"></span>
+                            </div>
+                            <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Hubungkan varian internal ke etalase TikTok Shop &amp; Tokopedia untuk Auto-Push stok</p>
+                        </div>
+                        <button
+                            type="button"
+                            @click="mapModalOpen = false"
+                            class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                        >&times;</button>
+                    </div>
+
+                    
+                    <div class="mt-[16px] flex flex-wrap items-center justify-between gap-2 rounded-[16px] bg-[#f7f7f9] px-[16px] py-[12px]">
+                        <div>
+                            <p class="font-display text-[13px] font-bold text-[#111114]" x-text="`${activeMapItem.variant} • ${activeMapItem.category}`"></p>
+                            <p class="mt-[2px] font-mono text-[10.5px] text-[#8e8e98]" x-text="`Harga Jual: ${formatRp(activeMapItem.price)} • SKU Internal: ${activeMapItem.sku}`"></p>
+                        </div>
+                        <span class="rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-[10px] py-[3px] font-mono text-[10.5px] font-bold text-[#16a34a]" x-text="`Stok Gudang: ${activeMapItem.stock} pcs`"></span>
+                    </div>
+
+                    
+                    <div class="mt-[14px]">
+                        <div class="mb-[5px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Listing TikTok Shop Partner Center <span class="text-[#e5484d]">*</span></label>
+                            <span class="font-mono text-[10px] text-[#8e8e98]">ID Toko: TT-ID-88492011</span>
+                        </div>
+                        <div class="flex h-[42px] items-center justify-between gap-2 rounded-[14px] border-[1.5px] border-[#0e0e11] bg-white px-[14px]">
+                            <input
+                                type="text"
+                                x-model="mapForm.tiktokLabel"
+                                class="min-w-0 flex-1 bg-transparent font-sans text-[12px] font-semibold text-[#111114] focus:outline-none"
+                            >
+                            <span class="shrink-0 rounded-full bg-[#f0fdf4] px-[8px] py-[2px] font-sans text-[10px] font-semibold text-[#16a34a]">Cocok 98%</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="mt-[12px]">
+                        <div class="mb-[5px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Listing Tokopedia (Unified API) <span class="text-[#e5484d]">*</span></label>
+                            <span class="font-mono text-[10px] text-[#8e8e98]">ID Toko: TP-ID-55109244</span>
+                        </div>
+                        <div class="flex h-[42px] items-center justify-between gap-2 rounded-[14px] bg-[#f4f4f6] px-[14px]">
+                            <input
+                                type="text"
+                                x-model="mapForm.tokopediaLabel"
+                                class="min-w-0 flex-1 bg-transparent font-sans text-[12px] font-semibold text-[#111114] focus:outline-none"
+                            >
+                            <span class="shrink-0 rounded-full bg-[#f0fdf4] px-[8px] py-[2px] font-sans text-[10px] font-semibold text-[#16a34a]">Cocok 96%</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="mt-[14px] space-y-[12px] rounded-[16px] bg-[#f7f7f9] p-[14px]">
+                        <div class="flex items-center justify-between gap-3">
+                            <div>
+                                <p class="font-display text-[12px] font-bold text-[#111114]">Auto-Push Stok Real-Time</p>
+                                <p class="font-sans text-[10.5px] text-[#8e8e98]" x-text="`Setiap transaksi POS/Restock langsung mendorong stok ${activeMapItem.stock} pcs ke kedua toko`"></p>
+                            </div>
+                            <button
+                                type="button"
+                                @click="mapForm.autoPush = !mapForm.autoPush"
+                                class="relative inline-flex h-[22px] w-[40px] shrink-0 cursor-pointer items-center rounded-full transition-colors"
+                                :class="mapForm.autoPush ? 'bg-[#0e0e11]' : 'bg-[#d4d4dc]'"
+                            >
+                                <span class="inline-block size-[16px] rounded-full bg-white transition-transform" :class="mapForm.autoPush ? 'translate-x-[21px]' : 'translate-x-[3px]'"></span>
+                            </button>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-3 border-t border-[#0000000a] pt-[12px]">
+                            <div>
+                                <p class="font-display text-[12px] font-bold text-[#111114]">Sinkronkan Harga Jual Otomatis</p>
+                                <p class="font-sans text-[10.5px] text-[#8e8e98]" x-text="`Ikuti harga Master Produk (${formatRp(activeMapItem.price)}) saat update massal`"></p>
+                            </div>
+                            <button
+                                type="button"
+                                @click="mapForm.syncPrice = !mapForm.syncPrice"
+                                class="relative inline-flex h-[22px] w-[40px] shrink-0 cursor-pointer items-center rounded-full transition-colors"
+                                :class="mapForm.syncPrice ? 'bg-[#0e0e11]' : 'bg-[#d4d4dc]'"
+                            >
+                                <span class="inline-block size-[16px] rounded-full bg-white transition-transform" :class="mapForm.syncPrice ? 'translate-x-[21px]' : 'translate-x-[3px]'"></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    
+                    <div class="mt-[18px] flex items-center justify-end gap-[8px]">
+                        <button
+                            type="button"
+                            @click="mapModalOpen = false"
+                            class="cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] py-[9px] font-display text-[12px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                        >
+                            Batal
+                        </button>
+                        <button
+                            type="button"
+                            @click="saveSkuMapping()"
+                            class="cursor-pointer rounded-full bg-[#0e0e11] px-[18px] py-[9px] font-display text-[12px] font-bold text-white hover:opacity-90"
+                            x-text="`Simpan Pemetaan & Push ${activeMapItem.stock} pcs`"
+                        ></button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="payloadModalOpen && activePayloadJob"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="payloadModalOpen = false"
+        @keydown.escape.window="payloadModalOpen = false"
+    >
+        <div
+            x-show="payloadModalOpen && activePayloadJob"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-[24px] bg-white p-5 shadow-[0px_24px_60px_rgba(14,14,17,0.22)] sm:p-[22px]"
+        >
+            <template x-if="activePayloadJob">
+                <div>
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="rounded-full bg-[#0e0e11] px-2.5 py-0.5 font-mono text-[10px] font-bold text-white" x-text="activePayloadJob.id"></span>
+                            <h3 class="font-display text-[14px] font-bold text-[#111114]">Log Payload Worker</h3>
+                        </div>
+                        <button type="button" @click="payloadModalOpen = false" class="flex size-7 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-sm text-[#111114]">&times;</button>
+                    </div>
+                    <pre class="mt-3 overflow-x-auto rounded-[16px] bg-[#0e0e11] p-4 font-mono text-[11px] leading-[18px] text-[#e5e5ec]" x-text="activePayloadJob.payload"></pre>
+                </div>
+            </template>
+        </div>
+    </div>
+</div>
+        </main>
+
+        
+        <div
+            x-show="logoutModalOpen"
+            x-cloak
+            x-transition:enter="transition-opacity ease-out duration-[130ms]"
+            x-transition:enter-start="opacity-0"
+            x-transition:enter-end="opacity-100"
+            x-transition:leave="transition-opacity ease-in duration-[90ms]"
+            x-transition:leave-start="opacity-100"
+            x-transition:leave-end="opacity-0"
+            class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="logout-modal-title"
+            @click.self="logoutModalOpen = false"
+            @keydown.escape.window="logoutModalOpen = false"
+        >
+            <div
+                x-show="logoutModalOpen"
+                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+                x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+                class="w-full max-w-[380px] rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+            >
+                <div class="flex items-start justify-between gap-3">
+                    <div class="flex size-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#e5484d]">
+                        <svg class="size-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+                        </svg>
+                    </div>
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        aria-label="Tutup"
+                        class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                    >&times;</button>
+                </div>
+
+                <h3 id="logout-modal-title" class="mt-[14px] font-display text-[17px] font-bold leading-[22px] text-[#111114]">
+                    Keluar dari Noire Parfum?
+                </h3>
+                <p class="mt-[6px] font-sans text-[12px] leading-[18px] text-[#8e8e98]">
+                    Sesi akun <span class="font-semibold text-[#111114]">Ibu Caca (Owner)</span> akan diakhiri dan Anda akan diarahkan kembali ke halaman login.
+                </p>
+
+                <div class="mt-[20px] flex items-center justify-end gap-[8px]">
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <a
+                        href="/login"
+                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                    >
+                        Ya, Keluar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="noire-page-scripts">
+        <script>
+    function noireMarketplace() {
+        return {
+            activeTab: 'oauth',
+            openDropdown: null,
+            isSyncing: false,
+            rateLimitUsed: 16,
+            lastSyncedAt: '17 Des 2026, 10:25 WIB',
+
+            connectModalOpen: false,
+            connectForm: {
+                platform: 'tiktok-tokopedia',
+                mode: 'live',
+                warehouse: 'WH-BGR-01 — Noire Parfum Bogor',
+                bufferQty: 2,
+                autoRestock: true,
+            },
+
+            mapModalOpen: false,
+            activeMapItem: null,
+            mapForm: {
+                tiktokLabel: '',
+                tokopediaLabel: '',
+                autoPush: true,
+                syncPrice: false,
+            },
+
+            payloadModalOpen: false,
+            activePayloadJob: null,
+
+            webhookForm: {
+                channel: 'TikTok Shop',
+                qty: 1,
+                sku: 'NP-ODR-50',
+            },
+
+            toast: { show: false, message: '', timer: null },
+
+            stores: [
+                {
+                    id: 'tiktok',
+                    name: 'TikTok Shop Partner Center',
+                    storeId: 'TT-ID-88492011',
+                    expiry: '28 Des 2026',
+                    connected: true,
+                },
+                {
+                    id: 'tokopedia',
+                    name: 'Tokopedia (Unified API)',
+                    storeId: 'TP-ID-55109244',
+                    expiry: '28 Des 2026',
+                    connected: true,
+                },
+            ],
+
+            skuMappings: [
+                { sku: 'NP-SFR-50', variant: 'Saffron Elixir 50ml', category: 'Unisex', price: 265000, tiktokSku: '', tokopediaSku: '', stock: 11, minStock: 5, mapped: false },
+                { sku: 'NP-ODR-50', variant: 'Oud Royale 50ml', category: 'Unisex', price: 245000, tiktokSku: 'TT-NP-OUD-50ML', tokopediaSku: 'TP-88401-ODR50', stock: 3, minStock: 8, mapped: true },
+                { sku: 'NP-ODR-100', variant: 'Oud Royale 100ml', category: 'Unisex', price: 385000, tiktokSku: 'TT-NP-OUD-100ML', tokopediaSku: 'TP-88402-ODR100', stock: 12, minStock: 5, mapped: true },
+                { sku: 'NP-VLR-30', variant: 'Velvet Rose 30ml', category: 'Women', price: 155000, tiktokSku: 'TT-NP-VLR-30ML', tokopediaSku: 'TP-88403-VLR30', stock: 18, minStock: 8, mapped: true },
+                { sku: 'NP-VLR-50', variant: 'Velvet Rose 50ml', category: 'Women', price: 225000, tiktokSku: 'TT-NP-VLR-50ML', tokopediaSku: 'TP-88404-VLR50', stock: 2, minStock: 7, mapped: true },
+                { sku: 'NP-BGN-50', variant: 'Bergamot Noir 50ml', category: 'Men', price: 215000, tiktokSku: 'TT-NP-BGN-50ML', tokopediaSku: 'TP-88405-BGN50', stock: 15, minStock: 6, mapped: true },
+                { sku: 'NP-VNA-30', variant: 'Vanilla Amber 30ml', category: 'Women', price: 145000, tiktokSku: 'TT-NP-VNA-30ML', tokopediaSku: 'TP-88406-VNA30', stock: 22, minStock: 8, mapped: true },
+                { sku: 'NP-VNA-100', variant: 'Vanilla Amber 100ml', category: 'Women', price: 325000, tiktokSku: 'TT-NP-VNA-100ML', tokopediaSku: 'TP-88407-VNA100', stock: 9, minStock: 5, mapped: true },
+                { sku: 'NP-CDM-50', variant: 'Cedar Mist 50ml', category: 'Men', price: 205000, tiktokSku: 'TT-NP-CDM-50ML', tokopediaSku: 'TP-88408-CDM50', stock: 4, minStock: 7, mapped: true },
+                { sku: 'NP-WMK-30', variant: 'White Musk 30ml', category: 'Unisex', price: 150000, tiktokSku: 'TT-NP-WMK-30ML', tokopediaSku: 'TP-88409-WMK30', stock: 19, minStock: 8, mapped: true },
+            ],
+
+            queueJobs: [
+                {
+                    id: 'JOB-9921',
+                    title: 'Push Stok SKU NP-ODR-50 (Oud Royale 50ml → Stok: 3 pcs)',
+                    status: 'failed',
+                    statusLabel: 'Gagal (HTTP 429)',
+                    detail: 'Error: TikTok OpenAPI rate limit exceeded pada endpoint /inventory/update. Percobaan 2/3 gagal (timeout 5.000ms).',
+                    meta: 'TikTok Shop Partner Center • 5.012 ms • 17 Des 2026 • 10:25:04 WIB',
+                    payload: JSON.stringify({ job_id: 'JOB-9921', channel: 'tiktok_shop', sku: 'NP-ODR-50', seller_sku: 'TT-NP-OUD-50ML', stock_pushed: 3, http_status: 200 }, null, 2),
+                },
+                {
+                    id: 'JOB-9920',
+                    title: 'Webhook Order Masuk INV-261217-07 (Potong Stok Otomatis 2 pcs)',
+                    status: 'done',
+                    statusLabel: 'Selesai',
+                    detail: 'Sukses: Stok NP-ODR-50 (-1) & NP-WMK-30 (-1) terpotong otomatis. Notifikasi dikirim ke @NoireParfumBot.',
+                    meta: 'TikTok Shop Partner Center • 184 ms • 17 Des 2026 • 10:22:18 WIB',
+                    payload: JSON.stringify({ event: 'ORDER_STATUS_CHANGE', invoice: 'INV-261217-07', items: [{ sku: 'NP-ODR-50', qty: 1 }, { sku: 'NP-WMK-30', qty: 1 }], hmac_verified: true }, null, 2),
+                },
+                {
+                    id: 'JOB-9919',
+                    title: 'Batch Auto-Push 9 SKU Terpetakan (Sinkronisasi Terjadwal 15m)',
+                    status: 'done',
+                    statusLabel: 'Selesai',
+                    detail: 'Sukses: 9 dari 9 SKU tersinkronisasi penuh. 1 SKU (NP-SFR-50) dilewati karena belum dipetakan.',
+                    meta: 'Tokopedia (Unified API) • 246 ms • 17 Des 2026 • 10:15:00 WIB',
+                    payload: JSON.stringify({ job_id: 'JOB-9919', channel: 'tokopedia_unified', synced_skus: 9, skipped: ['NP-SFR-50'], duration_ms: 246 }, null, 2),
+                },
+            ],
+
+            get connectedStoresCount() {
+                return this.stores.filter((s) => s.connected).length;
+            },
+
+            get mappedCount() {
+                return this.skuMappings.filter((s) => s.mapped).length;
+            },
+
+            get unmappedCount() {
+                return this.skuMappings.filter((s) => !s.mapped).length;
+            },
+
+            get failedJobsCount() {
+                return this.queueJobs.filter((j) => j.status === 'failed').length;
+            },
+
+            get selectedWebhookSku() {
+                return this.skuMappings.find((s) => s.sku === this.webhookForm.sku) || this.skuMappings[1];
+            },
+
+            get webhookCallbackUrl() {
+                return this.connectForm.platform === 'shopee'
+                    ? 'https://noireparfum.id/api/webhooks/shopee'
+                    : 'https://noireparfum.id/api/webhooks/tiktok';
+            },
+
+            toggleStoreConnection(id) {
+                const store = this.stores.find((s) => s.id === id);
+                if (!store) return;
+                store.connected = !store.connected;
+                this.notify(store.connected ? `${store.name} berhasil dihubungkan kembali` : `Koneksi ${store.name} diputus`);
+            },
+
+            syncAllNow() {
+                this.isSyncing = true;
+                this.rateLimitUsed = Math.min(100, this.rateLimitUsed + 4);
+                this.lastSyncedAt = '17 Des 2026, Baru saja';
+                setTimeout(() => {
+                    this.isSyncing = false;
+                    this.notify(`Sinkronisasi ${this.mappedCount} SKU ke ${this.connectedStoresCount} toko selesai`);
+                }, 450);
+            },
+
+            sendSimulatedWebhook() {
+                const skuObj = this.selectedWebhookSku;
+                const qty = Math.max(1, Number(this.webhookForm.qty) || 1);
+                if (skuObj.stock < qty) {
+                    this.notify(`Stok ${skuObj.sku} tersisa ${skuObj.stock} pcs, tidak mencukupi`);
+                    return;
+                }
+                skuObj.stock -= qty;
+                this.rateLimitUsed = Math.min(100, this.rateLimitUsed + 2);
+                const nextId = `JOB-${9922 + this.queueJobs.length - 3}`;
+                this.queueJobs.unshift({
+                    id: nextId,
+                    title: `Webhook Order Simulasi ${this.webhookForm.channel} (${skuObj.sku} -${qty} pcs)`,
+                    status: 'done',
+                    statusLabel: 'Selesai',
+                    detail: `Sukses: Stok ${skuObj.sku} (${skuObj.variant}) terpotong -${qty} pcs menjadi ${skuObj.stock} pcs.`,
+                    meta: `${this.webhookForm.channel} • 142 ms • 17 Des 2026 • Baru saja`,
+                    payload: JSON.stringify({ event: 'ORDER_STATUS_CHANGE', channel: this.webhookForm.channel, sku: skuObj.sku, qty, remaining_stock: skuObj.stock }, null, 2),
+                });
+                this.notify(`Webhook ${this.webhookForm.channel} diterima: stok ${skuObj.sku} dipotong -${qty} pcs`);
+            },
+
+            openMapModal(item) {
+                this.activeMapItem = item;
+                const shortCode = item.sku.replace('NP-', '');
+                this.mapForm.tiktokLabel = item.mapped
+                    ? `${item.tiktokSku} — Noire Parfum ${item.variant}`
+                    : `TT-NP-${shortCode}ML — Noire Parfum ${item.variant}`;
+                this.mapForm.tokopediaLabel = item.mapped
+                    ? `${item.tokopediaSku} — Noire Parfum ${item.variant}`
+                    : `TP-88410-${shortCode.replace('-', '')} — Noire Parfum ${item.variant} EDP`;
+                this.mapForm.autoPush = true;
+                this.mapForm.syncPrice = false;
+                this.mapModalOpen = true;
+            },
+
+            saveSkuMapping() {
+                if (!this.activeMapItem) return;
+                this.activeMapItem.tiktokSku = this.mapForm.tiktokLabel.split('—')[0].trim();
+                this.activeMapItem.tokopediaSku = this.mapForm.tokopediaLabel.split('—')[0].trim();
+                this.activeMapItem.mapped = true;
+                this.rateLimitUsed = Math.min(100, this.rateLimitUsed + 2);
+                this.mapModalOpen = false;
+                this.notify(`SKU ${this.activeMapItem.sku} berhasil dipetakan & push ${this.activeMapItem.stock} pcs`);
+            },
+
+            autoMatchSku() {
+                const unmapped = this.skuMappings.find((s) => !s.mapped);
+                if (!unmapped) {
+                    this.notify('Semua 10 SKU sudah terpetakan ke Marketplace');
+                    return;
+                }
+                this.openMapModal(unmapped);
+            },
+
+            pushSingleSku(item) {
+                this.rateLimitUsed = Math.min(100, this.rateLimitUsed + 1);
+                this.notify(`Stok ${item.sku} (${item.stock} pcs) berhasil di-push ke TikTok & Tokopedia`);
+            },
+
+            pushAllMapped() {
+                this.rateLimitUsed = Math.min(100, this.rateLimitUsed + 5);
+                this.lastSyncedAt = '17 Des 2026, Baru saja';
+                this.notify(`Auto-Push ${this.mappedCount} SKU terpetakan selesai`);
+            },
+
+            retryJob(id) {
+                const job = this.queueJobs.find((j) => j.id === id);
+                if (!job) return;
+                job.status = 'done';
+                job.statusLabel = 'Selesai';
+                job.detail = 'Sukses (Retry #3): Stok NP-ODR-50 (3 pcs) berhasil tersinkronisasi ke TikTok Shop Partner Center.';
+                job.meta = 'TikTok Shop Partner Center • 218 ms • 17 Des 2026 • Baru saja';
+                this.rateLimitUsed = Math.min(100, this.rateLimitUsed + 1);
+                this.notify(`${id} berhasil di-retry dan selesai`);
+            },
+
+            openPayload(job) {
+                this.activePayloadJob = job;
+                this.payloadModalOpen = true;
+            },
+
+            copyWebhookUrl() {
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(this.webhookCallbackUrl).catch(() => {});
+                }
+                this.notify('Webhook Callback URL disalin ke clipboard');
+            },
+
+            authorizeStore() {
+                if (this.connectForm.platform === 'shopee' && !this.stores.some((s) => s.id === 'shopee')) {
+                    this.stores.push({
+                        id: 'shopee',
+                        name: 'Shopee Open Platform',
+                        storeId: 'SHP-ID-33901842',
+                        expiry: '28 Des 2026',
+                        connected: true,
+                    });
+                    this.notify('Shopee Open Platform berhasil diotorisasi (OAuth v2)');
+                } else {
+                    this.notify('Konfigurasi API & Buffer Stok berhasil diperbarui');
+                }
+                this.connectModalOpen = false;
+            },
+
+            formatRp(amount) {
+                const n = Math.round(Number(amount) || 0);
+                return 'Rp ' + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+            },
+
+            notify(message) {
+                this.toast.message = message;
+                this.toast.show = true;
+                clearTimeout(this.toast.timer);
+                this.toast.timer = setTimeout(() => {
+                    this.toast.show = false;
+                }, 2800);
+            },
+        };
+    }
+</script>
+    </div>
+</body>
+</html>

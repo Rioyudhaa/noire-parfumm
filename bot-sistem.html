@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+
+    <title>Bot &amp; Sistem — Noire Parfum</title>
+
+    <style>
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-C38fXH4l.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-CyCys3Eg.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-Cerq10X2.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-BL9OpVg8.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-LgqL8muc.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-CiBQ2DWP.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-Yt3aPRUw.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-BLAVimhd.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-plus-jakarta-sans {
+  font-family: var(--font-plus-jakarta-sans);
+}
+</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+<body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
+    
+    <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
+        <header class="noire-header sticky top-3 z-30 flex h-[56px] items-center justify-between px-3.5 sm:top-5 sm:h-[64px] sm:px-[16px]">
+            
+            <a href="/dashboard" data-noire-pjax class="flex shrink-0 items-center pl-1 sm:pl-[4px]">
+                <img
+                    src="/images/noire-logo.png?v=1797412136"
+                    alt="NOIRE Parfum"
+                    class="h-8 w-auto object-contain"
+                >
+            </a>
+
+            
+                        <nav
+                id="noire-main-nav"
+                class="relative hidden h-[44px] items-center gap-[2px] rounded-full bg-[#f4f4f6] p-[4px] lg:flex"
+                aria-label="Navigasi Utama"
+                data-current-nav="-1"
+            >
+                <span id="noire-nav-pill" class="noire-nav-pill" style="opacity: 0;" aria-hidden="true"></span>
+                                                        <a
+                        href="/dashboard"
+                        data-noire-nav
+                        data-nav-index="0"
+                        data-nav-path="/dashboard"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Dashboard
+                    </a>
+                                                        <a
+                        href="/penjualan"
+                        data-noire-nav
+                        data-nav-index="1"
+                        data-nav-path="/penjualan"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Penjualan
+                    </a>
+                                                        <a
+                        href="/inventori"
+                        data-noire-nav
+                        data-nav-index="2"
+                        data-nav-path="/inventori"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Inventori
+                    </a>
+                                                        <a
+                        href="/marketplace"
+                        data-noire-nav
+                        data-nav-index="3"
+                        data-nav-path="/marketplace"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Marketplace
+                    </a>
+                                                        <a
+                        href="/pembeli"
+                        data-noire-nav
+                        data-nav-index="4"
+                        data-nav-path="/pembeli"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Pembeli
+                    </a>
+                            </nav>
+            <script>
+                (function () {
+                    var nav = document.getElementById('noire-main-nav');
+                    var pill = document.getElementById('noire-nav-pill');
+                    if (!nav || !pill) return;
+                    var active = nav.querySelector('a[aria-current="page"]');
+                    if (active && active.offsetWidth > 0) {
+                        pill.style.width = active.offsetWidth + 'px';
+                        pill.style.height = active.offsetHeight + 'px';
+                        pill.style.transform = 'translate3d(' + active.offsetLeft + 'px,' + active.offsetTop + 'px,0)';
+                        pill.style.opacity = '1';
+                    }
+                })();
+            </script>
+
+            
+            <div class="relative flex items-center gap-2">
+                <button
+                    type="button"
+                    @click="profileMenuOpen = !profileMenuOpen"
+                    @click.outside="profileMenuOpen = false"
+                    class="hidden h-[44px] cursor-pointer items-center gap-[10px] rounded-full bg-[#f4f4f6] py-[6px] pl-[6px] pr-[12px] transition-colors hover:bg-[#ececf0] sm:flex"
+                >
+                    <span class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white">
+                        IC
+                    </span>
+                    <span class="flex flex-col items-start text-left">
+                        <span class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Ibu Caca</span>
+                        <span class="font-sans text-[10px] font-medium leading-[12.5px] text-[#8e8e98]">Owner</span>
+                    </span>
+                    <span class="pl-[2px]">
+                        <img
+                            src="/images/icons/dashboard/chevron-down-profile.svg"
+                            alt=""
+                            class="block size-[14px] shrink-0 transition-transform duration-150"
+                            :class="profileMenuOpen && 'rotate-180'"
+                        >
+                    </span>
+                </button>
+
+                
+                <div
+                    x-show="profileMenuOpen"
+                    x-cloak
+                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                    x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                    x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                    x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                    class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
+                >
+                    <a
+                        href="/bot-sistem"
+                        data-noire-pjax
+                        @click="profileMenuOpen = false"
+                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition bg-[#0e0e11] text-white"
+                    >
+                        <span>Bot &amp; Pengaturan</span>
+                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-white/15 text-white">Owner</span>
+                    </a>
+                    <button
+                        type="button"
+                        @click="profileMenuOpen = false; logoutModalOpen = true"
+                        class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
+                    >
+                        Keluar
+                    </button>
+                </div>
+
+                <button
+                    type="button"
+                    @click="mobileMenuOpen = !mobileMenuOpen"
+                    class="flex size-9 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[#111114] transition hover:bg-[#ececf0] sm:size-10 lg:hidden"
+                    aria-label="Buka menu navigasi"
+                >
+                    <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        
+        <nav
+            x-show="mobileMenuOpen"
+            x-cloak
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[130ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.98] -translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[90ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.98] -translate-y-1"
+            class="noire-card mt-2.5 flex origin-top flex-col gap-1 p-2.5 shadow-[0px_14px_34px_rgba(15,15,20,0.10)] lg:hidden"
+            aria-label="Navigasi Mobile"
+        >
+            
+            <div class="mb-1 flex items-center gap-2.5 rounded-2xl bg-[#f7f7f9] px-3 py-2.5 sm:hidden">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[11px] font-bold text-white">
+                    IC
+                </span>
+                <div class="min-w-0">
+                    <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]">Ibu Caca</p>
+                    <p class="font-sans text-[10.5px] font-medium leading-[14px] text-[#8e8e98]">Owner &bull; Noire Parfum</p>
+                </div>
+            </div>
+                                            <a
+                    href="/dashboard"
+                    data-noire-mobile-nav
+                    data-nav-path="/dashboard"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Dashboard
+                </a>
+                                            <a
+                    href="/penjualan"
+                    data-noire-mobile-nav
+                    data-nav-path="/penjualan"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Penjualan
+                </a>
+                                            <a
+                    href="/inventori"
+                    data-noire-mobile-nav
+                    data-nav-path="/inventori"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Inventori
+                </a>
+                                            <a
+                    href="/marketplace"
+                    data-noire-mobile-nav
+                    data-nav-path="/marketplace"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Marketplace
+                </a>
+                                            <a
+                    href="/pembeli"
+                    data-noire-mobile-nav
+                    data-nav-path="/pembeli"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Pembeli
+                </a>
+                        <div class="my-1 border-t border-[#0000000a]"></div>
+            <a
+                href="/bot-sistem"
+                data-noire-mobile-nav
+                data-nav-path="/bot-sistem"
+                @click="mobileMenuOpen = false"
+                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors bg-[#0e0e11] text-white"
+            >
+                <span>Bot &amp; Pengaturan</span>
+                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-white/15 text-white">Owner</span>
+            </a>
+            <button
+                type="button"
+                @click="mobileMenuOpen = false; logoutModalOpen = true"
+                class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
+            >
+                Keluar
+            </button>
+        </nav>
+
+        
+        <main id="noire-main-content" class="noire-enter-fade mt-[14px] sm:mt-[20px]">
+            <div x-data="noireBotSystem()" class="relative">
+    
+    <div
+        x-show="toast.show"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[140ms] will-change-transform"
+        x-transition:enter-start="opacity-0 translate-y-2 scale-[0.97]"
+        x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+        x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+        x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+        x-transition:leave-end="opacity-0 translate-y-1.5 scale-[0.97]"
+        class="fixed bottom-4 left-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-[#0e0e11] px-4 py-2.5 text-white shadow-[0px_8px_24px_rgba(14,14,17,0.22)] sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-md sm:rounded-full"
+    >
+        <span class="size-2 shrink-0 rounded-full bg-[#16a34a]"></span>
+        <span class="font-display text-xs font-semibold" x-text="toast.message"></span>
+    </div>
+
+    
+    <div class="flex items-center justify-between">
+        <div class="max-w-full overflow-x-auto no-scrollbar rounded-full">
+            <div
+                x-sliding-pill="activeTab"
+                class="inline-flex items-center whitespace-nowrap rounded-full border border-[#0000000a] bg-white p-[4px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]"
+            >
+                <button
+                    type="button"
+                    data-pill-key="bot"
+                    @click="activeTab = 'bot'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'bot' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Bot Telegram
+                </button>
+                <button
+                    type="button"
+                    data-pill-key="settings"
+                    @click="activeTab = 'settings'"
+                    class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[13px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[16px] sm:text-[12px]"
+                    :class="activeTab === 'settings' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                >
+                    Pengaturan, Role &amp; Backup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'bot'"
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 -translate-x-2"
+        x-transition:enter-end="opacity-100 translate-x-0"
+        class="mt-[16px] grid grid-cols-1 items-start gap-[16px] xl:grid-cols-12"
+    >
+        
+        <div class="flex flex-col gap-[16px] xl:col-span-7">
+            
+            <div class="overflow-hidden rounded-[24px] border border-[#0f0f140a] bg-white shadow-[0px_2px_12px_0px_#0f0f1408,0px_1px_2px_0px_#0f0f1405]">
+                
+                <div class="flex flex-wrap items-center justify-between gap-3 bg-[#0e0e11] px-[20px] py-[14px]">
+                    <div class="flex items-center gap-[12px]">
+                        <img
+                            src="/images/icons/dashboard/orb-alert.svg"
+                            alt=""
+                            class="block size-[32px] shrink-0 rounded-full shadow-[0px_3px_10px_0px_#e63b1a59]"
+                        >
+                        <div>
+                            <div class="flex items-center gap-[8px]">
+                                <p class="font-display text-[14px] font-bold leading-[20px] text-white" x-text="settings.botHandle"></p>
+                                <span class="rounded-full bg-[#16a34a]/20 px-[8px] py-[2px] font-sans text-[10px] font-semibold text-[#4ade80]">Webhook Aktif</span>
+                            </div>
+                            <p class="font-sans text-[10.5px] leading-[15px] text-white/65" x-text="`Terhubung ke Telegram Bot API • ${botConfig.recipients.length} Chat ID Terdaftar • Asia/Jakarta`"></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-[8px]">
+                        <button
+                            type="button"
+                            @click="testBotConnection()"
+                            class="cursor-pointer rounded-full border border-white/15 bg-white/10 px-[12px] py-[6px] font-display text-[11px] font-semibold text-white transition hover:bg-white/20"
+                        >
+                            Test Koneksi
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div class="space-y-[16px] p-[20px]">
+                    <div class="grid grid-cols-1 gap-[12px] md:grid-cols-2">
+                        
+                        <div>
+                            <div class="mb-[5px] flex items-center justify-between">
+                                <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Kredensial Bot (@BotFather)</label>
+                                <span
+                                    class="font-sans text-[10px] font-semibold"
+                                    :class="botConfig.tokenConfigured ? 'text-[#16a34a]' : 'text-[#d97706]'"
+                                    x-text="botConfig.tokenConfigured ? 'Terkonfigurasi (.env)' : 'Belum Diatur (.env)'"
+                                ></span>
+                            </div>
+                            <div class="flex h-[38px] items-center justify-between gap-[8px] rounded-[14px] bg-[#f4f4f6] px-[12px]">
+                                <span class="min-w-0 flex-1 truncate font-mono text-[11px] font-medium text-[#111114]">
+                                    TELEGRAM_BOT_TOKEN
+                                </span>
+                                <span class="shrink-0 rounded-full border border-[#0000000a] bg-white px-[9px] py-[3px] font-sans text-[10px] font-semibold text-[#6b6b76]">
+                                    Server Only
+                                </span>
+                            </div>
+                            <p class="mt-[5px] font-sans text-[10px] leading-[14px] text-[#8e8e98]">
+                                Token disimpan di <span class="font-mono text-[#111114]">.env</span> server dan tidak pernah dikirim ke browser demi keamanan.
+                            </p>
+                        </div>
+
+                        
+                        <div>
+                            <div class="mb-[5px] flex items-center justify-between">
+                                <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Webhook Endpoint URL</label>
+                                <span
+                                    class="font-sans text-[10px] font-semibold"
+                                    :class="botConfig.webhookSecretConfigured ? 'text-[#16a34a]' : 'text-[#d97706]'"
+                                    x-text="botConfig.webhookSecretConfigured ? 'Secret Token Aktif (.env)' : 'Secret Belum Diatur (.env)'"
+                                ></span>
+                            </div>
+                            <div class="flex h-[38px] items-center gap-[6px] rounded-[14px] bg-[#f4f4f6] px-[12px]">
+                                <span class="min-w-0 flex-1 truncate font-mono text-[11px] text-[#111114]" x-text="botConfig.webhookUrl"></span>
+                                <button
+                                    type="button"
+                                    @click="copyWebhookUrl()"
+                                    class="shrink-0 cursor-pointer rounded-full border border-[#0000000a] bg-white px-[10px] py-[4px] font-display text-[10.5px] font-semibold text-[#111114] hover:bg-[#ececf0]"
+                                >
+                                    Salin
+                                </button>
+                            </div>
+                            <p class="mt-[5px] font-sans text-[10px] leading-[14px] text-[#8e8e98]">
+                                Diverifikasi lewat header <span class="font-mono text-[#111114]">X-Telegram-Bot-Api-Secret-Token</span>.
+                            </p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="border-t border-[#0000000a] pt-[14px]">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <h3 class="font-display text-[13.5px] font-bold text-[#111114]">Penerima &amp; Whitelist Chat ID</h3>
+                                <p class="font-sans text-[11px] text-[#8e8e98]">Hanya akun Telegram dengan Chat ID terdaftar yang menerima laporan &amp; boleh menjalankan perintah bot</p>
+                            </div>
+                            <button
+                                type="button"
+                                @click="botConfig.addingRecipient = !botConfig.addingRecipient"
+                                class="shrink-0 cursor-pointer rounded-full bg-[#f2f2f5] px-[12px] py-[6px] font-display text-[11px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                                x-text="botConfig.addingRecipient ? 'Batal' : '+ Tambah Chat ID'"
+                            ></button>
+                        </div>
+
+                        
+                        <div
+                            x-show="botConfig.addingRecipient"
+                            x-cloak
+                            class="mt-[10px] rounded-[16px] border border-[#0e0e11]/10 bg-[#f7f7f9] p-[12px]"
+                        >
+                            <div class="grid grid-cols-1 gap-[8px] sm:grid-cols-3">
+                                <input
+                                    type="text"
+                                    x-model="newRecipient.name"
+                                    placeholder="Nama (mis. Sari Dewi)"
+                                    class="h-[34px] rounded-[12px] bg-white px-[12px] font-sans text-[11.5px] text-[#111114] placeholder:text-[#9ca3af] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                                >
+                                <input
+                                    type="text"
+                                    x-model="newRecipient.chatId"
+                                    placeholder="Chat ID (mis. 719284110)"
+                                    class="h-[34px] rounded-[12px] bg-white px-[12px] font-mono text-[11.5px] text-[#111114] placeholder:text-[#9ca3af] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                                >
+                                <div class="flex items-center gap-[6px]">
+                                    <button
+                                        type="button"
+                                        @click="newRecipient.scope = newRecipient.scope === 'Semua Laporan' ? 'Alert Stok Minim' : 'Semua Laporan'"
+                                        class="h-[34px] flex-1 cursor-pointer rounded-[12px] bg-white px-[10px] font-sans text-[11px] font-semibold text-[#111114] hover:bg-[#ececf0]"
+                                        x-text="newRecipient.scope"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        @click="addRecipient()"
+                                        class="h-[34px] shrink-0 cursor-pointer rounded-full bg-[#0e0e11] px-[14px] font-display text-[11px] font-bold text-white hover:opacity-90"
+                                    >
+                                        Simpan
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="mt-[10px] space-y-[8px]">
+                            <template x-for="rec in botConfig.recipients" :key="rec.chatId">
+                                <div class="flex flex-wrap items-center justify-between gap-2 rounded-[16px] bg-[#f7f7f9] px-[14px] py-[10px]">
+                                    <div class="flex items-center gap-[10px]">
+                                        <span
+                                            class="flex size-[30px] shrink-0 items-center justify-center rounded-full font-display text-[10.5px] font-bold"
+                                            :class="rec.isOwner ? 'bg-[#0e0e11] text-white' : 'bg-[#e5e5ec] text-[#111114]'"
+                                            x-text="rec.initials"
+                                        ></span>
+                                        <div>
+                                            <div class="flex items-center gap-[6px]">
+                                                <p class="font-display text-[12.5px] font-bold text-[#111114]" x-text="rec.name"></p>
+                                                <span class="rounded-full bg-white px-[8px] py-[1px] font-sans text-[10px] font-semibold text-[#8e8e98]" x-text="rec.role"></span>
+                                            </div>
+                                            <p class="font-mono text-[10.5px] text-[#8e8e98]" x-text="`Chat ID: ${rec.chatId} • ${rec.username}`"></p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[6px]">
+                                        <span class="rounded-full border border-[#00000008] bg-white px-[10px] py-[3px] font-sans text-[10px] font-medium text-[#111114]" x-text="rec.scope"></span>
+                                        <span class="rounded-full bg-[#f0fdf4] px-[8px] py-[3px] font-sans text-[10px] font-semibold text-[#16a34a]">Terhubung</span>
+                                        <button
+                                            x-show="!rec.isOwner"
+                                            type="button"
+                                            @click="removeRecipient(rec.chatId)"
+                                            class="cursor-pointer rounded-full px-[6px] py-[2px] font-sans text-[11px] font-semibold text-[#8e8e98] hover:bg-[#fee2e2] hover:text-[#dc2626]"
+                                            title="Hapus penerima"
+                                        >&times;</button>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h2 class="font-display text-[15px] font-bold leading-[20px] text-[#111114]">Log Pengiriman &amp; Aktivitas Telegram</h2>
+                        <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Riwayat notifikasi keluar dan perintah yang dikirim pengguna dari aplikasi Telegram</p>
+                    </div>
+                    <div x-sliding-pill="botLogFilter" class="inline-flex items-center rounded-full bg-[#f2f2f5] p-[3px]">
+                        <template x-for="f in [{key:'all', label:'Semua'}, {key:'outbound', label:'Notifikasi'}, {key:'command', label:'Perintah'}]" :key="f.key">
+                            <button
+                                type="button"
+                                :data-pill-key="f.key"
+                                @click="botLogFilter = f.key"
+                                class="relative z-10 cursor-pointer rounded-full px-[10px] py-[4px] font-display text-[10.5px] font-semibold transition-colors duration-200"
+                                :class="botLogFilter === f.key ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                                x-text="f.label"
+                            ></button>
+                        </template>
+                    </div>
+                </div>
+
+                <div class="mt-[12px] space-y-[8px]">
+                    <template x-for="log in filteredBotLogs" :key="log.id">
+                        <div class="flex flex-wrap items-center justify-between gap-3 rounded-[16px] bg-[#f7f7f9] px-[14px] py-[11px]">
+                            <div class="min-w-0 flex-1">
+                                <div class="flex flex-wrap items-center gap-[6px]">
+                                    <span
+                                        class="rounded-full px-[8px] py-[2px] font-mono text-[10px] font-bold"
+                                        :class="log.type === 'command' ? 'bg-[#0e0e11] text-white' : 'bg-white text-[#111114] border border-[#00000008]'"
+                                        x-text="log.badge"
+                                    ></span>
+                                    <p class="truncate font-display text-[12px] font-bold text-[#111114]" x-text="log.title"></p>
+                                </div>
+                                <p class="mt-[3px] truncate font-sans text-[11px] text-[#8e8e98]" x-text="log.detail"></p>
+                            </div>
+                            <div class="flex shrink-0 items-center gap-[10px]">
+                                <div class="text-right">
+                                    <p class="font-sans text-[10.5px] font-semibold text-[#111114]" x-text="log.target"></p>
+                                    <p class="font-mono text-[10px] text-[#8e8e98]" x-text="log.time"></p>
+                                </div>
+                                <span class="rounded-full bg-[#f0fdf4] px-[9px] py-[3px] font-sans text-[10px] font-semibold text-[#16a34a]" x-text="log.status"></span>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col gap-[16px] xl:col-span-5">
+            
+            <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex items-start justify-between gap-2">
+                    <div>
+                        <h2 class="font-display text-[15px] font-bold leading-[20px] text-[#111114]">Notifikasi &amp; Laporan Otomatis</h2>
+                        <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Pesan terjadwal yang dikirim otomatis ke aplikasi Telegram</p>
+                    </div>
+                    <span class="shrink-0 rounded-full bg-[#f0fdf4] px-[9px] py-[3px] font-mono text-[10px] font-bold text-[#16a34a]" x-text="`${activeNotifCount}/5 Aktif`"></span>
+                </div>
+
+                <div class="mt-[14px] space-y-[10px]">
+                    <template x-for="item in botSchedules" :key="item.key">
+                        <div class="flex items-center justify-between gap-3 rounded-[16px] bg-[#f7f7f9] px-[14px] py-[11px]">
+                            <div class="min-w-0">
+                                <div class="flex flex-wrap items-center gap-[6px]">
+                                    <p
+                                        class="font-display text-[12px] font-bold leading-[16px]"
+                                        :class="item.enabled ? 'text-[#111114]' : 'text-[#8e8e98]'"
+                                        x-text="item.title"
+                                    ></p>
+                                    <span class="rounded-full bg-white px-[7px] py-[1px] font-mono text-[9.5px] font-semibold text-[#8e8e98]" x-text="item.schedule"></span>
+                                </div>
+                                <p class="mt-[2px] font-sans text-[10.5px] text-[#8e8e98]" x-text="item.desc"></p>
+                            </div>
+                            <button
+                                type="button"
+                                @click="toggleBotSchedule(item)"
+                                class="relative inline-flex h-[22px] w-[40px] shrink-0 cursor-pointer items-center rounded-full transition-colors"
+                                :class="item.enabled ? 'bg-[#0e0e11]' : 'bg-[#d9d9e2]'"
+                                :aria-label="'Toggle ' + item.title"
+                            >
+                                <span
+                                    class="inline-block size-[16px] rounded-full bg-white transition-transform"
+                                    :class="item.enabled ? 'translate-x-[21px]' : 'translate-x-[3px]'"
+                                ></span>
+                            </button>
+                        </div>
+                    </template>
+                </div>
+
+                
+                <div class="mt-[14px] border-t border-[#0000000a] pt-[14px]">
+                    <p class="mb-[8px] font-sans text-[11px] font-semibold text-[#8e8e98]">Kirim Manual ke Telegram Sekarang</p>
+                    <div class="flex flex-col gap-[8px]">
+                        <button
+                            type="button"
+                            @click="dispatchTelegramReport('harian')"
+                            class="flex h-[38px] w-full cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] px-[16px] font-display text-[12px] font-semibold text-white transition hover:opacity-90"
+                        >
+                            Kirim Laporan Harian ke Telegram
+                        </button>
+                        <div class="grid grid-cols-2 gap-[8px]">
+                            <button
+                                type="button"
+                                @click="dispatchTelegramReport('mingguan')"
+                                class="flex h-[34px] cursor-pointer items-center justify-center rounded-full bg-[#f2f2f5] px-[12px] font-display text-[11.5px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                            >
+                                Laporan Mingguan
+                            </button>
+                            <button
+                                type="button"
+                                @click="dispatchTelegramReport('bulanan')"
+                                class="flex h-[34px] cursor-pointer items-center justify-center rounded-full bg-[#f2f2f5] px-[12px] font-display text-[11.5px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                            >
+                                Laporan Bulanan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex items-start justify-between gap-2">
+                    <div>
+                        <h2 class="font-display text-[15px] font-bold leading-[20px] text-[#111114]">Perintah di Aplikasi Telegram</h2>
+                        <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Ketik perintah ini langsung di chat <span class="font-mono font-semibold text-[#111114]" x-text="settings.botHandle"></span> pada HP Anda</p>
+                    </div>
+                    <a
+                        href="https://t.me/NoireParfumBot"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="shrink-0 rounded-full bg-[#f2f2f5] px-[11px] py-[5px] font-display text-[10.5px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                    >
+                        Buka Telegram &#8599;
+                    </a>
+                </div>
+
+                <div class="mt-[12px] space-y-[8px]">
+                    <template x-for="cmd in telegramCommands" :key="cmd.syntax">
+                        <div class="flex items-center justify-between gap-3 rounded-[14px] bg-[#f7f7f9] px-[12px] py-[9px]">
+                            <div class="min-w-0">
+                                <span class="font-mono text-[11.5px] font-bold text-[#111114]" x-text="cmd.syntax"></span>
+                                <p class="mt-[1px] font-sans text-[10.5px] text-[#8e8e98]" x-text="cmd.desc"></p>
+                            </div>
+                            <button
+                                type="button"
+                                @click="copyCommand(cmd.syntax)"
+                                class="shrink-0 cursor-pointer rounded-full border border-[#00000008] bg-white px-[10px] py-[4px] font-display text-[10px] font-semibold text-[#111114] hover:bg-[#ececf0]"
+                            >
+                                Salin
+                            </button>
+                        </div>
+                    </template>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="activeTab === 'settings'"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.2,0.9,0.25,1)] duration-200"
+        x-transition:enter-start="opacity-0 translate-x-2"
+        x-transition:enter-end="opacity-100 translate-x-0"
+        class="mt-[16px] grid grid-cols-1 items-stretch gap-[16px] xl:grid-cols-12"
+    >
+        
+        <div class="flex flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-4">
+            <div>
+                <h2 class="font-display text-[16px] font-bold leading-[22px] text-[#111114]">Profil Brand &amp; Sistem</h2>
+                <p class="mt-[3px] font-sans text-[11.5px] text-[#8e8e98]">Identitas toko yang tampil di nota, POS &amp; Bot Telegram</p>
+
+                <div class="mt-[18px] space-y-[14px]">
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Nama Brand</label>
+                        <input
+                            type="text"
+                            x-model="settings.brandName"
+                            class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-display text-[12.5px] font-bold text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                        >
+                    </div>
+
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Sub-Judul / Tagline</label>
+                        <input
+                            type="text"
+                            x-model="settings.tagline"
+                            class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-sans text-[12.5px] font-medium text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                        >
+                    </div>
+
+                    <div>
+                        <div class="mb-[5px] flex items-center justify-between">
+                            <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Prefix SKU Otomatis</label>
+                            <span class="font-sans text-[10px] text-[#8e8e98]">Contoh: NP-ODR-50</span>
+                        </div>
+                        <input
+                            type="text"
+                            x-model="settings.skuPrefix"
+                            class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                        >
+                    </div>
+
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Zona Waktu &amp; Laporan</label>
+                        <input
+                            type="text"
+                            x-model="settings.timezone"
+                            class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-mono text-[12px] font-medium text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                        >
+                    </div>
+
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Handle Bot Telegram</label>
+                        <div class="flex h-[38px] items-center justify-between gap-2 rounded-[14px] bg-[#f4f4f6] px-[14px]">
+                            <input
+                                type="text"
+                                x-model="settings.botHandle"
+                                class="min-w-0 flex-1 bg-transparent font-mono text-[12px] font-bold text-[#111114] focus:outline-none"
+                            >
+                            <span class="shrink-0 rounded-full bg-[#f0fdf4] px-[8px] py-[2px] font-sans text-[10px] font-semibold text-[#16a34a]">Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                @click="notify('Pengaturan brand & sistem berhasil disimpan')"
+                class="mt-[20px] flex h-[40px] w-full cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold text-white transition hover:opacity-90"
+            >
+                Simpan Pengaturan Toko
+            </button>
+        </div>
+
+        
+        <div class="flex flex-col rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-4">
+            <div class="flex items-start justify-between gap-2">
+                <div>
+                    <h2 class="font-display text-[16px] font-bold leading-[22px] text-[#111114]" x-text="`Manajemen Role & Staf (${staffList.length})`"></h2>
+                    <p class="mt-[3px] font-sans text-[11.5px] text-[#8e8e98]">Kontrol akses HPP, Void transaksi &amp; sinkronisasi API</p>
+                </div>
+                <button
+                    type="button"
+                    @click="openStaffModal()"
+                    class="shrink-0 cursor-pointer rounded-full bg-[#0e0e11] px-[14px] py-[7px] font-display text-[11.5px] font-semibold text-white transition hover:opacity-90"
+                >
+                    + Tambah Staf
+                </button>
+            </div>
+
+            <div class="mt-[18px] flex flex-col gap-[12px]">
+                <template x-for="staff in staffList" :key="staff.email">
+                    <div class="rounded-[18px] bg-[#f7f7f9] p-[16px]">
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="flex items-center gap-[10px]">
+                                <span
+                                    class="flex size-[34px] shrink-0 items-center justify-center rounded-full font-display text-[11.5px] font-bold"
+                                    :class="staff.isOwner ? 'bg-[#0e0e11] text-white' : 'bg-[#e5e5ec] text-[#111114]'"
+                                    x-text="staff.initials"
+                                ></span>
+                                <div class="min-w-0">
+                                    <p class="truncate font-display text-[13px] font-bold leading-[17px] text-[#111114]" x-text="staff.name"></p>
+                                    <p class="truncate font-mono text-[10.5px] text-[#8e8e98]" x-text="staff.email"></p>
+                                </div>
+                            </div>
+
+                            <div class="flex shrink-0 items-center gap-[6px]">
+                                <span
+                                    class="rounded-full px-[10px] py-[3px] font-display text-[10px] font-semibold"
+                                    :class="staff.isOwner ? 'bg-[#0e0e11] text-white' : 'bg-white text-[#111114]'"
+                                    x-text="staff.role"
+                                ></span>
+                                <span class="rounded-full bg-[#f0fdf4] px-[8px] py-[3px] font-sans text-[10px] font-semibold text-[#16a34a]">Aktif</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-[12px] flex flex-wrap items-center gap-[6px]">
+                            <template x-for="perm in staff.tags" :key="perm">
+                                <span class="rounded-full border border-[#00000008] bg-white px-[10px] py-[3px] font-sans text-[10px] font-medium text-[#8e8e98]" x-text="perm"></span>
+                            </template>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col rounded-[24px] border border-[#0f0f140a] bg-white p-[22px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-4">
+            <h2 class="font-display text-[16px] font-bold leading-[22px] text-[#111114]">Backup &amp; Pemulihan Data</h2>
+            <p class="mt-[3px] font-sans text-[11.5px] text-[#8e8e98]">Cadangan otomatis database harian terenkripsi</p>
+
+            
+            <div class="mt-[16px] rounded-[18px] border border-[#bbf7d0] bg-[#f0fdf4] p-[14px]">
+                <div class="flex items-center justify-between gap-2">
+                    <span class="font-display text-[12.5px] font-bold text-[#16a34a]">Auto-Backup Harian</span>
+                    <span class="rounded-full bg-[#dcfce7] px-[9px] py-[2px] font-mono text-[10px] font-bold text-[#16a34a]">Aktif &bull; 02:00 WIB</span>
+                </div>
+                <p class="mt-[6px] font-mono text-[10.5px] text-[#16a34a]/90" x-text="`Terakhir: ${snapshots[0]?.summary || '17 Des 2026, 02:00 WIB • 14,2 MB (SQL + Media)'}`"></p>
+            </div>
+
+            
+            <div class="mt-[12px] grid grid-cols-2 gap-[8px]">
+                <button
+                    type="button"
+                    @click="createManualBackup()"
+                    class="flex h-[38px] cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold text-white transition hover:opacity-90"
+                >
+                    Backup Sekarang
+                </button>
+                <button
+                    type="button"
+                    @click="notify('Pilih file snapshot .sql.gz untuk restore database')"
+                    class="flex h-[38px] cursor-pointer items-center justify-center rounded-full bg-[#f2f2f5] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                >
+                    Restore File
+                </button>
+            </div>
+
+            
+            <p class="mt-[16px] font-sans text-[11px] font-medium text-[#8e8e98]">Riwayat Snapshot Terakhir</p>
+
+            <div class="mt-[10px] flex flex-col gap-[8px]">
+                <template x-for="snap in snapshots" :key="snap.file">
+                    <div class="flex items-center justify-between gap-3 rounded-[16px] bg-[#f7f7f9] px-[14px] py-[11px]">
+                        <div class="min-w-0">
+                            <p class="truncate font-mono text-[11.5px] font-bold text-[#111114]" x-text="snap.file"></p>
+                            <p class="mt-[2px] font-mono text-[10px] text-[#8e8e98]" x-text="snap.meta"></p>
+                        </div>
+                        <button
+                            type="button"
+                            @click="notify('Mengunduh snapshot ' + snap.file)"
+                            class="shrink-0 cursor-pointer rounded-full border border-[#0000000a] bg-white px-[12px] py-[5px] font-display text-[11px] font-semibold text-[#111114] transition hover:bg-[#f2f2f5]"
+                        >
+                            Unduh
+                        </button>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </div>
+
+    
+    <div
+        x-show="staffModalOpen"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="staffModalOpen = false"
+        @keydown.escape.window="staffModalOpen = false"
+    >
+        <div
+            x-show="staffModalOpen"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[560px] overflow-y-auto rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+        >
+            
+            <div class="flex items-start justify-between gap-3">
+                <div>
+                    <h3 class="font-display text-[17px] font-bold leading-[22px] text-[#111114]">Tambah Staf &amp; Atur Izin Akses</h3>
+                    <p class="mt-[2px] font-sans text-[11px] text-[#8e8e98]">Undang anggota tim Noire Parfum dengan pembatasan modul &amp; data sensitif</p>
+                </div>
+                <button
+                    type="button"
+                    @click="staffModalOpen = false"
+                    class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                >&times;</button>
+            </div>
+
+            <div class="mt-[18px] space-y-[14px]">
+                
+                <div class="grid grid-cols-1 gap-[12px] sm:grid-cols-2">
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Nama Lengkap Staf <span class="text-[#e5484d]">*</span></label>
+                        <input
+                            type="text"
+                            x-model="staffForm.name"
+                            placeholder="Nabila Putri"
+                            class="h-[38px] w-full rounded-[14px] border-[1.5px] border-[#0e0e11] bg-white px-[14px] font-sans text-[12.5px] font-medium text-[#111114] focus:outline-none"
+                        >
+                    </div>
+                    <div>
+                        <label class="mb-[5px] block font-sans text-[11.5px] font-semibold text-[#111114]">Email Login <span class="text-[#e5484d]">*</span></label>
+                        <input
+                            type="email"
+                            x-model="staffForm.email"
+                            placeholder="nabila@noireparfum.id"
+                            class="h-[38px] w-full rounded-[14px] bg-[#f4f4f6] px-[14px] font-mono text-[12px] font-medium text-[#111114] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10"
+                        >
+                    </div>
+                </div>
+
+                
+                <div>
+                    <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Preset Role <span class="text-[#e5484d]">*</span></label>
+                    <div class="grid grid-cols-3 gap-[4px] rounded-full bg-[#f4f4f6] p-[4px]">
+                        <template x-for="preset in rolePresets" :key="preset.key">
+                            <button
+                                type="button"
+                                @click="applyRolePreset(preset.key)"
+                                class="cursor-pointer rounded-full py-[7px] font-display text-[11.5px] font-semibold transition-colors"
+                                :class="staffForm.roleKey === preset.key ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                                x-text="preset.label"
+                            ></button>
+                        </template>
+                    </div>
+                </div>
+
+                
+                <div class="rounded-[18px] bg-[#f7f7f9] p-[16px]">
+                    <p class="mb-[12px] font-sans text-[11px] font-semibold text-[#8e8e98]" x-text="`Matriks Izin Akses (Preset: ${activePresetName})`"></p>
+
+                    <div class="space-y-[12px]">
+                        <template x-for="perm in permissionDefs" :key="perm.key">
+                            <div class="flex items-center justify-between gap-3">
+                                <div>
+                                    <p
+                                        class="font-display text-[12px] font-bold leading-[16px]"
+                                        :class="staffForm.permissions[perm.key] ? 'text-[#111114]' : 'text-[#8e8e98]'"
+                                        x-text="perm.title"
+                                    ></p>
+                                    <p class="font-sans text-[10.5px] text-[#8e8e98]" x-text="perm.desc"></p>
+                                </div>
+                                <button
+                                    type="button"
+                                    @click="staffForm.permissions[perm.key] = !staffForm.permissions[perm.key]"
+                                    class="relative inline-flex h-[22px] w-[40px] shrink-0 cursor-pointer items-center rounded-full transition-colors"
+                                    :class="staffForm.permissions[perm.key] ? 'bg-[#0e0e11]' : 'bg-[#d9d9e2]'"
+                                    :aria-label="'Toggle ' + perm.title"
+                                >
+                                    <span
+                                        class="inline-block size-[16px] rounded-full bg-white transition-transform"
+                                        :class="staffForm.permissions[perm.key] ? 'translate-x-[21px]' : 'translate-x-[3px]'"
+                                    ></span>
+                                </button>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mt-[18px] flex flex-wrap items-center justify-between gap-3">
+                <span class="font-sans text-[10.5px] text-[#8e8e98]">Link aktivasi otomatis dikirim ke email staf</span>
+                <div class="flex items-center gap-[8px]">
+                    <button
+                        type="button"
+                        @click="staffModalOpen = false"
+                        class="cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] py-[9px] font-display text-[12px] font-semibold text-[#111114] hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <button
+                        type="button"
+                        @click="saveNewStaff()"
+                        class="cursor-pointer rounded-full bg-[#0e0e11] px-[18px] py-[9px] font-display text-[12px] font-bold text-white hover:opacity-90"
+                    >
+                        Simpan &amp; Kirim Undangan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </main>
+
+        
+        <div
+            x-show="logoutModalOpen"
+            x-cloak
+            x-transition:enter="transition-opacity ease-out duration-[130ms]"
+            x-transition:enter-start="opacity-0"
+            x-transition:enter-end="opacity-100"
+            x-transition:leave="transition-opacity ease-in duration-[90ms]"
+            x-transition:leave-start="opacity-100"
+            x-transition:leave-end="opacity-0"
+            class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="logout-modal-title"
+            @click.self="logoutModalOpen = false"
+            @keydown.escape.window="logoutModalOpen = false"
+        >
+            <div
+                x-show="logoutModalOpen"
+                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+                x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+                class="w-full max-w-[380px] rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+            >
+                <div class="flex items-start justify-between gap-3">
+                    <div class="flex size-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#e5484d]">
+                        <svg class="size-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+                        </svg>
+                    </div>
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        aria-label="Tutup"
+                        class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                    >&times;</button>
+                </div>
+
+                <h3 id="logout-modal-title" class="mt-[14px] font-display text-[17px] font-bold leading-[22px] text-[#111114]">
+                    Keluar dari Noire Parfum?
+                </h3>
+                <p class="mt-[6px] font-sans text-[12px] leading-[18px] text-[#8e8e98]">
+                    Sesi akun <span class="font-semibold text-[#111114]">Ibu Caca (Owner)</span> akan diakhiri dan Anda akan diarahkan kembali ke halaman login.
+                </p>
+
+                <div class="mt-[20px] flex items-center justify-end gap-[8px]">
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <a
+                        href="/login"
+                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                    >
+                        Ya, Keluar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="noire-page-scripts">
+        <script>
+    function noireBotSystem() {
+        return {
+            activeTab: 'bot',
+            botLogFilter: 'all',
+            staffModalOpen: false,
+            toast: { show: false, message: '', timer: null },
+
+            settings: {
+                brandName: 'Noire Parfum',
+                tagline: 'Eau de Parfum',
+                skuPrefix: 'NP-',
+                timezone: 'Asia/Jakarta (WIB)',
+                botHandle: '@NoireParfumBot',
+            },
+
+            botConfig: {
+                tokenConfigured: false,
+                webhookSecretConfigured: false,
+                webhookUrl: '\/api\/webhooks\/telegram',
+                addingRecipient: false,
+                recipients: [
+                    {
+                        initials: 'IC',
+                        name: 'Ibu Caca',
+                        role: 'Owner',
+                        chatId: '618492031',
+                        username: '@ibucaca_noire',
+                        scope: 'Semua Laporan',
+                        isOwner: true,
+                    },
+                    {
+                        initials: 'DP',
+                        name: 'Dimas Pratama',
+                        role: 'Admin Gudang',
+                        chatId: '842109477',
+                        username: '@dimas_bogor',
+                        scope: 'Alert Stok Minim',
+                        isOwner: false,
+                    },
+                ],
+            },
+
+            newRecipient: {
+                name: '',
+                chatId: '',
+                scope: 'Alert Stok Minim',
+            },
+
+            botSchedules: [
+                {
+                    key: 'low_stock',
+                    title: 'Peringatan Stok Minim',
+                    schedule: 'Real-time',
+                    desc: 'Alert instan saat stok botol gudang Bogor menyentuh batas minimum',
+                    enabled: true,
+                },
+                {
+                    key: 'daily',
+                    title: 'Laporan Harian Otomatis',
+                    schedule: '21:00 WIB',
+                    desc: 'Rekap omzet, jumlah botol terjual, laba kotor & daftar SKU tipis',
+                    enabled: true,
+                },
+                {
+                    key: 'weekly',
+                    title: 'Laporan Mingguan',
+                    schedule: 'Senin • 08:00',
+                    desc: 'Ringkasan penjualan 7 hari terakhir dan varian best seller',
+                    enabled: true,
+                },
+                {
+                    key: 'monthly',
+                    title: 'Laporan Bulanan',
+                    schedule: 'Tgl 1 • 08:00',
+                    desc: 'Evaluasi omzet bulanan, margin laba & tagihan DP belum lunas',
+                    enabled: true,
+                },
+                {
+                    key: 'marketplace',
+                    title: 'Alert Pesanan Marketplace',
+                    schedule: 'Real-time',
+                    desc: 'Kirim notifikasi setiap pesanan baru dari Shopee / TikTok masuk',
+                    enabled: false,
+                },
+            ],
+
+            telegramCommands: [
+                { syntax: '/hariini', desc: 'Cek ringkasan omzet, qty terjual & laba kotor hari ini' },
+                { syntax: '/stok Oud', desc: 'Cek sisa stok varian parfum di gudang Noire Bogor' },
+                { syntax: '/restock', desc: 'Lihat daftar SKU dengan stok menipis & rekomendasi order' },
+                { syntax: '/dp', desc: 'Lihat daftar transaksi DP pembeli yang belum lunas' },
+            ],
+
+            botLogs: [
+                {
+                    id: 1,
+                    type: 'outbound',
+                    badge: 'ALERT STOK',
+                    title: 'Peringatan Stok Minim — Velvet Rose (50 ml)',
+                    detail: 'SKU NP-VLR-50 sisa 2 pcs (Batas Min: 7 pcs) • Gudang Bogor',
+                    target: 'Ibu Caca, Dimas',
+                    time: '09:46 WIB',
+                    status: 'Terkirim',
+                },
+                {
+                    id: 2,
+                    type: 'command',
+                    badge: '/hariini',
+                    title: 'Perintah /hariini dari Aplikasi Telegram',
+                    detail: 'Balasan: 3 pcs terjual • Omzet Rp 645.000 (+12%) • Laba Rp 339.000',
+                    target: 'Ibu Caca',
+                    time: '09:12 WIB',
+                    status: 'Dibalas',
+                },
+                {
+                    id: 3,
+                    type: 'outbound',
+                    badge: 'SISTEM',
+                    title: 'Health-Check & Sinkronisasi Jadwal Bot',
+                    detail: 'Webhook Telegram aktif • 4 jadwal laporan otomatis siap jalan',
+                    target: 'Ibu Caca',
+                    time: '08:00 WIB',
+                    status: 'Terkirim',
+                },
+                {
+                    id: 4,
+                    type: 'outbound',
+                    badge: 'HARIAN',
+                    title: 'Laporan Harian Otomatis (21:00 WIB)',
+                    detail: 'Rekap omzet Rp 645.000 • 3 SKU perlu restock (ODR-50, VLR-50, CDM-50)',
+                    target: 'Ibu Caca',
+                    time: 'Kemarin, 21:00',
+                    status: 'Terkirim',
+                },
+            ],
+
+            staffList: [
+                {
+                    initials: 'IC',
+                    name: 'Ibu Caca',
+                    email: 'caca@noireparfum.id',
+                    role: 'Owner',
+                    isOwner: true,
+                    tags: ['Semua Modul', 'HPP & Laba', 'Void', 'Backup'],
+                },
+                {
+                    initials: 'SD',
+                    name: 'Sari Dewi',
+                    email: 'sari@noireparfum.id',
+                    role: 'Kasir POS',
+                    isOwner: false,
+                    tags: ['Kasir POS', 'Pembeli', 'Lihat Stok'],
+                },
+                {
+                    initials: 'DP',
+                    name: 'Dimas Pratama',
+                    email: 'dimas@noireparfum.id',
+                    role: 'Admin Gudang',
+                    isOwner: false,
+                    tags: ['Inventori', 'Restock', 'Marketplace'],
+                },
+            ],
+
+            snapshots: [
+                { file: 'noire-2026-12-17.sql.gz', meta: '17 Des • 02:00 WIB • 14,2 MB', summary: '17 Des 2026, 02:00 WIB • 14,2 MB (SQL + Media)' },
+                { file: 'noire-2026-12-16.sql.gz', meta: '16 Des • 02:00 WIB • 14,0 MB', summary: '16 Des 2026, 02:00 WIB • 14,0 MB (SQL + Media)' },
+                { file: 'noire-2026-12-15.sql.gz', meta: '15 Des • 02:00 WIB • 13,8 MB', summary: '15 Des 2026, 02:00 WIB • 13,8 MB (SQL + Media)' },
+                { file: 'noire-2026-12-14.sql.gz', meta: '14 Des • 02:00 WIB • 13,5 MB', summary: '14 Des 2026, 02:00 WIB • 13,5 MB (SQL + Media)' },
+            ],
+
+            rolePresets: [
+                { key: 'owner', label: 'Owner (Penuh)', short: 'Owner' },
+                { key: 'kasir', label: 'Kasir POS', short: 'Kasir POS' },
+                { key: 'gudang', label: 'Admin Gudang', short: 'Admin Gudang' },
+            ],
+
+            permissionDefs: [
+                { key: 'pos', title: 'Kasir POS & Buat Transaksi', desc: 'Akses halaman Penjualan, keranjang & cetak nota', tag: 'Kasir POS' },
+                { key: 'pembeli', title: 'Data Pembeli & Chat WA', desc: 'Tambah pelanggan baru & lihat riwayat order', tag: 'Pembeli' },
+                { key: 'stok', title: 'Lihat Stok Katalog (Tanpa HPP)', desc: 'Cek ketersediaan botol tanpa melihat harga modal', tag: 'Lihat Stok' },
+                { key: 'hpp', title: 'Akses HPP, Laba Kotor & Export Keuangan', desc: 'Data sensitif khusus Owner', tag: 'HPP & Laba' },
+                { key: 'void', title: 'Void Transaksi & Edit / Hapus Produk', desc: 'Memerlukan persetujuan Owner / Admin', tag: 'Void' },
+                { key: 'api', title: 'Pengaturan API Marketplace, Bot & Backup', desc: 'Akses sistem tingkat lanjut', tag: 'Marketplace & API' },
+            ],
+
+            staffForm: {
+                name: 'Nabila Putri',
+                email: 'nabila@noireparfum.id',
+                roleKey: 'kasir',
+                permissions: {
+                    pos: true,
+                    pembeli: true,
+                    stok: true,
+                    hpp: false,
+                    void: false,
+                    api: false,
+                },
+            },
+
+            get activePresetName() {
+                const found = this.rolePresets.find((r) => r.key === this.staffForm.roleKey);
+                return found ? found.short : 'Kasir POS';
+            },
+
+            get activeNotifCount() {
+                return this.botSchedules.filter((s) => s.enabled).length;
+            },
+
+            get filteredBotLogs() {
+                if (this.botLogFilter === 'all') return this.botLogs;
+                return this.botLogs.filter((l) => l.type === this.botLogFilter);
+            },
+
+            nowWib() {
+                const d = new Date();
+                return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')} WIB`;
+            },
+
+            testBotConnection() {
+                this.botLogs.unshift({
+                    id: Date.now(),
+                    type: 'outbound',
+                    badge: 'PING',
+                    title: 'Uji Koneksi Webhook Telegram Berhasil',
+                    detail: `Bot ${this.settings.botHandle} merespons dalam 128 ms • Pesan tes dikirim ke Owner`,
+                    target: 'Ibu Caca',
+                    time: this.nowWib(),
+                    status: 'Terkirim',
+                });
+                this.notify(`Koneksi ${this.settings.botHandle} normal & pesan tes dikirim ke Telegram`);
+            },
+
+            copyWebhookUrl() {
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(this.botConfig.webhookUrl).catch(() => {});
+                }
+                this.notify('Webhook URL Telegram disalin ke clipboard');
+            },
+
+            copyCommand(syntax) {
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(syntax).catch(() => {});
+                }
+                this.notify(`Perintah "${syntax}" disalin — tempel di chat Telegram Anda`);
+            },
+
+            addRecipient() {
+                const name = this.newRecipient.name.trim();
+                const chatId = this.newRecipient.chatId.trim();
+                if (!name || !chatId) {
+                    this.notify('Nama penerima dan Chat ID wajib diisi');
+                    return;
+                }
+                const initials = name.split(/\s+/).slice(0, 2).map((w) => w[0]?.toUpperCase() || '').join('') || 'TG';
+                this.botConfig.recipients.push({
+                    initials,
+                    name,
+                    role: 'Staf',
+                    chatId,
+                    username: '@' + name.toLowerCase().replace(/\s+/g, '_'),
+                    scope: this.newRecipient.scope,
+                    isOwner: false,
+                });
+                this.newRecipient = { name: '', chatId: '', scope: 'Alert Stok Minim' };
+                this.botConfig.addingRecipient = false;
+                this.notify(`Chat ID ${chatId} (${name}) berhasil didaftarkan`);
+            },
+
+            removeRecipient(chatId) {
+                this.botConfig.recipients = this.botConfig.recipients.filter((r) => r.chatId !== chatId);
+                this.notify(`Chat ID ${chatId} dihapus dari daftar penerima`);
+            },
+
+            toggleBotSchedule(item) {
+                item.enabled = !item.enabled;
+                this.notify(`${item.title} ${item.enabled ? 'diaktifkan' : 'dinonaktifkan'}`);
+            },
+
+            dispatchTelegramReport(type) {
+                const map = {
+                    harian: {
+                        badge: 'HARIAN',
+                        title: 'Laporan Harian Dikirim Manual ke Telegram',
+                        detail: 'Omzet Hari Ini Rp 645.000 (3 pcs) • Laba Rp 339.000 • 3 SKU perlu restock',
+                    },
+                    mingguan: {
+                        badge: 'MINGGUAN',
+                        title: 'Laporan Mingguan Dikirim Manual ke Telegram',
+                        detail: 'Periode 11–17 Des • 16 pcs terjual • Omzet Rp 3.550.000 • Best Seller Oud Royale',
+                    },
+                    bulanan: {
+                        badge: 'BULANAN',
+                        title: 'Laporan Bulanan Dikirim Manual ke Telegram',
+                        detail: 'Desember 2026 • Omzet Rp 4.790.000 • Laba Rp 2.493.000 (Margin 52%)',
+                    },
+                };
+                const item = map[type];
+                if (!item) return;
+
+                this.botLogs.unshift({
+                    id: Date.now(),
+                    type: 'outbound',
+                    badge: item.badge,
+                    title: item.title,
+                    detail: item.detail,
+                    target: 'Ibu Caca',
+                    time: this.nowWib(),
+                    status: 'Terkirim',
+                });
+                this.notify(`${item.title} (Chat ID 618492031)`);
+            },
+
+            createManualBackup() {
+                const now = new Date();
+                const hh = String(now.getHours()).padStart(2, '0');
+                const mm = String(now.getMinutes()).padStart(2, '0');
+                const file = `noire-2026-12-17-${hh}${mm}.sql.gz`;
+                this.snapshots.unshift({
+                    file,
+                    meta: `17 Des • ${hh}:${mm} WIB • 14,3 MB`,
+                    summary: `17 Des 2026, ${hh}:${mm} WIB • 14,3 MB (SQL + Media)`,
+                });
+                this.notify(`Snapshot ${file} berhasil dibuat`);
+            },
+
+            openStaffModal() {
+                this.staffForm.name = 'Nabila Putri';
+                this.staffForm.email = 'nabila@noireparfum.id';
+                this.applyRolePreset('kasir');
+                this.staffModalOpen = true;
+            },
+
+            applyRolePreset(key) {
+                this.staffForm.roleKey = key;
+                if (key === 'owner') {
+                    this.staffForm.permissions = { pos: true, pembeli: true, stok: true, hpp: true, void: true, api: true };
+                } else if (key === 'gudang') {
+                    this.staffForm.permissions = { pos: false, pembeli: false, stok: true, hpp: false, void: true, api: true };
+                } else {
+                    this.staffForm.permissions = { pos: true, pembeli: true, stok: true, hpp: false, void: false, api: false };
+                }
+            },
+
+            saveNewStaff() {
+                const name = this.staffForm.name.trim();
+                const email = this.staffForm.email.trim();
+                if (!name || !email) {
+                    this.notify('Nama lengkap dan email login wajib diisi');
+                    return;
+                }
+                const initials = name.split(/\s+/).slice(0, 2).map((w) => w[0]?.toUpperCase() || '').join('');
+                const tags = this.permissionDefs.filter((p) => this.staffForm.permissions[p.key]).map((p) => p.tag);
+
+                this.staffList.push({
+                    initials: initials || 'ST',
+                    name,
+                    email,
+                    role: this.activePresetName,
+                    isOwner: this.staffForm.roleKey === 'owner',
+                    tags: tags.length ? tags.slice(0, 4) : ['Lihat Stok'],
+                });
+                this.staffModalOpen = false;
+                this.notify(`Undangan akses dikirim ke ${email}`);
+            },
+
+            notify(message) {
+                this.toast.message = message;
+                this.toast.show = true;
+                clearTimeout(this.toast.timer);
+                this.toast.timer = setTimeout(() => {
+                    this.toast.show = false;
+                }, 2800);
+            },
+        };
+    }
+</script>
+    </div>
+</body>
+</html>

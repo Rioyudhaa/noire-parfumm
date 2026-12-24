@@ -1,0 +1,2477 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+
+    <title>Dashboard — Noire Parfum</title>
+
+    <link rel="preload" as="font" href="/build/assets/inter-400-normal-C38fXH4l.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/inter-500-normal-Cerq10X2.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/inter-600-normal-LgqL8muc.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/inter-700-normal-Yt3aPRUw.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2" type="font/woff2" crossorigin="anonymous" />
+<style>
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-C38fXH4l.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/build/assets/inter-400-normal-CyCys3Eg.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-Cerq10X2.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/inter-500-normal-BL9OpVg8.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-LgqL8muc.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/inter-600-normal-CiBQ2DWP.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-Yt3aPRUw.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/inter-700-normal-BLAVimhd.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-plus-jakarta-sans {
+  font-family: var(--font-plus-jakarta-sans);
+}
+</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+<body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
+    
+    <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
+        <header class="noire-header sticky top-3 z-30 flex h-[56px] items-center justify-between px-3.5 sm:top-5 sm:h-[64px] sm:px-[16px]">
+            
+            <a href="/dashboard" data-noire-pjax class="flex shrink-0 items-center pl-1 sm:pl-[4px]">
+                <img
+                    src="/images/noire-logo.png?v=1797412136"
+                    alt="NOIRE Parfum"
+                    class="h-8 w-auto object-contain"
+                >
+            </a>
+
+            
+                        <nav
+                id="noire-main-nav"
+                class="relative hidden h-[44px] items-center gap-[2px] rounded-full bg-[#f4f4f6] p-[4px] lg:flex"
+                aria-label="Navigasi Utama"
+                data-current-nav="0"
+            >
+                <span id="noire-nav-pill" class="noire-nav-pill" style="opacity: 0;" aria-hidden="true"></span>
+                                                        <a
+                        href="/dashboard"
+                        data-noire-nav
+                        data-nav-index="0"
+                        data-nav-path="/dashboard"
+                         aria-current="page"                         class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-white"
+                    >
+                        Dashboard
+                    </a>
+                                                        <a
+                        href="/penjualan"
+                        data-noire-nav
+                        data-nav-index="1"
+                        data-nav-path="/penjualan"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Penjualan
+                    </a>
+                                                        <a
+                        href="/inventori"
+                        data-noire-nav
+                        data-nav-index="2"
+                        data-nav-path="/inventori"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Inventori
+                    </a>
+                                                        <a
+                        href="/marketplace"
+                        data-noire-nav
+                        data-nav-index="3"
+                        data-nav-path="/marketplace"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Marketplace
+                    </a>
+                                                        <a
+                        href="/pembeli"
+                        data-noire-nav
+                        data-nav-index="4"
+                        data-nav-path="/pembeli"
+                                                class="relative z-10 inline-flex h-[36px] items-center justify-center rounded-full px-[16px] py-[8px] font-display text-[13px] font-semibold leading-[19.5px] transition-colors duration-200 text-[#111114b3] hover:text-[#111114]"
+                    >
+                        Pembeli
+                    </a>
+                            </nav>
+            <script>
+                (function () {
+                    var nav = document.getElementById('noire-main-nav');
+                    var pill = document.getElementById('noire-nav-pill');
+                    if (!nav || !pill) return;
+                    var active = nav.querySelector('a[aria-current="page"]');
+                    if (active && active.offsetWidth > 0) {
+                        pill.style.width = active.offsetWidth + 'px';
+                        pill.style.height = active.offsetHeight + 'px';
+                        pill.style.transform = 'translate3d(' + active.offsetLeft + 'px,' + active.offsetTop + 'px,0)';
+                        pill.style.opacity = '1';
+                    }
+                })();
+            </script>
+
+            
+            <div class="relative flex items-center gap-2">
+                <button
+                    type="button"
+                    @click="profileMenuOpen = !profileMenuOpen"
+                    @click.outside="profileMenuOpen = false"
+                    class="hidden h-[44px] cursor-pointer items-center gap-[10px] rounded-full bg-[#f4f4f6] py-[6px] pl-[6px] pr-[12px] transition-colors hover:bg-[#ececf0] sm:flex"
+                >
+                    <span class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white">
+                        IC
+                    </span>
+                    <span class="flex flex-col items-start text-left">
+                        <span class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Ibu Caca</span>
+                        <span class="font-sans text-[10px] font-medium leading-[12.5px] text-[#8e8e98]">Owner</span>
+                    </span>
+                    <span class="pl-[2px]">
+                        <img
+                            src="/images/icons/dashboard/chevron-down-profile.svg"
+                            alt=""
+                            class="block size-[14px] shrink-0 transition-transform duration-150"
+                            :class="profileMenuOpen && 'rotate-180'"
+                        >
+                    </span>
+                </button>
+
+                
+                <div
+                    x-show="profileMenuOpen"
+                    x-cloak
+                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                    x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                    x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                    x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                    x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                    class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
+                >
+                    <a
+                        href="/bot-sistem"
+                        data-noire-pjax
+                        @click="profileMenuOpen = false"
+                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                    >
+                        <span>Bot &amp; Pengaturan</span>
+                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                    </a>
+                    <button
+                        type="button"
+                        @click="profileMenuOpen = false; logoutModalOpen = true"
+                        class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
+                    >
+                        Keluar
+                    </button>
+                </div>
+
+                <button
+                    type="button"
+                    @click="mobileMenuOpen = !mobileMenuOpen"
+                    class="flex size-9 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[#111114] transition hover:bg-[#ececf0] sm:size-10 lg:hidden"
+                    aria-label="Buka menu navigasi"
+                >
+                    <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path x-show="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        <path x-show="mobileMenuOpen" x-cloak stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        
+        <nav
+            x-show="mobileMenuOpen"
+            x-cloak
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[130ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.98] -translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[90ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.98] -translate-y-1"
+            class="noire-card mt-2.5 flex origin-top flex-col gap-1 p-2.5 shadow-[0px_14px_34px_rgba(15,15,20,0.10)] lg:hidden"
+            aria-label="Navigasi Mobile"
+        >
+            
+            <div class="mb-1 flex items-center gap-2.5 rounded-2xl bg-[#f7f7f9] px-3 py-2.5 sm:hidden">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#0e0e11] font-display text-[11px] font-bold text-white">
+                    IC
+                </span>
+                <div class="min-w-0">
+                    <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]">Ibu Caca</p>
+                    <p class="font-sans text-[10.5px] font-medium leading-[14px] text-[#8e8e98]">Owner &bull; Noire Parfum</p>
+                </div>
+            </div>
+                                            <a
+                    href="/dashboard"
+                    data-noire-mobile-nav
+                    data-nav-path="/dashboard"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors bg-[#0e0e11] text-white"
+                >
+                    Dashboard
+                </a>
+                                            <a
+                    href="/penjualan"
+                    data-noire-mobile-nav
+                    data-nav-path="/penjualan"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Penjualan
+                </a>
+                                            <a
+                    href="/inventori"
+                    data-noire-mobile-nav
+                    data-nav-path="/inventori"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Inventori
+                </a>
+                                            <a
+                    href="/marketplace"
+                    data-noire-mobile-nav
+                    data-nav-path="/marketplace"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Marketplace
+                </a>
+                                            <a
+                    href="/pembeli"
+                    data-noire-mobile-nav
+                    data-nav-path="/pembeli"
+                    @click="mobileMenuOpen = false"
+                    class="rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    Pembeli
+                </a>
+                        <div class="my-1 border-t border-[#0000000a]"></div>
+            <a
+                href="/bot-sistem"
+                data-noire-mobile-nav
+                data-nav-path="/bot-sistem"
+                @click="mobileMenuOpen = false"
+                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+            >
+                <span>Bot &amp; Pengaturan</span>
+                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+            </a>
+            <button
+                type="button"
+                @click="mobileMenuOpen = false; logoutModalOpen = true"
+                class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
+            >
+                Keluar
+            </button>
+        </nav>
+
+        
+        <main id="noire-main-content" class="noire-enter-fade mt-[14px] sm:mt-[20px]">
+            <div
+    x-data="noireDashboard()"
+    class="relative"
+    :class="chartResetting && 'noire-chart-reset'"
+>
+    
+    <div
+        x-show="toast.show"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[140ms] will-change-transform"
+        x-transition:enter-start="opacity-0 translate-y-2 scale-[0.97]"
+        x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+        x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+        x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+        x-transition:leave-end="opacity-0 translate-y-1.5 scale-[0.97]"
+        class="fixed bottom-4 left-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-[#0e0e11] px-4 py-2.5 text-white shadow-[0px_8px_24px_rgba(14,14,17,0.22)] sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-md sm:rounded-full"
+    >
+        <span class="size-2 shrink-0 rounded-full bg-[#16a34a]"></span>
+        <span class="font-display text-xs font-semibold" x-text="toast.message"></span>
+    </div>
+
+    
+    <div class="relative flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
+        <div class="relative flex min-w-0 max-w-full flex-wrap items-center gap-2 sm:gap-2.5">
+            
+            <div class="max-w-full overflow-x-auto no-scrollbar rounded-full">
+                <div x-sliding-pill="period" class="inline-flex items-center whitespace-nowrap rounded-full border border-[#0000000a] bg-white p-[4px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                    <template x-for="item in periods" :key="item.key">
+                        <button
+                            type="button"
+                            :data-pill-key="item.key"
+                            @click="selectPeriod(item.key)"
+                            class="relative z-10 cursor-pointer whitespace-nowrap rounded-full px-[11px] py-[6px] font-display text-[11.5px] font-semibold leading-[16px] transition-colors duration-200 sm:px-[14px] sm:text-[12px]"
+                            :class="period === item.key ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                            x-text="item.label"
+                        ></button>
+                    </template>
+                </div>
+            </div>
+
+            
+            <template x-if="period === 'hari-ini'">
+                <div class="inline-flex h-[36px] items-center rounded-full border border-[#0000000a] bg-white px-[14px] font-mono text-[11px] font-semibold text-[#111114] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                    17 Des 2026 &bull; Live Hari Ini
+                </div>
+            </template>
+
+            <template x-if="period === 'minggu-ini'">
+                <div class="inline-flex h-[36px] items-center rounded-full border border-[#0000000a] bg-white px-[14px] font-mono text-[11px] font-semibold text-[#111114] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                    11 - 17 Des 2026 &bull; 7 Hari
+                </div>
+            </template>
+
+            <template x-if="period === 'rentang'">
+                <button
+                    type="button"
+                    @click="rangePickerOpen = !rangePickerOpen"
+                    class="inline-flex h-[36px] cursor-pointer items-center gap-2 rounded-full border border-[#0000000a] bg-white px-[14px] font-mono text-[11px] font-semibold text-[#111114] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] transition hover:bg-[#fafafc]"
+                >
+                    <span x-text="rangeLabel"></span>
+                    <span class="text-[10px] text-[#8e8e98]">&#9662;</span>
+                </button>
+            </template>
+
+            
+            <div
+                x-show="period === 'rentang' && rangePickerOpen"
+                x-cloak
+                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[130ms] will-change-transform"
+                x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                @click.outside="rangePickerOpen = false"
+                class="absolute left-0 top-full z-40 mt-2 flex max-h-[78vh] w-[540px] max-w-[calc(100vw-1.5rem)] origin-top-left flex-col overflow-y-auto rounded-[24px] border border-[#0f0f140f] bg-white shadow-[0px_16px_40px_rgba(15,15,20,0.12)] sm:max-w-[calc(100vw-2rem)] sm:flex-row sm:overflow-hidden"
+            >
+                
+                <div class="flex w-full flex-col gap-1 border-b border-[#0000000a] p-4 sm:w-[196px] sm:border-b-0 sm:border-r">
+                    <p class="mb-2 px-2 font-sans text-[10px] font-semibold uppercase tracking-[0.06em] text-[#8e8e98]">
+                        Preset Cepat
+                    </p>
+                    <template x-for="preset in rangePresets" :key="preset.key">
+                        <button
+                            type="button"
+                            @click="applyPreset(preset)"
+                            class="cursor-pointer rounded-full px-3 py-2 text-left font-display text-[11.5px] font-semibold transition-colors"
+                            :class="activePreset === preset.key ? 'bg-[#0e0e11] text-white' : 'text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]'"
+                            x-text="preset.label"
+                        ></button>
+                    </template>
+                </div>
+
+                
+                <div class="flex flex-1 flex-col justify-between p-4">
+                    <div>
+                        <div class="flex items-center justify-between px-1">
+                            <button
+                                type="button"
+                                @click="prevMonth()"
+                                aria-label="Bulan sebelumnya"
+                                class="flex size-7 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-xs font-semibold text-[#111114] transition hover:bg-[#e8e8ee]"
+                            >&lsaquo;</button>
+                            <p class="font-display text-[13px] font-bold text-[#111114]" x-text="calendarMonthTitle"></p>
+                            <button
+                                type="button"
+                                @click="nextMonth()"
+                                aria-label="Bulan berikutnya"
+                                class="flex size-7 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-xs font-semibold text-[#111114] transition hover:bg-[#e8e8ee]"
+                            >&rsaquo;</button>
+                        </div>
+
+                        <div class="mt-3 grid grid-cols-7 gap-1 text-center">
+                            <template x-for="day in ['Sn','Sl','Rb','Km','Jm','Sb','Mg']" :key="day">
+                                <span class="py-1 font-sans text-[10px] font-medium text-[#8e8e98]" x-text="day"></span>
+                            </template>
+
+                            
+                            <template x-for="cell in calendarCells" :key="cell.iso">
+                                <button
+                                    type="button"
+                                    @click="pickCalendarCell(cell)"
+                                    class="flex h-7 cursor-pointer items-center justify-center rounded-full font-mono text-[11px] transition-colors"
+                                    :class="cellClass(cell)"
+                                    x-text="cell.day"
+                                ></button>
+                            </template>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 flex items-center justify-between border-t border-[#0000000a] pt-3">
+                        <div>
+                            <p class="font-mono text-[11px] font-bold text-[#111114]" x-text="rangePreviewText"></p>
+                            <p class="text-[10px] text-[#8e8e98]" x-text="`${rangeDaysCount} hari dipilih`"></p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button
+                                type="button"
+                                @click="resetRange()"
+                                class="cursor-pointer rounded-full bg-[#f2f2f5] px-3.5 py-1.5 font-display text-[11px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                            >
+                                Reset
+                            </button>
+                            <button
+                                type="button"
+                                @click="applyRange()"
+                                class="cursor-pointer rounded-full bg-[#0e0e11] px-4 py-1.5 font-display text-[11px] font-semibold text-white transition hover:opacity-90"
+                            >
+                                Terapkan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div x-data="{ exportMenuOpen: false }" class="relative inline-block" @click.outside="exportMenuOpen = false">
+    <button
+        type="button"
+        @click="exportMenuOpen = !exportMenuOpen"
+        class="inline-flex h-[34px] cursor-pointer items-center gap-[8px] rounded-full border border-[#0000000a] bg-white px-[15px] py-[8px] font-display text-[12px] font-semibold leading-[16px] text-[#111114] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] transition hover:bg-[#fafafc]"
+        :aria-expanded="exportMenuOpen"
+    >
+        <span class="inline-flex items-center gap-[7px]">
+                            <img src="/images/icons/dashboard/download.svg" alt="" class="block size-[14px] shrink-0">
+                        <span>Export Laporan</span>
+        </span>
+        <svg
+            class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
+            :class="exportMenuOpen && 'rotate-180 text-[#111114]'"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="exportMenuOpen"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+        class="noire-dropdown absolute left-0 origin-top-left sm:left-auto sm:right-0 sm:origin-top-right top-[calc(100%+6px)] z-40 w-[220px] max-w-[calc(100vw-2rem)] p-[6px]"
+    >
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportDashboard(&#039;excel&#039;)"
+            class="flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export Excel</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Spreadsheet rapi (.xlsx)</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#ecfdf5] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#16a34a]">XLSX</span>
+        </button>
+
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportDashboard(&#039;pdf&#039;)"
+            class="mt-[2px] flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export PDF</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Dokumen rapi siap cetak</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#fff1f2] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#e5484d]">PDF</span>
+        </button>
+    </div>
+</div>
+    </div>
+
+    
+    <section class="mt-[16px] grid grid-cols-1 gap-[16px] sm:grid-cols-2 xl:grid-cols-4">
+        
+        <div class="flex min-h-[126px] flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <div class="flex items-center gap-[8px]">
+                <img src="/images/icons/dashboard/kpi-box.svg" alt="" class="block size-[16px] shrink-0">
+                <span class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Total Terjual (pcs)</span>
+            </div>
+            <div class="flex items-end justify-between pt-[16px]">
+                <div class="flex items-baseline gap-[8px]">
+                    <p class="font-display text-[32px] font-bold leading-[32px] tracking-[-0.02em] text-[#111114]" x-text="kpi.terjual"></p>
+                    <span class="font-sans text-[12px] font-semibold leading-[16px] text-[#16a34a]" x-text="kpi.terjualGrowth"></span>
+                </div>
+                <a
+                    href="/penjualan"
+                    class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#f2f2f5] transition hover:bg-[#e5e5ec]"
+                    title="Lihat detail penjualan"
+                >
+                    <img src="/images/icons/dashboard/arrow-up-right.svg" alt="" class="block size-[16px] shrink-0">
+                </a>
+            </div>
+        </div>
+
+        
+        <div class="flex min-h-[126px] flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <div class="flex items-center gap-[8px]">
+                <img src="/images/icons/dashboard/kpi-wallet.svg" alt="" class="block size-[16px] shrink-0">
+                <span class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Omzet Penjualan</span>
+            </div>
+            <div class="flex items-end justify-between pt-[16px]">
+                <div class="flex items-baseline gap-[6px]">
+                    <p class="font-display text-[26px] font-bold leading-[26px] tracking-[-0.02em] text-[#111114]" x-text="kpi.omzet"></p>
+                    <span class="font-sans text-[12px] font-semibold leading-[16px] text-[#16a34a]" x-text="kpi.omzetGrowth"></span>
+                </div>
+                <a
+                    href="/penjualan"
+                    class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#f2f2f5] transition hover:bg-[#e5e5ec]"
+                    title="Lihat detail omzet"
+                >
+                    <img src="/images/icons/dashboard/arrow-up-right.svg" alt="" class="block size-[16px] shrink-0">
+                </a>
+            </div>
+        </div>
+
+        
+        <div class="flex min-h-[126px] flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <div class="flex items-center gap-[8px]">
+                <img src="/images/icons/dashboard/kpi-trend.svg" alt="" class="block size-[16px] shrink-0">
+                <span class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Laba Kotor</span>
+            </div>
+            <div class="flex items-end justify-between pt-[16px]">
+                <div class="flex items-baseline gap-[6px]">
+                    <p class="font-display text-[26px] font-bold leading-[26px] tracking-[-0.02em] text-[#111114]" x-text="kpi.laba"></p>
+                    <span class="font-sans text-[12px] font-semibold leading-[16px] text-[#16a34a]" x-text="kpi.labaGrowth"></span>
+                </div>
+                <a
+                    href="/penjualan"
+                    class="flex size-[32px] shrink-0 items-center justify-center rounded-full bg-[#f2f2f5] transition hover:bg-[#e5e5ec]"
+                    title="Lihat detail laba kotor"
+                >
+                    <img src="/images/icons/dashboard/arrow-up-right.svg" alt="" class="block size-[16px] shrink-0">
+                </a>
+            </div>
+        </div>
+
+        
+        <div class="flex min-h-[126px] flex-col justify-between rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+            <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-[8px]">
+                    <img src="/images/icons/dashboard/kpi-receipt.svg" alt="" class="block size-[16px] shrink-0">
+                    <span class="font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]">Jumlah Transaksi</span>
+                </div>
+                <button
+                    type="button"
+                    @click="focusTagihanDp()"
+                    class="cursor-pointer rounded-full border px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[16px] transition"
+                    :class="kpi.dpCount > 0 ? 'border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d] hover:bg-[#feecec]' : 'border-[#bbf7d0] bg-[#f0fdf4] text-[#16a34a]'"
+                    x-text="kpi.dpBadge"
+                ></button>
+            </div>
+            <div class="flex items-end justify-between pt-[16px]">
+                <div class="flex items-baseline gap-[8px]">
+                    <p class="font-display text-[32px] font-bold leading-[32px] tracking-[-0.02em] text-[#111114]" x-text="kpi.transaksi"></p>
+                    <span
+                        class="font-sans text-[12px] font-semibold leading-[16px]"
+                        :class="kpi.dpCount > 0 ? 'text-[#e5484d]' : 'text-[#16a34a]'"
+                        x-text="kpi.dpNote"
+                    ></span>
+                </div>
+                <button
+                    type="button"
+                    @click="focusTagihanDp()"
+                    class="flex size-[32px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f2f2f5] transition hover:bg-[#e5e5ec]"
+                    title="Lihat tagihan DP belum lunas"
+                >
+                    <img src="/images/icons/dashboard/arrow-down-right-red.svg" alt="" class="block size-[16px] shrink-0">
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="mt-[16px] rounded-[24px] border border-[#0f0f140a] bg-white px-[20px] py-[16px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-baseline gap-x-[10px] gap-y-[2px]">
+                <h2 class="font-display text-[13.5px] font-bold leading-[19px] text-[#111114]">Penjualan per Channel</h2>
+                <span class="font-sans text-[11px] text-[#8e8e98]" x-text="`Sebaran omzet & botol terjual periode ${activePeriodLabel}`"></span>
+            </div>
+            <div class="flex flex-wrap items-center gap-[8px]">
+                <span
+                    class="rounded-full bg-[#f7f7f9] px-[10px] py-[3px] font-mono text-[10.5px] font-semibold text-[#111114]"
+                    x-text="`Marketplace ${marketplaceShareLabel} • Direct ${directShareLabel}`"
+                ></span>
+                <a
+                    href="/marketplace"
+                    data-noire-pjax
+                    class="rounded-full bg-[#f2f2f5] px-[11px] py-[4px] font-display text-[10.5px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                >
+                    Kelola Marketplace &#8594;
+                </a>
+            </div>
+        </div>
+
+        
+        <div class="mt-[12px] flex h-[6px] w-full gap-[2px] overflow-hidden rounded-full bg-[#f2f2f5]">
+            <template x-for="(ch, idx) in activeChannels" :key="'seg-'+ch.key">
+                <div
+                    x-show="ch.share > 0"
+                    class="noire-bar-fill-x h-full rounded-full"
+                    :class="ch.barClass"
+                    :style="`width: ${ch.share}%; --chart-delay: ${50 + idx * 60}ms;`"
+                    :title="`${ch.label}: ${ch.omzet} (${ch.shareLabel})`"
+                ></div>
+            </template>
+        </div>
+
+        
+        <div class="mt-[12px] grid grid-cols-1 gap-[10px] sm:grid-cols-2 xl:grid-cols-4">
+            <template x-for="(ch, idx) in activeChannels" :key="ch.key">
+                <a
+                    :href="ch.href"
+                    data-noire-pjax
+                    class="group flex flex-col justify-between rounded-[16px] bg-[#f7f7f9] px-[14px] py-[11px] transition hover:bg-[#f0f0f4]"
+                >
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex min-w-0 items-center gap-[7px]">
+                            <span class="size-[8px] shrink-0 rounded-full" :class="ch.dotClass"></span>
+                            <span class="truncate font-display text-[12px] font-bold text-[#111114]" x-text="ch.label"></span>
+                        </div>
+                        <span
+                            class="shrink-0 rounded-full bg-white px-[7px] py-[1px] font-mono text-[10px] font-bold"
+                            :class="ch.share > 0 ? 'text-[#111114]' : 'text-[#8e8e98]'"
+                            x-text="ch.shareLabel"
+                        ></span>
+                    </div>
+
+                    <div class="mt-[8px] flex items-baseline justify-between gap-2">
+                        <span class="font-mono text-[14px] font-bold leading-[18px] text-[#111114]" x-text="ch.omzet"></span>
+                        <span class="font-mono text-[10.5px] font-medium text-[#8e8e98]" x-text="`${ch.pcs} pcs • ${ch.trx} trx`"></span>
+                    </div>
+
+                    <div class="mt-[8px] h-[4px] w-full overflow-hidden rounded-full bg-[#e8e8ee]">
+                        <div
+                            class="noire-bar-fill-x h-full rounded-full"
+                            :class="ch.barClass"
+                            :style="`width: ${ch.share}%; --chart-delay: ${80 + idx * 65}ms;`"
+                        ></div>
+                    </div>
+                </a>
+            </template>
+        </div>
+    </section>
+
+    
+    <section class="mt-[16px] grid grid-cols-1 items-stretch gap-[16px] xl:grid-cols-12">
+
+        
+        <div class="flex flex-col gap-[16px] xl:col-span-3">
+
+            
+            <div class="flex flex-col gap-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-[8px]">
+                        <img
+                            x-show="healthMode === 'stok'"
+                            src="/images/icons/dashboard/pie-chart.svg"
+                            alt=""
+                            class="block size-[16px] shrink-0"
+                        >
+                        <h2
+                            class="font-display text-[13px] font-bold leading-[19.5px] text-[#111114]"
+                            x-text="healthMode === 'stok' ? 'Kesehatan Stok' : 'Kesehatan Bayar'"
+                        ></h2>
+                    </div>
+                    <div x-sliding-pill="healthMode" class="inline-flex items-center rounded-full bg-[#f4f4f6] p-[2px]">
+                        <button
+                            type="button"
+                            data-pill-key="stok"
+                            @click="healthMode = 'stok'"
+                            class="relative z-10 cursor-pointer rounded-full px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[15px] transition-colors duration-200"
+                            :class="healthMode === 'stok' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        >
+                            Stok
+                        </button>
+                        <button
+                            type="button"
+                            data-pill-key="bayar"
+                            @click="healthMode = 'bayar'"
+                            class="relative z-10 cursor-pointer rounded-full px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[15px] transition-colors duration-200"
+                            :class="healthMode === 'bayar' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        >
+                            Bayar
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div x-show="healthMode === 'stok'" class="flex flex-col gap-[16px]">
+                    <div class="flex items-center justify-between py-[4px]">
+                        <div class="relative size-[96px] shrink-0">
+                            <svg
+                                viewBox="0 0 96 96"
+                                fill="none"
+                                class="block size-[96px] -rotate-90"
+                                role="img"
+                                aria-label="70% SKU aman"
+                            >
+                                <defs>
+                                    <linearGradient id="noire-donut-stok-grad" x1="12" y1="12" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#FFD479"/>
+                                        <stop offset="0.52" stop-color="#FF7A2F"/>
+                                        <stop offset="1" stop-color="#E63B1A"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="48" cy="48" r="36" stroke="#EFEFF2" stroke-width="14"/>
+                                <circle
+                                    cx="48"
+                                    cy="48"
+                                    r="36"
+                                    stroke="url(#noire-donut-stok-grad)"
+                                    stroke-width="14"
+                                    stroke-linecap="round"
+                                    class="noire-donut-arc"
+                                    style="--donut-circ: 226.195; --donut-target: 67.86; --chart-delay: 60ms;"
+                                />
+                            </svg>
+                        </div>
+                        <div class="flex flex-col items-start">
+                            <p class="font-display text-[30px] font-bold leading-[30px] text-[#111114]">70%</p>
+                            <p class="pt-[6px] font-sans text-[11px] font-normal leading-[15.125px] text-[#8e8e98]">
+                                7 dari 10 SKU aman
+                            </p>
+                        </div>
+                    </div>
+
+                    <div x-data="{ exportMenuOpen: false }" class="relative w-full" @click.outside="exportMenuOpen = false">
+    <button
+        type="button"
+        @click="exportMenuOpen = !exportMenuOpen"
+        class="flex w-full cursor-pointer items-center justify-between rounded-full bg-[#f2f2f5] px-[16px] py-[10px] font-display text-[12px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e8e8ee]"
+        :aria-expanded="exportMenuOpen"
+    >
+        <span class="inline-flex items-center gap-[7px]">
+                            <img src="/images/icons/dashboard/download.svg" alt="" class="block size-[14px] shrink-0">
+                        <span>Export Laporan Stok</span>
+        </span>
+        <svg
+            class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
+            :class="exportMenuOpen && 'rotate-180 text-[#111114]'"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="exportMenuOpen"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+        class="noire-dropdown absolute left-0 origin-top-left top-[calc(100%+6px)] z-40 w-[220px] max-w-[calc(100vw-2rem)] p-[6px]"
+    >
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportStok(&#039;excel&#039;)"
+            class="flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export Excel</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Spreadsheet rapi (.xlsx)</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#ecfdf5] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#16a34a]">XLSX</span>
+        </button>
+
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportStok(&#039;pdf&#039;)"
+            class="mt-[2px] flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export PDF</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Dokumen rapi siap cetak</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#fff1f2] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#e5484d]">PDF</span>
+        </button>
+    </div>
+</div>
+                </div>
+
+                
+                <div x-show="healthMode === 'bayar'" x-cloak class="flex flex-col gap-[16px]">
+                    <div class="flex items-center justify-between py-[4px]">
+                        <div class="relative size-[86px] shrink-0">
+                            <svg
+                                viewBox="0 0 86 86"
+                                fill="none"
+                                class="block size-[86px] -rotate-90"
+                                role="img"
+                                aria-label="71% transaksi lunas"
+                            >
+                                <defs>
+                                    <linearGradient id="noire-donut-bayar-grad" x1="0" y1="43" x2="86" y2="43" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#86EFAC"/>
+                                        <stop offset="0.5" stop-color="#22C55E"/>
+                                        <stop offset="1" stop-color="#16A34A"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="43" cy="43" r="37" stroke="#EFEFF2" stroke-width="12"/>
+                                <circle
+                                    cx="43"
+                                    cy="43"
+                                    r="37"
+                                    stroke="url(#noire-donut-bayar-grad)"
+                                    stroke-width="12"
+                                    stroke-linecap="round"
+                                    class="noire-donut-arc"
+                                    style="--donut-circ: 232.478; --donut-target: 67.42; --chart-delay: 40ms;"
+                                />
+                            </svg>
+                        </div>
+                        <div class="flex flex-col items-end gap-[4px]">
+                            <p class="font-display text-[30px] font-bold leading-[34px] text-[#111114]">71%</p>
+                            <p class="font-sans text-[11px] font-normal leading-[15px] text-[#8e8e98]">
+                                5 dari 7 transaksi lunas
+                            </p>
+                            <p class="font-mono text-[10.5px] font-bold leading-[14px] text-[#e5484d]">
+                                Sisa DP: Rp 1.050.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <div x-data="{ exportMenuOpen: false }" class="relative w-full" @click.outside="exportMenuOpen = false">
+    <button
+        type="button"
+        @click="exportMenuOpen = !exportMenuOpen"
+        class="flex w-full cursor-pointer items-center justify-between rounded-full bg-[#f2f2f5] px-[16px] py-[10px] font-display text-[12px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e8e8ee]"
+        :aria-expanded="exportMenuOpen"
+    >
+        <span class="inline-flex items-center gap-[7px]">
+                            <img src="/images/icons/dashboard/download.svg" alt="" class="block size-[14px] shrink-0">
+                        <span>Export Daftar Tagihan DP</span>
+        </span>
+        <svg
+            class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
+            :class="exportMenuOpen && 'rotate-180 text-[#111114]'"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="exportMenuOpen"
+        x-cloak
+        x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+        x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+        x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+        x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+        x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+        class="noire-dropdown absolute left-0 origin-top-left top-[calc(100%+6px)] z-40 w-[220px] max-w-[calc(100vw-2rem)] p-[6px]"
+    >
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportTagihanDp(&#039;excel&#039;)"
+            class="flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export Excel</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Spreadsheet rapi (.xlsx)</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#ecfdf5] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#16a34a]">XLSX</span>
+        </button>
+
+        <button
+            type="button"
+            @click="exportMenuOpen = false; exportTagihanDp(&#039;pdf&#039;)"
+            class="mt-[2px] flex w-full cursor-pointer items-center justify-between gap-2 rounded-[14px] px-[10px] py-[8px] text-left transition hover:bg-[#f4f4f6]"
+        >
+            <div class="min-w-0">
+                <p class="font-display text-[12px] font-bold leading-[15px] text-[#111114]">Export PDF</p>
+                <p class="mt-[1px] font-sans text-[10px] text-[#8e8e98]">Dokumen rapi siap cetak</p>
+            </div>
+            <span class="shrink-0 rounded-full bg-[#fff1f2] px-[8px] py-[2px] font-sans text-[9.5px] font-bold text-[#e5484d]">PDF</span>
+        </button>
+    </div>
+</div>
+                </div>
+            </div>
+
+            
+            <div class="flex min-h-[357.5px] flex-1 flex-col gap-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405]">
+                <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-[8px]">
+                        <img src="/images/icons/dashboard/chart-bar.svg" alt="" class="block size-[16px] shrink-0">
+                        <h2 class="font-display text-[13px] font-bold leading-[19.5px] text-[#111114]">Grafik Penjualan</h2>
+                    </div>
+                    <div x-sliding-pill="chartMode" class="inline-flex items-center rounded-full bg-[#f4f4f6] p-[2px]">
+                        <button
+                            type="button"
+                            data-pill-key="7H"
+                            @click="chartMode = '7H'"
+                            class="relative z-10 cursor-pointer rounded-full px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[15px] transition-colors duration-200"
+                            :class="chartMode === '7H' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        >
+                            7H
+                        </button>
+                        <button
+                            type="button"
+                            data-pill-key="6B"
+                            @click="chartMode = '6B'"
+                            class="relative z-10 cursor-pointer rounded-full px-[8px] py-[2px] font-sans text-[10px] font-semibold leading-[15px] transition-colors duration-200"
+                            :class="chartMode === '6B' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        >
+                            6B
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div x-show="chartMode === '6B'" class="flex flex-1 flex-col justify-between gap-[12px]">
+                    <div class="flex items-center justify-between rounded-[14px] bg-[#f7f7f9] px-[14px] py-[10px]">
+                        <div class="flex flex-col gap-[2px]">
+                            <span class="font-sans text-[10px] font-medium leading-[13px] text-[#8e8e98]">Omzet 6 Bulan</span>
+                            <span class="font-mono text-[14px] font-bold leading-[18px] text-[#111114]">Rp 23.050.000</span>
+                        </div>
+                        <div class="flex flex-col items-end gap-[2px]">
+                            <span class="font-sans text-[10px] font-medium leading-[13px] text-[#8e8e98]">Rata-rata / Bulan</span>
+                            <div class="flex items-center gap-[6px] font-mono font-bold">
+                                <span class="text-[12px] leading-[16px] text-[#111114]">Rp 3,84jt</span>
+                                <span class="text-[10px] leading-[14px] text-[#16a34a]">+18%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="relative h-[176px] w-full select-none">
+                        
+                        <div class="pointer-events-none absolute inset-x-0 top-[20px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">6,0jt</span>
+                            <div class="h-px flex-1 bg-[#efeff4]"></div>
+                        </div>
+                        <div class="pointer-events-none absolute inset-x-0 top-[62px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">4,0jt</span>
+                            <div class="h-px flex-1 bg-[#efeff4]"></div>
+                        </div>
+                        <div class="pointer-events-none absolute inset-x-0 top-[104px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">2,0jt</span>
+                            <div class="h-px flex-1 bg-[#efeff4]"></div>
+                        </div>
+                        <div class="pointer-events-none absolute inset-x-0 top-[146px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">0</span>
+                            <div class="h-px flex-1 bg-[#e2e2e8]"></div>
+                        </div>
+
+                        
+                        <div class="absolute bottom-0 left-[40px] right-0 top-0 grid grid-cols-6 items-end gap-1.5 px-1">
+                                                                                        <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[6px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">Rp 3,15jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 66px; --chart-delay: 50ms;"
+                                        class="noire-bar-rise w-[24px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Jul
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[6px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">Rp 3,52jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 74px; --chart-delay: 95ms;"
+                                        class="noire-bar-rise w-[24px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Agu
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[6px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">Rp 3,89jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 82px; --chart-delay: 140ms;"
+                                        class="noire-bar-rise w-[24px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Sep
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[6px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">Rp 3,64jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 76px; --chart-delay: 185ms;"
+                                        class="noire-bar-rise w-[24px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Okt
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[6px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">Rp 4,06jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 85px; --chart-delay: 230ms;"
+                                        class="noire-bar-rise w-[24px] rounded-b-[3px] rounded-t-[7px] bg-[#0e0e11]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-bold text-[#111114]"
+                                    >
+                                        Nov
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div
+                                            style="--chart-delay: 485ms;"
+                                            class="noire-chart-callout mb-[6px] flex items-center justify-center rounded-full bg-[#0e0e11] px-[7px] py-[3px] shadow-[0px_2px_6px_0px_#00000024]"
+                                        >
+                                            <span class="font-mono text-[9px] font-bold leading-[11px] text-white">4,79jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 101px; --chart-delay: 275ms;"
+                                        class="noire-bar-rise w-[24px] rounded-b-[3px] rounded-t-[7px] bg-gradient-to-b from-[#ffa257] via-[#f3632c] via-[55%] to-[#e63b1a] shadow-[0px_4px_10px_0px_#e63b1a47]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-bold text-[#e63b1a]"
+                                    >
+                                        Des
+                                    </span>
+                                </div>
+                                                    </div>
+                    </div>
+
+                    
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-[12px]">
+                            <div class="flex items-center gap-[5px]">
+                                <img src="/images/icons/dashboard/dot-primary.svg" alt="" class="block size-[7px] shrink-0">
+                                <span class="font-sans text-[10px] font-medium leading-[14px] text-[#8e8e98]">Bulan Ini (Des)</span>
+                            </div>
+                            <div class="flex items-center gap-[5px]">
+                                <img src="/images/icons/dashboard/dot-secondary.svg" alt="" class="block size-[7px] shrink-0">
+                                <span class="font-sans text-[10px] font-medium leading-[14px] text-[#8e8e98]">Bulan Lalu (Nov)</span>
+                            </div>
+                        </div>
+                        <span class="rounded-full bg-[#f2f2f5] px-[8px] py-[2px] font-mono text-[10px] font-bold leading-[14px] text-[#111114]">
+                            6 Bln
+                        </span>
+                    </div>
+                </div>
+
+                
+                <div x-show="chartMode === '7H'" x-cloak class="flex flex-1 flex-col justify-between gap-[12px]">
+                    <div class="flex items-center justify-between rounded-[14px] bg-[#f7f7f9] px-[14px] py-[10px]">
+                        <div class="flex flex-col gap-[2px]">
+                            <span class="font-sans text-[10px] font-medium leading-[13px] text-[#8e8e98]">Omzet 7 Hari</span>
+                            <span class="font-mono text-[14px] font-bold leading-[18px] text-[#111114]">Rp 4.790.000</span>
+                        </div>
+                        <div class="flex flex-col items-end gap-[2px]">
+                            <span class="font-sans text-[10px] font-medium leading-[13px] text-[#8e8e98]">Rata-rata / Hari</span>
+                            <div class="flex items-center gap-[6px] font-mono font-bold">
+                                <span class="text-[12px] leading-[16px] text-[#111114]">Rp 684rb</span>
+                                <span class="text-[10px] leading-[14px] text-[#16a34a]">+18%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="relative h-[176px] w-full select-none">
+                        <div class="pointer-events-none absolute inset-x-0 top-[20px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">1,5jt</span>
+                            <div class="h-px flex-1 bg-[#efeff4]"></div>
+                        </div>
+                        <div class="pointer-events-none absolute inset-x-0 top-[62px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">1,0jt</span>
+                            <div class="h-px flex-1 bg-[#efeff4]"></div>
+                        </div>
+                        <div class="pointer-events-none absolute inset-x-0 top-[104px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">500rb</span>
+                            <div class="h-px flex-1 bg-[#efeff4]"></div>
+                        </div>
+                        <div class="pointer-events-none absolute inset-x-0 top-[146px] flex items-center gap-[8px]">
+                            <span class="w-[32px] text-right font-mono text-[9px] leading-[12px] text-[#8e8e98]">0</span>
+                            <div class="h-px flex-1 bg-[#e2e2e8]"></div>
+                        </div>
+
+                        <div class="absolute bottom-0 left-[40px] right-0 top-0 grid grid-cols-7 items-end gap-1 px-0.5">
+                                                                                        <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[5px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">385rb</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 32px; --chart-delay: 40ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Jum
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[5px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">545rb</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 46px; --chart-delay: 80ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Sab
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[5px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">815rb</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 68px; --chart-delay: 120ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Min
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div
+                                            style="--chart-delay: 360ms;"
+                                            class="noire-chart-callout mb-[6px] flex items-center justify-center rounded-full bg-[#0e0e11] px-[7px] py-[3px] shadow-[0px_2px_6px_0px_#00000024]"
+                                        >
+                                            <span class="font-mono text-[9px] font-bold leading-[11px] text-white">1,24jt</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 104px; --chart-delay: 160ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-gradient-to-b from-[#ffa257] via-[#f3632c] via-[55%] to-[#e63b1a] shadow-[0px_4px_10px_0px_#e63b1a47]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-bold text-[#e63b1a]"
+                                    >
+                                        Sen
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[5px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">300rb</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 25px; --chart-delay: 200ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Sel
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[5px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">860rb</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 72px; --chart-delay: 240ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-[#e5e5ec] group-hover:bg-[#d5d5df]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-normal text-[#8e8e98]"
+                                    >
+                                        Rab
+                                    </span>
+                                </div>
+                                                            <div class="group relative flex h-full flex-col items-center justify-end pb-[24px]">
+                                                                            <div class="pointer-events-none mb-[4px] rounded-full bg-[#0e0e11] px-[5px] py-[2px] opacity-0 transition-opacity group-hover:opacity-100">
+                                            <span class="whitespace-nowrap font-mono text-[8.5px] font-bold text-white">645rb</span>
+                                        </div>
+                                    
+                                    <div
+                                        style="height: 54px; --chart-delay: 280ms;"
+                                        class="noire-bar-rise w-[20px] rounded-b-[3px] rounded-t-[7px] bg-[#0e0e11]"
+                                    ></div>
+
+                                    <span
+                                        class="absolute bottom-[3px] font-mono text-[9.5px] leading-[13px] font-bold text-[#111114]"
+                                    >
+                                        Kam
+                                    </span>
+                                </div>
+                                                    </div>
+                    </div>
+
+                    
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-[12px]">
+                            <div class="flex items-center gap-[5px]">
+                                <img src="/images/icons/dashboard/dot-primary.svg" alt="" class="block size-[7px] shrink-0">
+                                <span class="font-sans text-[10px] font-medium leading-[14px] text-[#8e8e98]">Puncak (Sen)</span>
+                            </div>
+                            <div class="flex items-center gap-[5px]">
+                                <img src="/images/icons/dashboard/dot-secondary.svg" alt="" class="block size-[7px] shrink-0">
+                                <span class="font-sans text-[10px] font-medium leading-[14px] text-[#8e8e98]">Terbaru (Kam)</span>
+                            </div>
+                        </div>
+                        <span class="rounded-full bg-[#f2f2f5] px-[8px] py-[2px] font-mono text-[10px] font-bold leading-[14px] text-[#111114]">
+                            7 Trx
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col gap-[16px] rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-6">
+            
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-[8px]">
+                    <img
+                        x-show="centerTab === 'peta-stok'"
+                        src="/images/icons/dashboard/grid-boxes.svg"
+                        alt=""
+                        class="block size-[16px] shrink-0"
+                    >
+                    <h2
+                        class="font-display text-[15px] font-bold leading-[22.5px] text-[#111114]"
+                        x-text="centerTab === 'peta-stok' ? 'Peta Stok Real-Time' : 'Peta Stok & Best Seller'"
+                    ></h2>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-[6px]">
+                    
+                    <div x-sliding-pill="centerTab" class="inline-flex items-center rounded-full bg-[#f4f4f6] p-[2px]">
+                        <button
+                            type="button"
+                            data-pill-key="peta-stok"
+                            @click="centerTab = 'peta-stok'"
+                            class="relative z-10 cursor-pointer rounded-full px-[12px] py-[4px] font-sans text-[11px] font-semibold leading-[16.5px] transition-colors duration-200"
+                            :class="centerTab === 'peta-stok' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        >
+                            Peta Stok
+                        </button>
+                        <button
+                            type="button"
+                            data-pill-key="best-seller"
+                            @click="centerTab = 'best-seller'"
+                            class="relative z-10 cursor-pointer rounded-full px-[12px] py-[4px] font-sans text-[11px] font-semibold leading-[16.5px] transition-colors duration-200"
+                            :class="centerTab === 'best-seller' ? 'text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                        >
+                            Best Seller
+                        </button>
+                    </div>
+
+                    
+                    <div class="relative">
+                        <button
+                            type="button"
+                            @click="categoryMenuOpen = !categoryMenuOpen"
+                            @click.outside="categoryMenuOpen = false"
+                            class="inline-flex h-[27px] cursor-pointer items-center justify-between gap-[8px] rounded-full bg-[#f2f2f5] pl-[14px] pr-[10px] font-sans text-[11px] font-semibold text-[#111114] transition hover:bg-[#e8e8ee]"
+                        >
+                            <span x-text="centerTab === 'best-seller' && categoryFilter === 'Semua' ? 'Semua Kategori' : categoryFilter"></span>
+                            <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0">
+                        </button>
+                        <div
+                            x-show="categoryMenuOpen"
+                            x-cloak
+                            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms] will-change-transform"
+                            x-transition:enter-start="opacity-0 scale-[0.97] -translate-y-1"
+                            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave="transition ease-in duration-[85ms] will-change-transform"
+                            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                            x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
+                            class="noire-dropdown absolute left-0 top-[calc(100%+6px)] z-30 w-40 origin-top-left p-1.5 sm:left-auto sm:right-0 sm:origin-top-right"
+                        >
+                            <template x-for="cat in ['Semua', 'Unisex', 'Men', 'Women']" :key="cat">
+                                <button
+                                    type="button"
+                                    @click="categoryFilter = cat; categoryMenuOpen = false"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl px-2.5 py-1.5 text-left font-sans text-[11px] font-semibold transition"
+                                    :class="categoryFilter === cat ? 'bg-[#0e0e11] text-white' : 'text-[#111114] hover:bg-[#f4f4f6]'"
+                                >
+                                    <span x-text="cat"></span>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+
+                    
+                    <button
+                        x-show="centerTab === 'peta-stok'"
+                        type="button"
+                        @click="onlyLowStock = !onlyLowStock"
+                        class="cursor-pointer rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16.5px] transition-colors"
+                        :class="onlyLowStock ? 'border border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]' : 'bg-[#f2f2f5] text-[#8e8e98] hover:text-[#111114]'"
+                    >
+                        Stok Minim
+                    </button>
+                </div>
+            </div>
+
+            
+            <div x-show="centerTab === 'peta-stok'" class="flex flex-1 flex-col gap-[16px]">
+                
+                <div
+                    x-show="categoryFilter === 'Semua' || categoryFilter === 'Unisex'"
+                    class="rounded-[18px] bg-[#f7f7f9] p-[14px]"
+                >
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Kategori Unisex</h3>
+                        <p class="font-sans text-[11px] leading-[16px] text-[#8e8e98]">
+                            Total Stok: <span class="font-mono font-bold text-[#111114]">45 pcs</span>
+                        </p>
+                    </div>
+
+                    <div class="mt-[10px] grid grid-cols-2 gap-[8px] sm:grid-cols-4">
+                        <template x-for="sku in filteredSkus('Unisex')" :key="sku.code">
+                            <a
+                                href="/inventori"
+                                class="flex min-h-[68px] flex-col justify-between rounded-[14px] p-[10px] transition hover:-translate-y-0.5"
+                                :class="sku.low
+                                    ? 'border border-dashed border-[#8e8e9847] bg-[#fafafc]'
+                                    : 'border border-[#0000000a] bg-white shadow-[0px_1px_1px_#00000005]'"
+                            >
+                                <div class="flex items-start justify-between gap-1">
+                                    <span class="truncate font-display text-[11px] font-bold leading-[13.75px] text-[#111114]" x-text="sku.name"></span>
+                                    <span
+                                        class="shrink-0 font-mono text-[11px] font-bold leading-[16.5px]"
+                                        :class="sku.low ? 'text-[#e5484d]' : 'text-[#111114]'"
+                                        x-text="sku.stock"
+                                    ></span>
+                                </div>
+                                <div class="flex items-center justify-between pt-[6px]">
+                                    <span class="truncate font-mono text-[10px] font-normal leading-[15px] text-[#8e8e98]" x-text="sku.meta"></span>
+                                    <span x-show="sku.low" class="size-[6px] shrink-0 rounded-full bg-[#e5484d]"></span>
+                                </div>
+                            </a>
+                        </template>
+                    </div>
+                </div>
+
+                
+                <div class="grid flex-1 grid-cols-1 gap-[12px] md:grid-cols-3">
+                    
+                    <div
+                        x-show="categoryFilter === 'Semua' || categoryFilter === 'Men'"
+                        class="flex flex-col justify-between rounded-[18px] bg-[#f7f7f9] p-[14px]"
+                    >
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Men</h3>
+                                <span class="font-mono text-[10px] font-normal leading-[16px] text-[#8e8e98]">2 SKU</span>
+                            </div>
+
+                            <div class="mt-[10px] flex flex-col gap-[8px]">
+                                <template x-for="sku in filteredSkus('Men')" :key="sku.code">
+                                    <a
+                                        href="/inventori"
+                                        class="flex min-h-[68px] flex-col justify-between rounded-[14px] p-[10px] transition hover:-translate-y-0.5"
+                                        :class="sku.low
+                                            ? 'border border-dashed border-[#8e8e9847] bg-[#fafafc]'
+                                            : 'border border-[#0000000a] bg-white shadow-[0px_1px_1px_#00000005]'"
+                                    >
+                                        <div class="flex items-start justify-between gap-1">
+                                            <span class="truncate font-display text-[11px] font-bold leading-[13.75px] text-[#111114]" x-text="sku.name"></span>
+                                            <span
+                                                class="shrink-0 font-mono text-[11px] font-bold leading-[16.5px]"
+                                                :class="sku.low ? 'text-[#e5484d]' : 'text-[#111114]'"
+                                                x-text="sku.stock"
+                                            ></span>
+                                        </div>
+                                        <div class="flex items-center justify-between pt-[6px]">
+                                            <span class="truncate font-mono text-[10px] font-normal leading-[15px] text-[#8e8e98]" x-text="sku.meta"></span>
+                                            <span x-show="sku.low" class="size-[6px] shrink-0 rounded-full bg-[#e5484d]"></span>
+                                        </div>
+                                    </a>
+                                </template>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 flex items-center justify-between border-t border-[#0000000a] pt-[8px]">
+                            <span class="font-sans text-[11px] font-normal leading-[16.5px] text-[#8e8e98]">Total Stok</span>
+                            <span class="font-mono text-[11px] font-bold leading-[16.5px] text-[#111114]">19 pcs</span>
+                        </div>
+                    </div>
+
+                    
+                    <div
+                        x-show="categoryFilter === 'Semua' || categoryFilter === 'Women'"
+                        class="flex flex-col justify-between rounded-[18px] bg-[#f7f7f9] p-[14px]"
+                    >
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Women</h3>
+                                <span class="font-mono text-[10px] font-normal leading-[16px] text-[#8e8e98]">4 SKU</span>
+                            </div>
+
+                            <div class="mt-[10px] flex flex-col gap-[8px]">
+                                <template x-for="sku in filteredSkus('Women')" :key="sku.code">
+                                    <a
+                                        href="/inventori"
+                                        class="flex min-h-[68px] flex-col justify-between rounded-[14px] p-[10px] transition hover:-translate-y-0.5"
+                                        :class="sku.low
+                                            ? 'border border-dashed border-[#8e8e9847] bg-[#fafafc]'
+                                            : 'border border-[#0000000a] bg-white shadow-[0px_1px_1px_#00000005]'"
+                                    >
+                                        <div class="flex items-start justify-between gap-1">
+                                            <span class="truncate font-display text-[11px] font-bold leading-[13.75px] text-[#111114]" x-text="sku.name"></span>
+                                            <span
+                                                class="shrink-0 font-mono text-[11px] font-bold leading-[16.5px]"
+                                                :class="sku.low ? 'text-[#e5484d]' : 'text-[#111114]'"
+                                                x-text="sku.stock"
+                                            ></span>
+                                        </div>
+                                        <div class="flex items-center justify-between pt-[6px]">
+                                            <span class="truncate font-mono text-[10px] font-normal leading-[15px] text-[#8e8e98]" x-text="sku.meta"></span>
+                                            <span x-show="sku.low" class="size-[6px] shrink-0 rounded-full bg-[#e5484d]"></span>
+                                        </div>
+                                    </a>
+                                </template>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 flex items-center justify-between border-t border-[#0000000a] pt-[8px]">
+                            <span class="font-sans text-[11px] font-normal leading-[16.5px] text-[#8e8e98]">Total Stok</span>
+                            <span class="font-mono text-[11px] font-bold leading-[16.5px] text-[#111114]">51 pcs</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="flex flex-col justify-between rounded-[18px] border border-[#f3b3b3] bg-[#fff5f5] p-[14px]">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-[6px]">
+                                    <h3 class="font-display text-[12px] font-bold leading-[16px] text-[#111114]">Perlu Restock</h3>
+                                    <span class="size-[8px] rounded-full bg-[#e5484d]"></span>
+                                </div>
+                                <span class="font-mono text-[10px] font-bold leading-[16px] text-[#e5484d]">3 SKU</span>
+                            </div>
+
+                            <div class="mt-[10px] flex flex-col gap-[8px]">
+                                <template x-for="sku in lowStockList" :key="'restock-'+sku.code">
+                                    <a
+                                        href="/inventori"
+                                        class="flex min-h-[68px] flex-col justify-between rounded-[14px] border border-dashed border-[#e5484d59] bg-[#fff9f9] p-[10px] transition hover:-translate-y-0.5"
+                                    >
+                                        <div class="flex items-start justify-between gap-1">
+                                            <span class="truncate font-display text-[11px] font-bold leading-[13.75px] text-[#111114]" x-text="sku.name"></span>
+                                            <span class="shrink-0 font-mono text-[11px] font-bold leading-[16.5px] text-[#e5484d]" x-text="sku.stock"></span>
+                                        </div>
+                                        <div class="flex items-center justify-between pt-[6px]">
+                                            <span class="truncate font-mono text-[10px] font-normal leading-[15px] text-[#8e8e98]" x-text="sku.meta"></span>
+                                            <span class="size-[6px] shrink-0 rounded-full bg-[#e5484d]"></span>
+                                        </div>
+                                    </a>
+                                </template>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 flex items-center justify-between border-t border-[#f3b3b399] pt-[8px]">
+                            <span class="font-sans text-[11px] font-medium leading-[16.5px] text-[#e5484d]">Di bawah min</span>
+                            <span class="font-mono text-[11px] font-bold leading-[16.5px] text-[#e5484d]">9 pcs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div x-show="centerTab === 'best-seller'" x-cloak class="flex flex-1 flex-col gap-[14px]">
+                
+                <div class="grid grid-cols-1 gap-[10px] sm:grid-cols-3">
+                    
+                    <div class="flex flex-col gap-[6px] rounded-[18px] bg-[#0e0e11] p-[14px] text-white">
+                        <div class="flex items-center justify-between">
+                            <span class="rounded-full bg-[#e63b1a] px-[8px] py-[2px] font-sans text-[9.5px] font-semibold text-white">#1 Terlaris</span>
+                            <span class="font-mono text-[11px] font-bold text-white">5 pcs</span>
+                        </div>
+                        <p class="mt-1 font-display text-[13px] font-bold text-white">Oud Royale 50ml</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-[11.5px] font-bold text-white">Rp 1.225.000</span>
+                            <span class="font-mono text-[10px] text-[#8e8e98]">25,6%</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="flex flex-col gap-[6px] rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                        <div class="flex items-center justify-between">
+                            <span class="rounded-full bg-white px-[8px] py-[2px] font-sans text-[9.5px] font-semibold text-[#111114]">#2 Favorit</span>
+                            <span class="font-mono text-[11px] font-bold text-[#111114]">4 pcs</span>
+                        </div>
+                        <p class="mt-1 font-display text-[13px] font-bold text-[#111114]">Velvet Rose 50ml</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-[11.5px] font-bold text-[#111114]">Rp 900.000</span>
+                            <span class="font-mono text-[10px] font-semibold text-[#16a34a]">18,8%</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="flex flex-col gap-[6px] rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                        <div class="flex items-center justify-between">
+                            <span class="rounded-full bg-white px-[8px] py-[2px] font-sans text-[9.5px] font-semibold text-[#111114]">#3 Naik</span>
+                            <span class="font-mono text-[11px] font-bold text-[#111114]">3 pcs</span>
+                        </div>
+                        <p class="mt-1 font-display text-[13px] font-bold text-[#111114]">Vanilla Amber 100ml</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-[11.5px] font-bold text-[#111114]">Rp 975.000</span>
+                            <span class="font-mono text-[10px] font-semibold text-[#16a34a]">20,4%</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="flex flex-1 flex-col rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-[10px]">
+                        <h3 class="font-display text-[12px] font-bold text-[#111114]">Peringkat Kontribusi Omzet Varian (Bulan Ini)</h3>
+                        <span class="font-mono text-[10.5px] text-[#8e8e98]">Total: 22 pcs &bull; Rp 4.790.000</span>
+                    </div>
+
+                    <div class="flex flex-1 flex-col gap-[8px]">
+                        <template x-for="(row, rowIdx) in filteredBestSellers" :key="row.rank">
+                            <div class="flex items-center justify-between gap-3 rounded-[14px] border border-[#00000008] bg-white px-[12px] py-[9px]">
+                                <div class="flex min-w-0 items-center gap-[10px]">
+                                    <span
+                                        class="w-[20px] shrink-0 font-mono text-[11px] font-bold"
+                                        :class="row.rank === '01' ? 'text-[#e63b1a]' : 'text-[#8e8e98]'"
+                                        x-text="row.rank"
+                                    ></span>
+                                    <div class="min-w-0">
+                                        <p class="truncate font-display text-[12px] font-bold leading-[15px] text-[#111114]" x-text="row.name"></p>
+                                        <p class="truncate font-mono text-[9.5px] text-[#8e8e98]" x-text="row.meta"></p>
+                                    </div>
+                                </div>
+
+                                <div class="hidden w-[110px] shrink-0 sm:block">
+                                    <div class="h-[6px] w-full overflow-hidden rounded-full bg-[#f2f2f5]">
+                                        <div
+                                            class="noire-bar-fill-x h-full rounded-full"
+                                            :class="row.rank === '01' ? 'bg-gradient-to-r from-[#f3632c] to-[#e63b1a]' : 'bg-[#0e0e11]'"
+                                            :style="`width: ${row.bar}%; --chart-delay: ${60 + rowIdx * 65}ms;`"
+                                        ></div>
+                                    </div>
+                                </div>
+
+                                <div class="flex shrink-0 items-center gap-[10px]">
+                                    <span class="w-[38px] text-right font-mono text-[10.5px] font-bold text-[#111114]" x-text="row.pcs"></span>
+                                    <span class="w-[82px] text-right font-mono text-[11px] font-bold text-[#111114]" x-text="row.revenue"></span>
+                                    <span class="rounded-full bg-[#ecfdf5] px-[7px] py-[2px] font-mono text-[9.5px] font-bold text-[#16a34a]" x-text="row.margin"></span>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="flex flex-col gap-[12px] rounded-[24px] border border-[#0f0f140a] bg-white p-[20px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] xl:col-span-3">
+            
+            <div class="flex items-center gap-[10px] pb-[4px]">
+                <img
+                    src="/images/icons/dashboard/orb-alert.svg"
+                    alt=""
+                    class="block size-[20px] shrink-0 rounded-full shadow-[0px_3px_10px_0px_#e63b1a59]"
+                >
+                <h2 class="font-display text-[15px] font-bold leading-[22.5px] text-[#111114]">Peringatan &amp; Aksi (6)</h2>
+            </div>
+
+            
+            <div class="rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                <button
+                    type="button"
+                    @click="toggleAccordion('stok')"
+                    class="flex w-full cursor-pointer items-center justify-between gap-2 text-left"
+                >
+                    <div class="flex min-w-0 items-center gap-[8px]">
+                        <img src="/images/icons/dashboard/alert-circle.svg" alt="" class="block size-[16px] shrink-0">
+                        <span class="truncate font-display text-[12px] font-bold leading-[16px] text-[#111114]">
+                            Stok Minim Terdeteksi (3)
+                        </span>
+                    </div>
+                    <img
+                        :src="openAccordion === 'stok' ? '/images/icons/dashboard/chevron-up.svg' : '/images/icons/dashboard/chevron-down.svg'"
+                        alt=""
+                        class="block size-[16px] shrink-0"
+                    >
+                </button>
+
+                <div x-show="openAccordion === 'stok'" class="flex flex-col gap-[10px] pt-[14px]">
+                    <template x-for="alert in visibleStockAlerts" :key="alert.id">
+                        <div class="rounded-[16px] border border-[#0000000a] bg-white p-[12px]">
+                            <p class="font-display text-[12px] font-bold leading-[16px] text-[#111114]" x-text="alert.title"></p>
+                            <div class="pt-[8px] text-[11px] leading-[17.875px]">
+                                <p>
+                                    <span class="font-sans font-bold text-[#111114]">Insight:</span>
+                                    <span class="text-[#8e8e98]"> Sisa stok </span>
+                                    <span class="font-mono font-bold text-[#e5484d]" x-text="alert.stockText"></span>
+                                    <span class="text-[#8e8e98]" x-text="` (min ${alert.minText}).`"></span>
+                                </p>
+                                <p>
+                                    <span class="font-sans font-bold text-[#111114]">Saran:</span>
+                                    <span class="text-[#8e8e98]" x-text="` Restock minimal ${alert.suggestText}.`"></span>
+                                </p>
+                            </div>
+                            <div class="flex items-center gap-[6px] pt-[12px]">
+                                <a
+                                    href="/inventori"
+                                    class="flex flex-1 items-center justify-center rounded-full bg-[#0e0e11] px-[12px] py-[6px] font-display text-[11px] font-semibold leading-[16.5px] text-white transition hover:opacity-90"
+                                >
+                                    Restock Sekarang
+                                </a>
+                                <button
+                                    type="button"
+                                    @click="snoozeStockAlert(alert.id)"
+                                    class="cursor-pointer rounded-full bg-[#f2f2f5] px-[12px] py-[6px] font-sans text-[11px] font-semibold leading-[16.5px] text-[#111114] transition hover:bg-[#e5e5ec]"
+                                >
+                                    Nanti
+                                </button>
+                            </div>
+                        </div>
+                    </template>
+
+                    <template x-if="visibleStockAlerts.length === 0">
+                        <div class="rounded-[14px] border border-[#0000000a] bg-white p-3 text-center text-[11px] text-[#8e8e98]">
+                            Semua peringatan stok sementara ditunda.
+                        </div>
+                    </template>
+                </div>
+            </div>
+
+            
+            <div class="rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                <button
+                    type="button"
+                    @click="toggleAccordion('dp')"
+                    class="flex w-full cursor-pointer items-center justify-between gap-2 text-left"
+                >
+                    <div class="flex min-w-0 items-center gap-[8px]">
+                        <img src="/images/icons/dashboard/clock-dp.svg" alt="" class="block size-[16px] shrink-0">
+                        <span class="truncate font-display text-[12px] font-bold leading-[16px] text-[#111114]">
+                            Tagihan DP Belum Lunas (2)
+                        </span>
+                    </div>
+                    <img
+                        :src="openAccordion === 'dp' ? '/images/icons/dashboard/chevron-up.svg' : '/images/icons/dashboard/chevron-down.svg'"
+                        alt=""
+                        class="block size-[16px] shrink-0"
+                    >
+                </button>
+
+                <div x-show="openAccordion === 'dp'" x-cloak class="flex flex-col gap-[10px] pt-[14px]">
+                    <template x-for="bill in dpBills" :key="bill.invoice">
+                        <div class="rounded-[16px] border border-[#0000000a] bg-white p-[12px]">
+                            <div class="flex items-center justify-between gap-2">
+                                <p class="font-display text-[12.5px] font-bold leading-[16px] text-[#111114]" x-text="bill.customer"></p>
+                                <span class="font-mono text-[9.5px] text-[#8e8e98]" x-text="bill.invoice"></span>
+                            </div>
+                            <div class="mt-[6px] flex items-center justify-between text-[10.5px] leading-[14px]">
+                                <span class="text-[#8e8e98]" x-text="bill.paid"></span>
+                                <span class="font-mono font-bold text-[#e5484d]" x-text="bill.remaining"></span>
+                            </div>
+                            <div class="flex items-center gap-[6px] pt-[12px]">
+                                <button
+                                    type="button"
+                                    @click="notify('Tagihan ' + bill.invoice + ' ditandai lunas')"
+                                    class="flex flex-1 cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] px-[12px] py-[6px] font-display text-[11px] font-semibold leading-[16.5px] text-white transition hover:opacity-90"
+                                >
+                                    Tandai Lunas
+                                </button>
+                                <button
+                                    type="button"
+                                    @click="notify('Pengingat WhatsApp dikirim ke ' + bill.customer)"
+                                    class="cursor-pointer rounded-full bg-[#16a34a] px-[12px] py-[6px] font-display text-[11px] font-semibold leading-[16.5px] text-white transition hover:opacity-90"
+                                >
+                                    Tagih WA
+                                </button>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+
+            
+            <div class="rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                <button
+                    type="button"
+                    @click="toggleAccordion('api')"
+                    class="flex w-full cursor-pointer items-center justify-between gap-2 text-left"
+                >
+                    <div class="flex min-w-0 items-center gap-[8px]">
+                        <img src="/images/icons/dashboard/store-api.svg" alt="" class="block size-[16px] shrink-0">
+                        <span class="truncate font-display text-[12px] font-bold leading-[16px] text-[#111114]">
+                            API Marketplace (1 Gagal)
+                        </span>
+                    </div>
+                    <img
+                        :src="openAccordion === 'api' ? '/images/icons/dashboard/chevron-up.svg' : '/images/icons/dashboard/chevron-down.svg'"
+                        alt=""
+                        class="block size-[16px] shrink-0"
+                    >
+                </button>
+
+                <div x-show="openAccordion === 'api'" x-cloak class="pt-[12px]">
+                    <div class="rounded-[16px] border border-[#0000000a] bg-white p-[12px]">
+                        <p class="font-display text-[12px] font-bold text-[#111114]">Shopee Official Sync</p>
+                        <p class="mt-1 text-[11px] leading-[16px] text-[#8e8e98]">
+                            Gagal menyinkronkan stok <span class="font-mono font-bold text-[#e5484d]">ODR-50</span> (timeout token API).
+                        </p>
+                        <div class="mt-3 flex gap-1.5">
+                            <a
+                                href="/marketplace"
+                                class="flex flex-1 items-center justify-center rounded-full bg-[#0e0e11] px-3 py-1.5 font-display text-[11px] font-semibold text-white transition hover:opacity-90"
+                            >
+                                Cek Queue API
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="rounded-[18px] bg-[#f7f7f9] p-[14px]">
+                <button
+                    type="button"
+                    @click="toggleAccordion('telegram')"
+                    class="flex w-full cursor-pointer items-center justify-between gap-2 text-left"
+                >
+                    <div class="flex min-w-0 items-center gap-[8px]">
+                        <img src="/images/icons/dashboard/telegram-send.svg" alt="" class="block size-[16px] shrink-0">
+                        <span class="truncate font-display text-[12px] font-bold leading-[16px] text-[#111114]">
+                            Laporan Telegram (21:00 WIB)
+                        </span>
+                    </div>
+                    <img
+                        :src="openAccordion === 'telegram' ? '/images/icons/dashboard/chevron-up.svg' : '/images/icons/dashboard/chevron-down.svg'"
+                        alt=""
+                        class="block size-[16px] shrink-0"
+                    >
+                </button>
+
+                <div x-show="openAccordion === 'telegram'" x-cloak class="pt-[12px]">
+                    <div class="rounded-[16px] border border-[#0000000a] bg-white p-[12px]">
+                        <p class="font-display text-[12px] font-bold text-[#111114]">@NoireParfumBot</p>
+                        <p class="mt-1 text-[11px] leading-[16px] text-[#8e8e98]">
+                            Rekap harian otomatis dijadwalkan pukul <span class="font-mono font-bold text-[#111114]">21:00 WIB</span> ke Chat ID Owner.
+                        </p>
+                        <div class="mt-3 flex gap-1.5">
+                            <button
+                                type="button"
+                                @click="notify('Rekap laporan berhasil dikirim ke @NoireParfumBot')"
+                                class="flex flex-1 cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] px-3 py-1.5 font-display text-[11px] font-semibold text-white transition hover:opacity-90"
+                            >
+                                Kirim Sekarang
+                            </button>
+                            <a
+                                href="/bot-sistem"
+                                data-noire-pjax
+                                class="rounded-full bg-[#f2f2f5] px-3 py-1.5 font-sans text-[11px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                            >
+                                Atur
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+        </main>
+
+        
+        <div
+            x-show="logoutModalOpen"
+            x-cloak
+            x-transition:enter="transition-opacity ease-out duration-[130ms]"
+            x-transition:enter-start="opacity-0"
+            x-transition:enter-end="opacity-100"
+            x-transition:leave="transition-opacity ease-in duration-[90ms]"
+            x-transition:leave-start="opacity-100"
+            x-transition:leave-end="opacity-0"
+            class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="logout-modal-title"
+            @click.self="logoutModalOpen = false"
+            @keydown.escape.window="logoutModalOpen = false"
+        >
+            <div
+                x-show="logoutModalOpen"
+                x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+                x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+                x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+                x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+                x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+                x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+                class="w-full max-w-[380px] rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+            >
+                <div class="flex items-start justify-between gap-3">
+                    <div class="flex size-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#e5484d]">
+                        <svg class="size-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+                        </svg>
+                    </div>
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        aria-label="Tutup"
+                        class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] transition hover:bg-[#e8e8ee]"
+                    >&times;</button>
+                </div>
+
+                <h3 id="logout-modal-title" class="mt-[14px] font-display text-[17px] font-bold leading-[22px] text-[#111114]">
+                    Keluar dari Noire Parfum?
+                </h3>
+                <p class="mt-[6px] font-sans text-[12px] leading-[18px] text-[#8e8e98]">
+                    Sesi akun <span class="font-semibold text-[#111114]">Ibu Caca (Owner)</span> akan diakhiri dan Anda akan diarahkan kembali ke halaman login.
+                </p>
+
+                <div class="mt-[20px] flex items-center justify-end gap-[8px]">
+                    <button
+                        type="button"
+                        @click="logoutModalOpen = false"
+                        class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] px-[16px] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                    >
+                        Batal
+                    </button>
+                    <a
+                        href="/login"
+                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                    >
+                        Ya, Keluar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="noire-page-scripts">
+        <script>
+    function noireDashboard() {
+        return {
+            period: 'bulan-ini',
+            chartMode: '6B',
+            healthMode: 'stok',
+            centerTab: 'peta-stok',
+            chartResetting: false,
+            categoryFilter: 'Semua',
+            categoryMenuOpen: false,
+            onlyLowStock: false,
+            openAccordion: 'stok',
+            rangePickerOpen: false,
+            activePreset: 'bulan-ini',
+            calendarYear: 2026,
+            calendarMonth: 11, // 0-indexed: 11 = Desember
+            rangeStartDate: '2026-12-01',
+            rangeEndDate: '2026-12-17',
+            pickingStart: true,
+            toast: { show: false, message: '', timer: null },
+
+            monthNamesFull: ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'],
+            monthNamesShort: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'],
+
+            periods: [
+                { key: 'hari-ini', label: 'Hari Ini' },
+                { key: 'minggu-ini', label: 'Minggu Ini' },
+                { key: 'bulan-ini', label: 'Bulan Ini' },
+                { key: 'rentang', label: 'Rentang' },
+            ],
+
+            rangePresets: [
+                { key: '7h', label: '7 Hari Terakhir', start: '2026-12-11', end: '2026-12-17', viewYear: 2026, viewMonth: 11 },
+                { key: '14h', label: '14 Hari Terakhir', start: '2026-12-04', end: '2026-12-17', viewYear: 2026, viewMonth: 11 },
+                { key: 'bulan-ini', label: 'Bulan Ini (01–17 Des)', start: '2026-12-01', end: '2026-12-17', viewYear: 2026, viewMonth: 11 },
+                { key: 'bulan-lalu', label: 'Bulan Lalu (Nov 2026)', start: '2026-11-01', end: '2026-11-30', viewYear: 2026, viewMonth: 10 },
+                { key: 'q4', label: 'Kuartal Ini (Q4 2026)', start: '2026-10-01', end: '2026-12-17', viewYear: 2026, viewMonth: 11 },
+                { key: '6b', label: '6 Bulan Terakhir', start: '2026-07-01', end: '2026-12-17', viewYear: 2026, viewMonth: 11 },
+            ],
+
+            kpiByPeriod: {
+                'hari-ini': {
+                    terjual: '3',
+                    terjualGrowth: '+50%',
+                    omzet: 'Rp 645.000',
+                    omzetGrowth: '+12%',
+                    laba: 'Rp 339.000',
+                    labaGrowth: '+14%',
+                    transaksi: '1',
+                    dpCount: 0,
+                    dpBadge: '0 DP',
+                    dpNote: 'semua lunas',
+                },
+                'minggu-ini': {
+                    terjual: '16',
+                    terjualGrowth: '+18%',
+                    omzet: 'Rp 3.550.000',
+                    omzetGrowth: '+21%',
+                    laba: 'Rp 1.846.000',
+                    labaGrowth: '+19%',
+                    transaksi: '5',
+                    dpCount: 1,
+                    dpBadge: '1 DP',
+                    dpNote: '1 belum lunas',
+                },
+                'bulan-ini': {
+                    terjual: '22',
+                    terjualGrowth: '+12%',
+                    omzet: 'Rp 4.790.000',
+                    omzetGrowth: '+18%',
+                    laba: 'Rp 2.493.000',
+                    labaGrowth: '+14%',
+                    transaksi: '7',
+                    dpCount: 2,
+                    dpBadge: '2 DP',
+                    dpNote: '2 belum lunas',
+                },
+                'rentang': {
+                    terjual: '22',
+                    terjualGrowth: '+12%',
+                    omzet: 'Rp 4.790.000',
+                    omzetGrowth: '+18%',
+                    laba: 'Rp 2.493.000',
+                    labaGrowth: '+14%',
+                    transaksi: '7',
+                    dpCount: 2,
+                    dpBadge: '2 DP',
+                    dpNote: '2 belum lunas',
+                },
+            },
+
+            channelsByPeriod: {
+                'hari-ini': [
+                    { key: 'pos', label: 'POS Offline (Bogor)', pcs: 0, trx: 0, omzet: 'Rp 0', share: 0, shareLabel: '0%', isMarketplace: false, dotClass: 'bg-[#0e0e11]', barClass: 'bg-[#0e0e11]', href: '/penjualan' },
+                    { key: 'wa', label: 'WhatsApp', pcs: 0, trx: 0, omzet: 'Rp 0', share: 0, shareLabel: '0%', isMarketplace: false, dotClass: 'bg-[#16a34a]', barClass: 'bg-[#16a34a]', href: '/penjualan' },
+                    { key: 'tiktok', label: 'TikTok Shop', pcs: 3, trx: 1, omzet: 'Rp 645.000', share: 100, shareLabel: '100%', isMarketplace: true, dotClass: 'bg-[#e63b1a]', barClass: 'bg-gradient-to-r from-[#ff7a2f] to-[#e63b1a]', href: '/marketplace' },
+                    { key: 'shopee', label: 'Shopee', pcs: 0, trx: 0, omzet: 'Rp 0', share: 0, shareLabel: '0%', isMarketplace: true, dotClass: 'bg-[#f97316]', barClass: 'bg-[#f97316]', href: '/marketplace' },
+                ],
+                'minggu-ini': [
+                    { key: 'pos', label: 'POS Offline (Bogor)', pcs: 6, trx: 2, omzet: 'Rp 1.320.000', share: 37.2, shareLabel: '37,2%', isMarketplace: false, dotClass: 'bg-[#0e0e11]', barClass: 'bg-[#0e0e11]', href: '/penjualan' },
+                    { key: 'wa', label: 'WhatsApp', pcs: 4, trx: 1, omzet: 'Rp 910.000', share: 25.6, shareLabel: '25,6%', isMarketplace: false, dotClass: 'bg-[#16a34a]', barClass: 'bg-[#16a34a]', href: '/penjualan' },
+                    { key: 'tiktok', label: 'TikTok Shop', pcs: 4, trx: 1, omzet: 'Rp 895.000', share: 25.2, shareLabel: '25,2%', isMarketplace: true, dotClass: 'bg-[#e63b1a]', barClass: 'bg-gradient-to-r from-[#ff7a2f] to-[#e63b1a]', href: '/marketplace' },
+                    { key: 'shopee', label: 'Shopee', pcs: 2, trx: 1, omzet: 'Rp 425.000', share: 12.0, shareLabel: '12,0%', isMarketplace: true, dotClass: 'bg-[#f97316]', barClass: 'bg-[#f97316]', href: '/marketplace' },
+                ],
+                'bulan-ini': [
+                    { key: 'pos', label: 'POS Offline (Bogor)', pcs: 9, trx: 3, omzet: 'Rp 1.930.000', share: 40.3, shareLabel: '40,3%', isMarketplace: false, dotClass: 'bg-[#0e0e11]', barClass: 'bg-[#0e0e11]', href: '/penjualan' },
+                    { key: 'wa', label: 'WhatsApp', pcs: 5, trx: 2, omzet: 'Rp 1.125.000', share: 23.5, shareLabel: '23,5%', isMarketplace: false, dotClass: 'bg-[#16a34a]', barClass: 'bg-[#16a34a]', href: '/penjualan' },
+                    { key: 'tiktok', label: 'TikTok Shop', pcs: 5, trx: 1, omzet: 'Rp 1.115.000', share: 23.3, shareLabel: '23,3%', isMarketplace: true, dotClass: 'bg-[#e63b1a]', barClass: 'bg-gradient-to-r from-[#ff7a2f] to-[#e63b1a]', href: '/marketplace' },
+                    { key: 'shopee', label: 'Shopee', pcs: 3, trx: 1, omzet: 'Rp 620.000', share: 12.9, shareLabel: '12,9%', isMarketplace: true, dotClass: 'bg-[#f97316]', barClass: 'bg-[#f97316]', href: '/marketplace' },
+                ],
+                'rentang': [
+                    { key: 'pos', label: 'POS Offline (Bogor)', pcs: 9, trx: 3, omzet: 'Rp 1.930.000', share: 40.3, shareLabel: '40,3%', isMarketplace: false, dotClass: 'bg-[#0e0e11]', barClass: 'bg-[#0e0e11]', href: '/penjualan' },
+                    { key: 'wa', label: 'WhatsApp', pcs: 5, trx: 2, omzet: 'Rp 1.125.000', share: 23.5, shareLabel: '23,5%', isMarketplace: false, dotClass: 'bg-[#16a34a]', barClass: 'bg-[#16a34a]', href: '/penjualan' },
+                    { key: 'tiktok', label: 'TikTok Shop', pcs: 5, trx: 1, omzet: 'Rp 1.115.000', share: 23.3, shareLabel: '23,3%', isMarketplace: true, dotClass: 'bg-[#e63b1a]', barClass: 'bg-gradient-to-r from-[#ff7a2f] to-[#e63b1a]', href: '/marketplace' },
+                    { key: 'shopee', label: 'Shopee', pcs: 3, trx: 1, omzet: 'Rp 620.000', share: 12.9, shareLabel: '12,9%', isMarketplace: true, dotClass: 'bg-[#f97316]', barClass: 'bg-[#f97316]', href: '/marketplace' },
+                ],
+            },
+
+            skus: [
+                { category: 'Unisex', name: 'Oud Royale', stock: 3, meta: '50ml • ODR-50', code: 'ODR-50', low: true },
+                { category: 'Unisex', name: 'Oud Royale', stock: 12, meta: '100ml • ODR-100', code: 'ODR-100', low: false },
+                { category: 'Unisex', name: 'White Musk', stock: 19, meta: '30ml • WMK-30', code: 'WMK-30', low: false },
+                { category: 'Unisex', name: 'Saffron Elixir', stock: 11, meta: '50ml • SFR-50', code: 'SFR-50', low: false },
+                { category: 'Men', name: 'Bergamot Noir', stock: 15, meta: '50ml • BGN-50', code: 'BGN-50', low: false },
+                { category: 'Men', name: 'Cedar Mist', stock: 4, meta: '50ml • CDM-50', code: 'CDM-50', low: true },
+                { category: 'Women', name: 'Velvet Rose', stock: 18, meta: '30ml • VLR-30', code: 'VLR-30', low: false },
+                { category: 'Women', name: 'Velvet Rose', stock: 2, meta: '50ml • VLR-50', code: 'VLR-50', low: true },
+                { category: 'Women', name: 'Vanilla Amber', stock: 22, meta: '30ml • VNA-30', code: 'VNA-30', low: false },
+                { category: 'Women', name: 'Vanilla Amber', stock: 9, meta: '100ml • VNA-100', code: 'VNA-100', low: false },
+            ],
+
+            bestSellers: [
+                { rank: '01', category: 'Unisex', name: 'Oud Royale 50ml', meta: 'NP-ODR-50 • Unisex', bar: 100, pcs: '5 pcs', revenue: 'Rp 1.225.000', margin: '51,8%' },
+                { rank: '02', category: 'Women', name: 'Vanilla Amber 100ml', meta: 'NP-VNA-100 • Women', bar: 80, pcs: '3 pcs', revenue: 'Rp 975.000', margin: '52,3%' },
+                { rank: '03', category: 'Women', name: 'Velvet Rose 50ml', meta: 'NP-VLR-50 • Women', bar: 74, pcs: '4 pcs', revenue: 'Rp 900.000', margin: '52,9%' },
+                { rank: '04', category: 'Men', name: 'Bergamot Noir 50ml', meta: 'NP-BGN-50 • Men', bar: 55, pcs: '3 pcs', revenue: 'Rp 645.000', margin: '52,6%' },
+                { rank: '05', category: 'Unisex', name: 'Saffron Elixir 50ml', meta: 'NP-SFR-50 • Unisex', bar: 44, pcs: '2 pcs', revenue: 'Rp 530.000', margin: '51,7%' },
+                { rank: '06', category: 'Men', name: 'Cedar Mist 50ml', meta: 'NP-CDM-50 • Men', bar: 35, pcs: '2 pcs', revenue: 'Rp 410.000', margin: '53,2%' },
+                { rank: '07', category: 'Unisex', name: 'White Musk 30ml', meta: 'NP-WMK-30 • Unisex', bar: 38, pcs: '3 pcs', revenue: 'Rp 450.000', margin: '53,3%' },
+            ],
+
+            stockAlerts: [
+                { id: 'odr-50', title: 'Oud Royale 50ml', stockText: '3 pcs', minText: '8 pcs', suggestText: '13 pcs', snoozed: false },
+                { id: 'vlr-50', title: 'Velvet Rose 50ml', stockText: '2 pcs', minText: '7 pcs', suggestText: '12 pcs', snoozed: false },
+            ],
+
+            dpBills: [
+                { customer: 'Nadia Kusuma', invoice: 'INV-261214-04', paid: 'DP Rp 620.000', remaining: 'Sisa Rp 620.000' },
+                { customer: 'Raka Pratama', invoice: 'INV-261216-06', paid: 'DP Rp 430.000', remaining: 'Sisa Rp 430.000' },
+            ],
+
+            get kpi() {
+                return this.kpiByPeriod[this.period] || this.kpiByPeriod['bulan-ini'];
+            },
+
+            get activeChannels() {
+                return this.channelsByPeriod[this.period] || this.channelsByPeriod['bulan-ini'];
+            },
+
+            get marketplaceShareLabel() {
+                const total = this.activeChannels
+                    .filter((c) => c.isMarketplace)
+                    .reduce((sum, c) => sum + c.share, 0);
+                return `${total.toFixed(1).replace('.', ',')}%`;
+            },
+
+            get directShareLabel() {
+                const total = this.activeChannels
+                    .filter((c) => !c.isMarketplace)
+                    .reduce((sum, c) => sum + c.share, 0);
+                return `${total.toFixed(1).replace('.', ',')}%`;
+            },
+
+            get activePeriodLabel() {
+                const found = this.periods.find((p) => p.key === this.period);
+                return found ? found.label : 'Bulan Ini';
+            },
+
+            formatIsoShort(iso, withYear = false) {
+                const [y, m, d] = iso.split('-').map(Number);
+                const dd = String(d).padStart(2, '0');
+                const mon = this.monthNamesShort[m - 1] || '';
+                return withYear ? `${dd} ${mon} ${y}` : `${dd} ${mon}`;
+            },
+
+            toIso(y, m, d) {
+                return `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+            },
+
+            get calendarMonthTitle() {
+                return `${this.monthNamesFull[this.calendarMonth]} ${this.calendarYear}`;
+            },
+
+            get calendarCells() {
+                const y = this.calendarYear;
+                const m = this.calendarMonth;
+                const firstDow = new Date(y, m, 1).getDay(); // 0=Sun..6=Sat
+                const leading = (firstDow + 6) % 7; // Monday-first offset (0=Mon..6=Sun)
+                const daysInMonth = new Date(y, m + 1, 0).getDate();
+                const prevMonthDays = new Date(y, m, 0).getDate();
+
+                const prevY = m === 0 ? y - 1 : y;
+                const prevM = m === 0 ? 11 : m - 1;
+                const nextY = m === 11 ? y + 1 : y;
+                const nextM = m === 11 ? 0 : m + 1;
+
+                const cells = [];
+                for (let i = leading - 1; i >= 0; i--) {
+                    const day = prevMonthDays - i;
+                    cells.push({ day, iso: this.toIso(prevY, prevM, day), inMonth: false, year: prevY, month: prevM });
+                }
+                for (let day = 1; day <= daysInMonth; day++) {
+                    cells.push({ day, iso: this.toIso(y, m, day), inMonth: true, year: y, month: m });
+                }
+                const trailing = (7 - (cells.length % 7)) % 7;
+                for (let day = 1; day <= trailing; day++) {
+                    cells.push({ day, iso: this.toIso(nextY, nextM, day), inMonth: false, year: nextY, month: nextM });
+                }
+                return cells;
+            },
+
+            get rangeLabel() {
+                const startYear = this.rangeStartDate.slice(0, 4);
+                const endYear = this.rangeEndDate.slice(0, 4);
+                const left = this.formatIsoShort(this.rangeStartDate, startYear !== endYear);
+                const right = this.formatIsoShort(this.rangeEndDate, true);
+                return `${left} - ${right}`;
+            },
+
+            get rangePreviewText() {
+                const startYear = this.rangeStartDate.slice(0, 4);
+                const endYear = this.rangeEndDate.slice(0, 4);
+                const left = this.formatIsoShort(this.rangeStartDate, startYear !== endYear);
+                const right = this.formatIsoShort(this.rangeEndDate, true);
+                return `${left} → ${right}`;
+            },
+
+            get rangeDaysCount() {
+                const a = new Date(this.rangeStartDate + 'T00:00:00');
+                const b = new Date(this.rangeEndDate + 'T00:00:00');
+                return Math.max(1, Math.round((b - a) / 86400000) + 1);
+            },
+
+            get lowStockList() {
+                const order = ['ODR-50', 'VLR-50', 'CDM-50'];
+                return this.skus
+                    .filter((s) => s.low)
+                    .sort((a, b) => order.indexOf(a.code) - order.indexOf(b.code));
+            },
+
+            get visibleStockAlerts() {
+                return this.stockAlerts.filter((a) => !a.snoozed);
+            },
+
+            get filteredBestSellers() {
+                if (this.categoryFilter === 'Semua') return this.bestSellers;
+                return this.bestSellers.filter((r) => r.category === this.categoryFilter);
+            },
+
+            filteredSkus(category) {
+                return this.skus.filter((s) => {
+                    if (s.category !== category) return false;
+                    if (this.onlyLowStock && !s.low) return false;
+                    return true;
+                });
+            },
+
+            replayCharts() {
+                this.chartResetting = true;
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        this.chartResetting = false;
+                    });
+                });
+            },
+
+            selectPeriod(key) {
+                this.period = key;
+                if (key === 'hari-ini' || key === 'minggu-ini') {
+                    this.chartMode = '7H';
+                    this.rangePickerOpen = false;
+                } else if (key === 'bulan-ini') {
+                    this.chartMode = '6B';
+                    this.rangePickerOpen = false;
+                } else if (key === 'rentang') {
+                    this.rangePickerOpen = true;
+                }
+                this.replayCharts();
+            },
+
+            prevMonth() {
+                if (this.calendarMonth === 0) {
+                    this.calendarMonth = 11;
+                    this.calendarYear -= 1;
+                } else {
+                    this.calendarMonth -= 1;
+                }
+            },
+
+            nextMonth() {
+                if (this.calendarMonth === 11) {
+                    this.calendarMonth = 0;
+                    this.calendarYear += 1;
+                } else {
+                    this.calendarMonth += 1;
+                }
+            },
+
+            applyPreset(preset) {
+                this.activePreset = preset.key;
+                this.rangeStartDate = preset.start;
+                this.rangeEndDate = preset.end;
+                this.calendarYear = preset.viewYear;
+                this.calendarMonth = preset.viewMonth;
+                this.pickingStart = true;
+            },
+
+            pickCalendarCell(cell) {
+                this.activePreset = '';
+                if (!cell.inMonth) {
+                    this.calendarYear = cell.year;
+                    this.calendarMonth = cell.month;
+                }
+                if (this.pickingStart) {
+                    this.rangeStartDate = cell.iso;
+                    this.rangeEndDate = cell.iso;
+                    this.pickingStart = false;
+                } else {
+                    if (cell.iso < this.rangeStartDate) {
+                        this.rangeEndDate = this.rangeStartDate;
+                        this.rangeStartDate = cell.iso;
+                    } else {
+                        this.rangeEndDate = cell.iso;
+                    }
+                    this.pickingStart = true;
+                }
+            },
+
+            cellClass(cell) {
+                if (cell.iso === this.rangeStartDate || cell.iso === this.rangeEndDate) {
+                    return 'bg-[#0e0e11] font-bold text-white';
+                }
+                if (cell.iso > this.rangeStartDate && cell.iso < this.rangeEndDate) {
+                    return cell.inMonth ? 'bg-[#f4f4f6] font-semibold text-[#111114]' : 'bg-[#f4f4f6]/60 text-[#8e8e98]';
+                }
+                return cell.inMonth ? 'font-semibold text-[#111114] hover:bg-[#f4f4f6]' : 'text-[#c7c7d1] hover:bg-[#f4f4f6]/70';
+            },
+
+            resetRange() {
+                this.activePreset = 'bulan-ini';
+                this.calendarYear = 2026;
+                this.calendarMonth = 11;
+                this.rangeStartDate = '2026-12-01';
+                this.rangeEndDate = '2026-12-17';
+                this.pickingStart = true;
+            },
+
+            applyRange() {
+                this.rangePickerOpen = false;
+                this.replayCharts();
+                this.notify('Rentang tanggal diterapkan: ' + this.rangeLabel);
+            },
+
+            toggleAccordion(key) {
+                this.openAccordion = this.openAccordion === key ? null : key;
+            },
+
+            focusTagihanDp() {
+                this.healthMode = 'bayar';
+                this.openAccordion = 'dp';
+            },
+
+            snoozeStockAlert(id) {
+                const item = this.stockAlerts.find((a) => a.id === id);
+                if (item) item.snoozed = true;
+                this.notify('Peringatan ditunda untuk sementara');
+            },
+
+            exportDashboard(format) {
+                const file = window.noireExport.run(format, {
+                    filename: `noire-laporan-${this.period}`,
+                    title: `Laporan Penjualan - ${this.activePeriodLabel}`,
+                    subtitle: `Periode ${this.period === 'rentang' ? this.rangeLabel : this.activePeriodLabel}`,
+                    summary: [
+                        { label: 'Total Terjual', value: `${this.kpi.terjual} pcs (${this.kpi.terjualGrowth})` },
+                        { label: 'Omzet Penjualan', value: `${this.kpi.omzet} (${this.kpi.omzetGrowth})` },
+                        { label: 'Laba Kotor', value: `${this.kpi.laba} (${this.kpi.labaGrowth})` },
+                        { label: 'Transaksi', value: `${this.kpi.transaksi} (${this.kpi.dpBadge})` },
+                    ],
+                    headers: ['Peringkat', 'Varian Parfum', 'Detail', 'Terjual', 'Omzet', 'Margin'],
+                    rows: this.bestSellers.map((r) => [r.rank, r.name, r.meta, r.pcs, r.revenue, r.margin]),
+                });
+                this.notify(`Berhasil mengunduh ${file}`);
+            },
+
+            exportStok(format) {
+                const totalPcs = this.skus.reduce((s, item) => s + Number(item.stock || 0), 0);
+                const lowCount = this.skus.filter((item) => item.low).length;
+                const file = window.noireExport.run(format, {
+                    filename: 'noire-laporan-stok',
+                    title: 'Laporan Kesehatan Stok Gudang Bogor',
+                    subtitle: 'WH-BGR-01 - Noire Parfum Bogor',
+                    summary: [
+                        { label: 'Total SKU', value: `${this.skus.length} SKU` },
+                        { label: 'SKU Aman', value: `${this.skus.length - lowCount} SKU (70%)` },
+                        { label: 'Perlu Restock', value: `${lowCount} SKU` },
+                        { label: 'Total Botol', value: `${totalPcs} pcs` },
+                    ],
+                    headers: ['Kode SKU', 'Nama Varian', 'Kategori', 'Detail', 'Stok', 'Status'],
+                    rows: this.skus.map((s) => [
+                        'NP-' + s.code,
+                        s.name,
+                        s.category,
+                        s.meta,
+                        `${s.stock} pcs`,
+                        s.low ? 'Perlu Restock' : 'Aman',
+                    ]),
+                });
+                this.notify(`Berhasil mengunduh ${file}`);
+            },
+
+            exportTagihanDp(format) {
+                const file = window.noireExport.run(format, {
+                    filename: 'noire-daftar-tagihan-dp',
+                    title: 'Daftar Tagihan DP Belum Lunas',
+                    subtitle: 'Status Pembayaran & Piutang Pelanggan',
+                    summary: [
+                        { label: 'Total Transaksi Lunas', value: '5 dari 7 (71%)' },
+                        { label: 'Transaksi DP Aktif', value: '2 Transaksi' },
+                        { label: 'Total Sisa Tagihan', value: 'Rp 1.050.000' },
+                    ],
+                    headers: ['No. Invoice', 'Pembeli', 'Item Pesanan', 'Total', 'Sudah DP', 'Sisa Tagihan'],
+                    rows: [
+                        ['INV-261216-06', 'Raka Pratama', 'Oud Royale 100ml + Cedar Mist 50ml', 'Rp 1.150.000', 'Rp 500.000', 'Rp 650.000'],
+                        ['INV-261214-04', 'Nadia Kusuma', 'Velvet Rose 50ml (3 pcs)', 'Rp 675.000', 'Rp 275.000', 'Rp 400.000'],
+                    ],
+                });
+                this.notify(`Berhasil mengunduh ${file}`);
+            },
+
+            notify(message) {
+                this.toast.message = message;
+                this.toast.show = true;
+                clearTimeout(this.toast.timer);
+                this.toast.timer = setTimeout(() => {
+                    this.toast.show = false;
+                }, 2800);
+            },
+        };
+    }
+</script>
+    </div>
+</body>
+</html>
