@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+    <meta name="csrf-token" content="ZHLIn8oVFpl03ST7ZDmYmI9JKdOvzZN9voJamjaF">
 
     <title>Penjualan (POS) — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-CanEMFaR.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-CanEMFaR.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -770,7 +770,7 @@
                 
                 <div class="mt-[12px] grid grid-cols-1 gap-[10px] sm:grid-cols-2">
                     <div class="flex flex-col">
-                        <label for="pos-status" class="mb-[4px] font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]" x-text="paymentStatus === 'dp' ? 'Status Pembayaran' : 'Status'"></label>
+                        <label for="pos-status" class="mb-[4px] font-sans text-[12px] font-medium leading-[16px] text-[#8e8e98]" x-text="paymentStatus === 'lunas' ? 'Status' : 'Status Pembayaran'"></label>
                         <div class="relative" @click.outside="openDropdown === 'status' && (openDropdown = null)">
                             <button
                                 id="pos-status"
@@ -779,9 +779,11 @@
                                 class="flex h-[30px] w-full cursor-pointer items-center justify-between gap-2 rounded-full px-[16px] font-sans text-[12px] font-semibold transition-colors"
                                 :class="paymentStatus === 'dp'
                                     ? 'border border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]'
-                                    : 'bg-[#f4f4f6] text-[#111114] hover:bg-[#ececf0]'"
+                                    : (paymentStatus === 'tempo'
+                                        ? 'border border-[#fed7aa] bg-[#fff7ed] text-[#ea580c]'
+                                        : 'bg-[#f4f4f6] text-[#111114] hover:bg-[#ececf0]')"
                             >
-                                <span class="truncate" x-text="paymentStatus === 'dp' ? 'DP (Bayar Sebagian)' : 'Lunas'"></span>
+                                <span class="truncate" x-text="paymentStatus === 'dp' ? 'DP (Bayar Sebagian)' : (paymentStatus === 'tempo' ? 'Tempo (Bayar Nanti)' : 'Lunas')"></span>
                                 <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0 transition-transform" :class="openDropdown === 'status' && 'rotate-180'">
                             </button>
                             <div
@@ -805,11 +807,19 @@
                                 </button>
                                 <button
                                     type="button"
-                                    @click="paymentStatus = 'dp'; openDropdown = null; if (!dpAmount && grandTotal > 0) dpAmount = Math.round(grandTotal / 2)"
+                                    @click="paymentStatus = 'dp'; openDropdown = null; if (!dpAmount && grandTotal > 0) dpAmount = Math.round(grandTotal / 2); if (!dueDate) setDueDays(7)"
                                     class="flex w-full cursor-pointer items-center rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
                                     :class="paymentStatus === 'dp' ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#e5484d] hover:bg-[#fff5f5]'"
                                 >
                                     DP (Bayar Sebagian)
+                                </button>
+                                <button
+                                    type="button"
+                                    @click="paymentStatus = 'tempo'; dpAmount = 0; openDropdown = null; if (!dueDate) setDueDays(7)"
+                                    class="flex w-full cursor-pointer items-center rounded-xl px-3 py-1.5 text-left font-sans text-[12px] transition"
+                                    :class="paymentStatus === 'tempo' ? 'bg-[#0e0e11] font-semibold text-white' : 'text-[#ea580c] hover:bg-[#fff7ed]'"
+                                >
+                                    Tempo (Bayar Nanti)
                                 </button>
                             </div>
                         </div>
@@ -833,6 +843,43 @@
                             >
                         </div>
                     </div>
+
+                    
+                    <div x-show="paymentStatus === 'tempo'" x-cloak class="flex flex-col">
+                        <label for="pos-due-date" class="mb-[4px] font-sans text-[12px] font-semibold leading-[16px] text-[#111114]">
+                            Jatuh Tempo Bayar <span class="text-[#ea580c]">*</span>
+                        </label>
+                        <input
+                            id="pos-due-date"
+                            type="date"
+                            x-model="dueDate"
+                            class="h-[30px] w-full rounded-full border-[1.5px] border-[#0e0e11] bg-white px-[14px] font-mono text-[11.5px] font-bold text-[#111114] focus:outline-none"
+                        >
+                    </div>
+                </div>
+
+                
+                <div
+                    x-show="paymentStatus === 'tempo' || paymentStatus === 'dp'"
+                    x-cloak
+                    x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[120ms]"
+                    x-transition:enter-start="opacity-0 -translate-y-1"
+                    x-transition:enter-end="opacity-100 translate-y-0"
+                    class="mt-[10px] flex flex-wrap items-center justify-between gap-2 rounded-[14px] border border-[#00000008] bg-[#f7f7f9] px-[12px] py-[8px]"
+                >
+                    <div class="flex items-center gap-[6px]">
+                        <span class="font-sans text-[10.5px] font-semibold text-[#8e8e98]">Tempo:</span>
+                        <template x-for="d in [7, 14, 30]" :key="d">
+                            <button
+                                type="button"
+                                @click="setDueDays(d)"
+                                class="cursor-pointer rounded-full px-[9px] py-[3px] font-sans text-[10.5px] font-semibold transition"
+                                :class="dueDaysPreset === d ? 'bg-[#0e0e11] text-white' : 'bg-white text-[#111114] hover:bg-[#ececf0]'"
+                                x-text="d === 7 ? '+7 Hari (Minggu Depan)' : `+${d} Hari`"
+                            ></button>
+                        </template>
+                    </div>
+                    <span class="font-mono text-[10.5px] font-bold text-[#ea580c]" x-text="formattedDueDate ? `Jatuh tempo: ${formattedDueDate}` : ''"></span>
                 </div>
 
                 
@@ -856,6 +903,14 @@
                         <span class="text-[#ffffff99]" x-text="`DP Diterima: ${formatRp(safeDpAmount)} • Sisa Tagihan:`"></span>
                         <span class="font-mono text-[11.5px] font-bold text-[#ff8a3d]" x-text="formatRp(remainingBill)"></span>
                     </div>
+                    <div
+                        x-show="paymentStatus === 'tempo'"
+                        x-cloak
+                        class="mt-[6px] flex items-center justify-between pt-[2px] text-[10.5px] leading-[14px]"
+                    >
+                        <span class="text-[#ffffff99]" x-text="`Kirim dulu • Bayar sebelum ${formattedDueDate || 'minggu depan'}:`"></span>
+                        <span class="font-mono text-[11.5px] font-bold text-[#ff8a3d]" x-text="formatRp(grandTotal)"></span>
+                    </div>
                 </div>
 
                 
@@ -863,7 +918,7 @@
                     type="button"
                     @click="submitTransaction()"
                     class="mt-[12px] flex h-[40px] w-full cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] font-display text-[12px] font-bold leading-[16px] text-white transition hover:opacity-90 active:scale-[0.99]"
-                    x-text="paymentStatus === 'dp' ? 'Simpan Transaksi DP & Cetak Nota' : 'Simpan Transaksi'"
+                    x-text="paymentStatus === 'dp' ? 'Simpan Transaksi DP & Cetak Nota' : (paymentStatus === 'tempo' ? 'Kirim Barang (Tempo) & Cetak Nota' : 'Simpan Transaksi')"
                 ></button>
             </div>
         </div>
@@ -922,7 +977,14 @@
                             @click="historyStatusFilter = 'dp'"
                             class="cursor-pointer whitespace-nowrap rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] transition-colors"
                             :class="historyStatusFilter === 'dp' ? 'bg-[#0e0e11] text-white' : 'text-[#e5484d] hover:opacity-80'"
-                            x-text="`DP Belum Lunas (${countByStatus('dp')})`"
+                            x-text="`DP (${countByStatus('dp')})`"
+                        ></button>
+                        <button
+                            type="button"
+                            @click="historyStatusFilter = 'tempo'"
+                            class="cursor-pointer whitespace-nowrap rounded-full px-[12px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] transition-colors"
+                            :class="historyStatusFilter === 'tempo' ? 'bg-[#0e0e11] text-white' : 'text-[#ea580c] hover:opacity-80'"
+                            x-text="`Tempo (${countByStatus('tempo')})`"
                         ></button>
                         <button
                             type="button"
@@ -1022,7 +1084,7 @@
                     <template x-for="trx in filteredTransactions" :key="trx.invoice">
                         <tr
                             class="transition-colors"
-                            :class="trx.status === 'dp' ? 'bg-[#fffdfd] hover:bg-[#fff7f7]' : (trx.status === 'void' ? 'opacity-60' : 'hover:bg-[#fafafc]')"
+                            :class="trx.status === 'dp' ? 'bg-[#fffdfd] hover:bg-[#fff7f7]' : (trx.status === 'tempo' ? 'bg-[#fffcf8] hover:bg-[#fff7ed]' : (trx.status === 'void' ? 'opacity-60' : 'hover:bg-[#fafafc]'))"
                         >
                             <td class="px-[12px] py-[15px] font-mono text-[11.5px] font-bold text-[#111114]" x-text="trx.invoice"></td>
                             <td class="px-[12px] py-[15px] font-sans text-[11.5px] text-[#8e8e98]" x-text="trx.date"></td>
@@ -1040,9 +1102,20 @@
                                     </span>
                                 </template>
                                 <template x-if="trx.status === 'dp'">
-                                    <span class="inline-flex items-center rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#e5484d]">
-                                        DP Belum Lunas
-                                    </span>
+                                    <div class="inline-flex flex-col items-center gap-[2px]">
+                                        <span class="inline-flex items-center rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#e5484d]">
+                                            DP Belum Lunas
+                                        </span>
+                                        <span x-show="trx.dueLabel" class="font-mono text-[9.5px] text-[#8e8e98]" x-text="trx.dueLabel"></span>
+                                    </div>
+                                </template>
+                                <template x-if="trx.status === 'tempo'">
+                                    <div class="inline-flex flex-col items-center gap-[2px]">
+                                        <span class="inline-flex items-center rounded-full border border-[#fed7aa] bg-[#fff7ed] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#ea580c]">
+                                            Tempo (Bayar Nanti)
+                                        </span>
+                                        <span x-show="trx.dueLabel" class="font-mono text-[9.5px] font-semibold text-[#ea580c]" x-text="trx.dueLabel"></span>
+                                    </div>
                                 </template>
                                 <template x-if="trx.status === 'void'">
                                     <span class="inline-flex items-center rounded-full border border-[#e5e5ec] bg-[#f4f4f6] px-[10px] py-[3px] font-sans text-[10.5px] font-semibold text-[#8e8e98]">
@@ -1052,7 +1125,7 @@
                             </td>
                             <td class="px-[12px] py-[15px]">
                                 <div class="flex items-center justify-end gap-[6px]">
-                                    <template x-if="trx.status === 'dp'">
+                                    <template x-if="trx.status === 'dp' || trx.status === 'tempo'">
                                         <button
                                             type="button"
                                             @click="markPaid(trx.invoice)"
@@ -1066,8 +1139,8 @@
                                         type="button"
                                         @click="openReceipt(trx)"
                                         class="cursor-pointer rounded-full bg-[#f2f2f5] py-[5px] font-sans text-[11px] font-semibold leading-[16px] text-[#111114] transition hover:bg-[#e5e5ec]"
-                                        :class="trx.status === 'dp' ? 'px-[9px]' : 'px-[12px]'"
-                                        x-text="trx.status === 'dp' ? 'Nota' : 'Cetak Nota'"
+                                        :class="(trx.status === 'dp' || trx.status === 'tempo') ? 'px-[9px]' : 'px-[12px]'"
+                                        x-text="(trx.status === 'dp' || trx.status === 'tempo') ? 'Nota' : 'Cetak Nota'"
                                     ></button>
 
                                     <template x-if="trx.status !== 'void'">
@@ -1203,6 +1276,11 @@
                             <template x-if="activeReceipt.status === 'dp'">
                                 <span class="rounded-full border border-[#f3b3b3] bg-[#fff5f5] px-[10px] py-[2px] font-mono text-[10px] font-bold text-[#e5484d]">
                                     DP &bull; Sisa <span x-text="formatRp(activeReceipt.remaining || 0)"></span>
+                                </span>
+                            </template>
+                            <template x-if="activeReceipt.status === 'tempo'">
+                                <span class="rounded-full border border-[#fed7aa] bg-[#fff7ed] px-[10px] py-[2px] font-mono text-[10px] font-bold text-[#ea580c]">
+                                    TEMPO &bull; <span x-text="activeReceipt.dueLabel || 'Bayar Nanti'"></span>
                                 </span>
                             </template>
                             <template x-if="activeReceipt.status === 'void'">
@@ -1390,6 +1468,8 @@
             paymentMethod: 'QRIS',
             paymentStatus: 'lunas',
             dpAmount: 0,
+            dueDate: '2027-01-04',
+            dueDaysPreset: 7,
             cart: [],
 
             historySearch: '',
@@ -1426,6 +1506,26 @@
             ],
 
             transactions: [
+                {
+                    invoice: 'INV-261228-08',
+                    date: '28 Des • 10:45',
+                    fullDate: '28 Des 2026 • 10:45 WIB',
+                    buyer: 'Budi Santoso',
+                    channel: 'WhatsApp',
+                    itemsSummary: '4 pcs • Oud Royale, Saffron Elixir',
+                    method: 'Tempo (7 Hari)',
+                    subtotal: 1020000,
+                    discount: 0,
+                    total: 1020000,
+                    remaining: 1020000,
+                    dueLabel: 'Tempo 4 Jan 2027',
+                    totalQty: 4,
+                    status: 'tempo',
+                    lines: [
+                        { name: 'Oud Royale 50ml', sku: 'NP-ODR-50', qty: 2, price: 245000 },
+                        { name: 'Saffron Elixir 50ml', sku: 'NP-SFR-50', qty: 2, price: 265000 },
+                    ],
+                },
                 {
                     invoice: 'INV-261217-07',
                     date: '17 Des • 10:22',
@@ -1597,7 +1697,27 @@
             },
 
             get remainingBill() {
+                if (this.paymentStatus === 'tempo') return this.grandTotal;
                 return Math.max(0, this.grandTotal - this.safeDpAmount);
+            },
+
+            get formattedDueDate() {
+                if (!this.dueDate) return '';
+                const parts = this.dueDate.split('-');
+                if (parts.length !== 3) return this.dueDate;
+                const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+                const m = months[Number(parts[1]) - 1] || parts[1];
+                return `${Number(parts[2])} ${m} ${parts[0]}`;
+            },
+
+            setDueDays(days) {
+                this.dueDaysPreset = days;
+                const base = new Date();
+                base.setDate(base.getDate() + days);
+                const y = base.getFullYear();
+                const m = String(base.getMonth() + 1).padStart(2, '0');
+                const d = String(base.getDate()).padStart(2, '0');
+                this.dueDate = `${y}-${m}-${d}`;
             },
 
             get subtotalSummaryLabel() {
@@ -1695,8 +1815,13 @@
                     return;
                 }
 
+                if (this.paymentStatus === 'tempo' && !this.dueDate) {
+                    this.notify('Pilih tanggal jatuh tempo pembayaran terlebih dahulu');
+                    return;
+                }
+
                 const nextNum = String(this.transactions.length + 1).padStart(2, '0');
-                const invoice = `INV-261217-${nextNum}`;
+                const invoice = `INV-261228-${nextNum}`;
                 const now = new Date();
                 const hh = String(now.getHours()).padStart(2, '0');
                 const mm = String(now.getMinutes()).padStart(2, '0');
@@ -1704,16 +1829,17 @@
                 const namesSummary = this.cart.map((i) => i.name).slice(0, 2).join(', ');
                 const newTrx = {
                     invoice,
-                    date: `17 Des • ${hh}:${mm}`,
-                    fullDate: `17 Des 2026 • ${hh}:${mm} WIB`,
+                    date: `28 Des • ${hh}:${mm}`,
+                    fullDate: `28 Des 2026 • ${hh}:${mm} WIB`,
                     buyer: this.selectedBuyer.replace(' (Reseller)', ''),
                     channel: this.selectedChannel,
                     itemsSummary: `${this.totalBotol} pcs • ${namesSummary}`,
-                    method: this.paymentMethod,
+                    method: this.paymentStatus === 'tempo' ? `Tempo (${this.dueDaysPreset || 7} Hari)` : this.paymentMethod,
                     subtotal: this.subtotal,
                     discount: this.discountNominal,
                     total: this.grandTotal,
-                    remaining: this.paymentStatus === 'dp' ? this.remainingBill : 0,
+                    remaining: this.paymentStatus === 'dp' ? this.remainingBill : (this.paymentStatus === 'tempo' ? this.grandTotal : 0),
+                    dueLabel: (this.paymentStatus === 'tempo' || this.paymentStatus === 'dp') && this.formattedDueDate ? `Tempo ${this.formattedDueDate}` : '',
                     totalQty: this.totalBotol,
                     status: this.paymentStatus,
                     lines: this.cart.map((i) => ({
@@ -1784,7 +1910,7 @@
                         { label: 'Jumlah Transaksi', value: `${list.length} transaksi` },
                         { label: 'Total Bulan Ini', value: this.formatRp(this.monthlyTotal) },
                     ],
-                    headers: ['Invoice', 'Tanggal', 'Pembeli', 'Channel', 'Metode', 'Total', 'Status'],
+                    headers: ['Invoice', 'Tanggal', 'Pembeli', 'Channel', 'Metode', 'Total', 'Status & Jatuh Tempo'],
                     rows: list.map((t) => [
                         t.invoice,
                         t.date,
@@ -1792,7 +1918,11 @@
                         t.channel,
                         t.method,
                         this.formatRp(t.total),
-                        t.status === 'dp' ? `DP (Sisa ${this.formatRp(t.remaining)})` : t.status.toUpperCase(),
+                        t.status === 'dp'
+                            ? `DP (Sisa ${this.formatRp(t.remaining)})`
+                            : (t.status === 'tempo'
+                                ? `TEMPO (Sisa ${this.formatRp(t.remaining)}${t.dueLabel ? ' • ' + t.dueLabel : ''})`
+                                : t.status.toUpperCase()),
                     ]),
                 });
                 this.notify(`Berhasil mengunduh ${file}`);
@@ -1801,12 +1931,17 @@
             exportReceiptPdf() {
                 if (!this.activeReceipt) return;
                 const r = this.activeReceipt;
-                const items = (r.items || []).map((i) => [
+                const items = (r.lines || r.items || []).map((i) => [
                     i.name,
                     `${i.qty} pcs`,
                     this.formatRp(i.price),
                     this.formatRp(i.qty * i.price),
                 ]);
+                const statusLabel = r.status === 'dp'
+                    ? `DP (Sisa ${this.formatRp(r.remaining)}${r.dueLabel ? ' - ' + r.dueLabel : ''})`
+                    : (r.status === 'tempo'
+                        ? `TEMPO (${r.dueLabel || 'Bayar Nanti'})`
+                        : r.status.toUpperCase());
                 const file = window.noireExport.toPdf({
                     filename: `nota-${r.invoice.toLowerCase()}`,
                     title: `Nota Penjualan ${r.invoice}`,
@@ -1815,10 +1950,10 @@
                         { label: 'Pembeli', value: r.buyer },
                         { label: 'Metode', value: r.receiptMethod || r.method },
                         { label: 'Total', value: this.formatRp(r.total) },
-                        { label: 'Status', value: r.status === 'dp' ? `DP (Sisa ${this.formatRp(r.remaining)})` : r.status.toUpperCase() },
+                        { label: 'Status', value: statusLabel },
                     ],
                     headers: ['Item Parfum', 'Qty', 'Harga Satuan', 'Subtotal'],
-                    rows: items.length ? items : [[r.itemSummary || 'Paket Parfum Noire', '1', this.formatRp(r.total), this.formatRp(r.total)]],
+                    rows: items.length ? items : [[r.itemsSummary || 'Paket Parfum Noire', '1', this.formatRp(r.total), this.formatRp(r.total)]],
                 });
                 this.notify(`Nota PDF ${file} berhasil diunduh`);
             },

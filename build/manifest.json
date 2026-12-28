@@ -60,7 +60,7 @@
     "src": "_plus-jakarta-sans-700-normal-DqEcQeE5.woff"
   },
   "resources/css/app.css": {
-    "file": "assets/app-DiwP7GZK.css",
+    "file": "assets/app-CanEMFaR.css",
     "name": "app",
     "names": [
       "app.css"
@@ -69,7 +69,7 @@
     "isEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-DnTqo86W.js",
+    "file": "assets/app-Da2cB7t9.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true

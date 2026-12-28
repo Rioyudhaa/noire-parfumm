@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+    <meta name="csrf-token" content="ZHLIn8oVFpl03ST7ZDmYmI9JKdOvzZN9voJamjaF">
 
     <title>Dashboard — Noire Parfum</title>
 
@@ -153,7 +153,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-CanEMFaR.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-CanEMFaR.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -963,12 +963,12 @@
                             </svg>
                         </div>
                         <div class="flex flex-col items-end gap-[4px]">
-                            <p class="font-display text-[30px] font-bold leading-[34px] text-[#111114]">71%</p>
+                            <p class="font-display text-[30px] font-bold leading-[34px] text-[#111114]">63%</p>
                             <p class="font-sans text-[11px] font-normal leading-[15px] text-[#8e8e98]">
-                                5 dari 7 transaksi lunas
+                                5 dari 8 transaksi lunas
                             </p>
                             <p class="font-mono text-[10.5px] font-bold leading-[14px] text-[#e5484d]">
-                                Sisa DP: Rp 1.050.000
+                                Sisa Piutang: Rp 2.070.000
                             </p>
                         </div>
                     </div>
@@ -982,7 +982,7 @@
     >
         <span class="inline-flex items-center gap-[7px]">
                             <img src="/images/icons/dashboard/download.svg" alt="" class="block size-[14px] shrink-0">
-                        <span>Export Daftar Tagihan DP</span>
+                        <span>Export Daftar Piutang (DP &amp; Tempo)</span>
         </span>
         <svg
             class="size-[13px] shrink-0 text-[#8e8e98] transition-transform duration-200"
@@ -1822,9 +1822,7 @@
                 >
                     <div class="flex min-w-0 items-center gap-[8px]">
                         <img src="/images/icons/dashboard/clock-dp.svg" alt="" class="block size-[16px] shrink-0">
-                        <span class="truncate font-display text-[12px] font-bold leading-[16px] text-[#111114]">
-                            Tagihan DP Belum Lunas (2)
-                        </span>
+                        <span class="truncate font-display text-[12px] font-bold leading-[16px] text-[#111114]" x-text="`Tagihan DP & Tempo (${dpBills.length})`"></span>
                     </div>
                     <img
                         :src="openAccordion === 'dp' ? '/images/icons/dashboard/chevron-up.svg' : '/images/icons/dashboard/chevron-down.svg'"
@@ -1837,17 +1835,28 @@
                     <template x-for="bill in dpBills" :key="bill.invoice">
                         <div class="rounded-[16px] border border-[#0000000a] bg-white p-[12px]">
                             <div class="flex items-center justify-between gap-2">
-                                <p class="font-display text-[12.5px] font-bold leading-[16px] text-[#111114]" x-text="bill.customer"></p>
-                                <span class="font-mono text-[9.5px] text-[#8e8e98]" x-text="bill.invoice"></span>
+                                <div class="flex min-w-0 items-center gap-[6px]">
+                                    <p class="truncate font-display text-[12.5px] font-bold leading-[16px] text-[#111114]" x-text="bill.customer"></p>
+                                    <span
+                                        class="shrink-0 rounded-full px-[7px] py-[1px] font-sans text-[9.5px] font-bold"
+                                        :class="bill.type === 'Tempo' ? 'bg-[#fff7ed] text-[#ea580c]' : 'bg-[#fff5f5] text-[#e5484d]'"
+                                        x-text="bill.type"
+                                    ></span>
+                                </div>
+                                <span class="shrink-0 font-mono text-[9.5px] text-[#8e8e98]" x-text="bill.invoice"></span>
                             </div>
                             <div class="mt-[6px] flex items-center justify-between text-[10.5px] leading-[14px]">
                                 <span class="text-[#8e8e98]" x-text="bill.paid"></span>
-                                <span class="font-mono font-bold text-[#e5484d]" x-text="bill.remaining"></span>
+                                <span class="font-mono font-bold" :class="bill.type === 'Tempo' ? 'text-[#ea580c]' : 'text-[#e5484d]'" x-text="bill.remaining"></span>
                             </div>
-                            <div class="flex items-center gap-[6px] pt-[12px]">
+                            <div class="mt-[4px] flex items-center justify-between text-[10px] leading-[14px]">
+                                <span class="text-[#8e8e98]">Jatuh Tempo</span>
+                                <span class="font-mono font-semibold text-[#111114]" x-text="bill.dueDate"></span>
+                            </div>
+                            <div class="flex items-center gap-[6px] pt-[10px]">
                                 <button
                                     type="button"
-                                    @click="notify('Tagihan ' + bill.invoice + ' ditandai lunas')"
+                                    @click="markBillPaid(bill.invoice)"
                                     class="flex flex-1 cursor-pointer items-center justify-center rounded-full bg-[#0e0e11] px-[12px] py-[6px] font-display text-[11px] font-semibold leading-[16.5px] text-white transition hover:opacity-90"
                                 >
                                     Tandai Lunas
@@ -1860,6 +1869,11 @@
                                     Tagih WA
                                 </button>
                             </div>
+                        </div>
+                    </template>
+                    <template x-if="dpBills.length === 0">
+                        <div class="rounded-[14px] bg-white px-3 py-4 text-center font-sans text-[11px] text-[#16a34a]">
+                            Semua tagihan DP &amp; Tempo sudah lunas.
                         </div>
                     </template>
                 </div>
@@ -2081,10 +2095,10 @@
                     omzetGrowth: '+21%',
                     laba: 'Rp 1.846.000',
                     labaGrowth: '+19%',
-                    transaksi: '5',
-                    dpCount: 1,
-                    dpBadge: '1 DP',
-                    dpNote: '1 belum lunas',
+                    transaksi: '6',
+                    dpCount: 2,
+                    dpBadge: '1 DP • 1 Tempo',
+                    dpNote: '1 DP • 1 Tempo',
                 },
                 'bulan-ini': {
                     terjual: '22',
@@ -2093,10 +2107,10 @@
                     omzetGrowth: '+18%',
                     laba: 'Rp 2.493.000',
                     labaGrowth: '+14%',
-                    transaksi: '7',
-                    dpCount: 2,
-                    dpBadge: '2 DP',
-                    dpNote: '2 belum lunas',
+                    transaksi: '8',
+                    dpCount: 3,
+                    dpBadge: '3 Piutang',
+                    dpNote: '2 DP • 1 Tempo',
                 },
                 'rentang': {
                     terjual: '22',
@@ -2105,10 +2119,10 @@
                     omzetGrowth: '+18%',
                     laba: 'Rp 2.493.000',
                     labaGrowth: '+14%',
-                    transaksi: '7',
-                    dpCount: 2,
-                    dpBadge: '2 DP',
-                    dpNote: '2 belum lunas',
+                    transaksi: '8',
+                    dpCount: 3,
+                    dpBadge: '3 Piutang',
+                    dpNote: '2 DP • 1 Tempo',
                 },
             },
 
@@ -2168,8 +2182,39 @@
             ],
 
             dpBills: [
-                { customer: 'Nadia Kusuma', invoice: 'INV-261214-04', paid: 'DP Rp 620.000', remaining: 'Sisa Rp 620.000' },
-                { customer: 'Raka Pratama', invoice: 'INV-261216-06', paid: 'DP Rp 430.000', remaining: 'Sisa Rp 430.000' },
+                {
+                    customer: 'Budi Santoso',
+                    invoice: 'INV-261228-08',
+                    type: 'Tempo',
+                    items: 'Oud Royale 50ml (2) + Saffron Elixir 50ml (2)',
+                    totalText: 'Rp 1.020.000',
+                    paidText: 'Rp 0',
+                    paid: 'Kirim Dulu (Bayar Rp 0)',
+                    remaining: 'Sisa Rp 1.020.000',
+                    dueDate: '4 Jan 2027 (7 hari lagi)',
+                },
+                {
+                    customer: 'Raka Pratama',
+                    invoice: 'INV-261216-06',
+                    type: 'DP',
+                    items: 'Oud Royale 100ml + Cedar Mist 50ml',
+                    totalText: 'Rp 1.150.000',
+                    paidText: 'Rp 500.000',
+                    paid: 'DP Rp 500.000',
+                    remaining: 'Sisa Rp 650.000',
+                    dueDate: '30 Des 2026 (2 hari lagi)',
+                },
+                {
+                    customer: 'Nadia Kusuma',
+                    invoice: 'INV-261214-04',
+                    type: 'DP',
+                    items: 'Velvet Rose 50ml (3 pcs)',
+                    totalText: 'Rp 675.000',
+                    paidText: 'Rp 275.000',
+                    paid: 'DP Rp 275.000',
+                    remaining: 'Sisa Rp 400.000',
+                    dueDate: '31 Des 2026 (3 hari lagi)',
+                },
             ],
 
             get kpi() {
@@ -2400,6 +2445,8 @@
             },
 
             exportDashboard(format) {
+                const tempoCount = this.dpBills.filter((b) => b.type === 'Tempo').length;
+                const dpCount = this.dpBills.filter((b) => b.type === 'DP').length;
                 const file = window.noireExport.run(format, {
                     filename: `noire-laporan-${this.period}`,
                     title: `Laporan Penjualan - ${this.activePeriodLabel}`,
@@ -2408,10 +2455,24 @@
                         { label: 'Total Terjual', value: `${this.kpi.terjual} pcs (${this.kpi.terjualGrowth})` },
                         { label: 'Omzet Penjualan', value: `${this.kpi.omzet} (${this.kpi.omzetGrowth})` },
                         { label: 'Laba Kotor', value: `${this.kpi.laba} (${this.kpi.labaGrowth})` },
-                        { label: 'Transaksi', value: `${this.kpi.transaksi} (${this.kpi.dpBadge})` },
+                        { label: 'Transaksi & Piutang', value: `${this.kpi.transaksi} (${dpCount} DP, ${tempoCount} Tempo)` },
                     ],
                     headers: ['Peringkat', 'Varian Parfum', 'Detail', 'Terjual', 'Omzet', 'Margin'],
                     rows: this.bestSellers.map((r) => [r.rank, r.name, r.meta, r.pcs, r.revenue, r.margin]),
+                    extraSections: this.dpBills.length ? [
+                        {
+                            title: 'Daftar Piutang Aktif (Tempo / Bayar Nanti & DP Belum Lunas)',
+                            headers: ['No. Invoice', 'Pembeli', 'Tipe', 'Sudah Dibayar', 'Sisa Tagihan', 'Jatuh Tempo'],
+                            rows: this.dpBills.map((b) => [
+                                b.invoice,
+                                b.customer,
+                                b.type === 'Tempo' ? 'Tempo (Bayar Nanti)' : 'DP',
+                                b.paidText,
+                                b.remaining.replace('Sisa ', ''),
+                                b.dueDate,
+                            ]),
+                        },
+                    ] : [],
                 });
                 this.notify(`Berhasil mengunduh ${file}`);
             },
@@ -2442,21 +2503,33 @@
                 this.notify(`Berhasil mengunduh ${file}`);
             },
 
+            markBillPaid(invoice) {
+                this.dpBills = this.dpBills.filter((b) => b.invoice !== invoice);
+                this.notify(`Tagihan ${invoice} ditandai lunas`);
+            },
+
             exportTagihanDp(format) {
+                const tempoCount = this.dpBills.filter((b) => b.type === 'Tempo').length;
+                const dpCount = this.dpBills.filter((b) => b.type === 'DP').length;
                 const file = window.noireExport.run(format, {
-                    filename: 'noire-daftar-tagihan-dp',
-                    title: 'Daftar Tagihan DP Belum Lunas',
-                    subtitle: 'Status Pembayaran & Piutang Pelanggan',
+                    filename: 'noire-daftar-piutang-dp-tempo',
+                    title: 'Laporan Piutang Pelanggan (DP & Tempo)',
+                    subtitle: 'Daftar Pengiriman Bayar Nanti (Tempo) & DP Belum Lunas',
                     summary: [
-                        { label: 'Total Transaksi Lunas', value: '5 dari 7 (71%)' },
-                        { label: 'Transaksi DP Aktif', value: '2 Transaksi' },
-                        { label: 'Total Sisa Tagihan', value: 'Rp 1.050.000' },
+                        { label: 'Total Tagihan Aktif', value: `${this.dpBills.length} Transaksi (${dpCount} DP, ${tempoCount} Tempo)` },
+                        { label: 'Total Sisa Piutang', value: 'Rp 2.070.000' },
                     ],
-                    headers: ['No. Invoice', 'Pembeli', 'Item Pesanan', 'Total', 'Sudah DP', 'Sisa Tagihan'],
-                    rows: [
-                        ['INV-261216-06', 'Raka Pratama', 'Oud Royale 100ml + Cedar Mist 50ml', 'Rp 1.150.000', 'Rp 500.000', 'Rp 650.000'],
-                        ['INV-261214-04', 'Nadia Kusuma', 'Velvet Rose 50ml (3 pcs)', 'Rp 675.000', 'Rp 275.000', 'Rp 400.000'],
-                    ],
+                    headers: ['No. Invoice', 'Pembeli', 'Tipe', 'Item Pesanan', 'Total', 'Sudah Dibayar', 'Sisa Tagihan', 'Jatuh Tempo'],
+                    rows: this.dpBills.map((b) => [
+                        b.invoice,
+                        b.customer,
+                        b.type,
+                        b.items,
+                        b.totalText,
+                        b.paidText,
+                        b.remaining.replace('Sisa ', ''),
+                        b.dueDate,
+                    ]),
                 });
                 this.notify(`Berhasil mengunduh ${file}`);
             },

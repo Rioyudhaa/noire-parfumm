@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="bws9rWKrJW2njRoP3zrkIGqrFByhHvywiAp5OECq">
+    <meta name="csrf-token" content="ZHLIn8oVFpl03ST7ZDmYmI9JKdOvzZN9voJamjaF">
 
     <title>Bot &amp; Sistem — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-DiwP7GZK.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DnTqo86W.js" /><link rel="stylesheet" href="/build/assets/app-DiwP7GZK.css" /><script type="module" src="/build/assets/app-DnTqo86W.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-CanEMFaR.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-CanEMFaR.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -1231,10 +1231,17 @@
                     enabled: true,
                 },
                 {
+                    key: 'tempo_due',
+                    title: 'Pengingat Jatuh Tempo Piutang',
+                    schedule: 'H-1 • 09:00',
+                    desc: 'Alert otomatis ke Owner saat tagihan Tempo (bayar nanti) & DP mendekati atau lewat jatuh tempo',
+                    enabled: true,
+                },
+                {
                     key: 'monthly',
                     title: 'Laporan Bulanan',
                     schedule: 'Tgl 1 • 08:00',
-                    desc: 'Evaluasi omzet bulanan, margin laba & tagihan DP belum lunas',
+                    desc: 'Evaluasi omzet bulanan, margin laba & tagihan DP / Tempo belum lunas',
                     enabled: true,
                 },
                 {
@@ -1251,6 +1258,7 @@
                 { syntax: '/stok Oud', desc: 'Cek sisa stok varian parfum di gudang Noire Bogor' },
                 { syntax: '/restock', desc: 'Lihat daftar SKU dengan stok menipis & rekomendasi order' },
                 { syntax: '/dp', desc: 'Lihat daftar transaksi DP pembeli yang belum lunas' },
+                { syntax: '/tempo', desc: 'Lihat daftar pengiriman Tempo (bayar nanti) & jatuh tempo' },
             ],
 
             botLogs: [
