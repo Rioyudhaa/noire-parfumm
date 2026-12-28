@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="SjK4AJsUUHsT5PZpHywXMOUfs2qOIPj3gSaWIViK">
+    <meta name="csrf-token" content="TCsF8J7ZWlCZ09kakUBry5tvl2g94haF7AZdPx2v">
 
     <title>Pembeli — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-DUnPQ44R.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-DUnPQ44R.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-Duwd5b_Z.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-Duwd5b_Z.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -407,24 +407,43 @@
 
     
     <div class="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3">
-        <div class="relative w-full sm:w-[296px]">
-            <svg class="pointer-events-none absolute left-[15px] top-1/2 size-[14px] -translate-y-1/2 text-[#8e8e98]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
-            </svg>
-            <input
-                type="text"
-                x-model="searchQuery"
-                placeholder="Cari nama atau nomor WhatsApp..."
-                class="h-[40px] w-full rounded-full border border-[#0000000a] bg-white pl-[38px] pr-[36px] font-sans text-[13px] text-[#111114] shadow-[0px_2px_12px_0px_#0f0f1408,0px_1px_2px_0px_#0f0f1405] placeholder:text-[#9ca3af] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10 sm:h-[38px] sm:text-[12px]"
-            >
-            <button
-                x-show="searchQuery.length > 0"
-                x-cloak
-                type="button"
-                @click="searchQuery = ''"
-                aria-label="Hapus pencarian"
-                class="absolute right-[10px] top-1/2 flex size-[20px] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#e5e5ec] text-[12px] text-[#111114] hover:bg-[#d6d6e0]"
-            >&times;</button>
+        <div class="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:items-center">
+            <div class="relative w-full sm:w-[296px]">
+                <svg class="pointer-events-none absolute left-[15px] top-1/2 size-[14px] -translate-y-1/2 text-[#8e8e98]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" />
+                </svg>
+                <input
+                    type="text"
+                    x-model="searchQuery"
+                    placeholder="Cari nama atau nomor WhatsApp..."
+                    class="h-[40px] w-full rounded-full border border-[#0000000a] bg-white pl-[38px] pr-[36px] font-sans text-[13px] text-[#111114] shadow-[0px_2px_12px_0px_#0f0f1408,0px_1px_2px_0px_#0f0f1405] placeholder:text-[#9ca3af] focus:outline-none focus:ring-2 focus:ring-[#0e0e11]/10 sm:h-[38px] sm:text-[12px]"
+                >
+                <button
+                    x-show="searchQuery.length > 0"
+                    x-cloak
+                    type="button"
+                    @click="searchQuery = ''"
+                    aria-label="Hapus pencarian"
+                    class="absolute right-[10px] top-1/2 flex size-[20px] -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#e5e5ec] text-[12px] text-[#111114] hover:bg-[#d6d6e0]"
+                >&times;</button>
+            </div>
+
+            <div class="inline-flex self-start items-center gap-[2px] rounded-full border border-[#0000000a] bg-white p-[3px] shadow-[0px_2px_6px_#0f0f1408,0px_1px_1px_#0f0f1405] sm:self-auto">
+                <button
+                    type="button"
+                    @click="receivableFilter = 'all'"
+                    class="cursor-pointer rounded-full px-[12px] py-[6px] font-display text-[11.5px] font-semibold transition"
+                    :class="receivableFilter === 'all' ? 'bg-[#0e0e11] text-white' : 'text-[#8e8e98] hover:text-[#111114]'"
+                    x-text="`Semua (${customers.length})`"
+                ></button>
+                <button
+                    type="button"
+                    @click="receivableFilter = 'unpaid'"
+                    class="cursor-pointer rounded-full px-[12px] py-[6px] font-display text-[11.5px] font-semibold transition"
+                    :class="receivableFilter === 'unpaid' ? 'bg-[#ea580c] text-white' : 'text-[#ea580c] hover:bg-[#fff7ed]'"
+                    x-text="`Ada Piutang (${unpaidCustomerCount})`"
+                ></button>
+            </div>
         </div>
 
         <button
@@ -454,6 +473,26 @@
                     </div>
 
                     <p class="mt-[8px] truncate font-sans text-[12px] font-normal leading-[16px] text-[#8e8e98]" x-text="customer.note"></p>
+
+                    
+                    <template x-if="customer.receivable && customer.receivable.amount > 0">
+                        <div
+                            class="mt-[10px] flex items-center justify-between gap-2 rounded-[14px] border px-[11px] py-[7px]"
+                            :class="customer.receivable.type === 'Tempo'
+                                ? 'border-[#fed7aa] bg-[#fff7ed] text-[#ea580c]'
+                                : 'border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]'"
+                        >
+                            <div class="min-w-0">
+                                <p class="font-sans text-[10.5px] font-bold leading-[14px]" x-text="`Piutang ${customer.receivable.type}: ${formatRp(customer.receivable.amount)}`"></p>
+                                <p class="font-mono text-[9.5px] opacity-80" x-text="`Jatuh tempo ${customer.receivable.dueLabel}`"></p>
+                            </div>
+                            <span
+                                class="shrink-0 rounded-full px-[8px] py-[2px] font-sans text-[9.5px] font-bold"
+                                :class="customer.receivable.type === 'Tempo' ? 'bg-[#ea580c] text-white' : 'bg-[#e5484d] text-white'"
+                                x-text="customer.receivable.type"
+                            ></span>
+                        </div>
+                    </template>
                 </div>
 
                 
@@ -469,13 +508,12 @@
 
                     <div class="mt-[12px] grid grid-cols-2 gap-[8px]">
                         <a
-                            :href="`https://wa.me/${customer.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Halo Kak ' + customer.name + ', terima kasih sudah berbelanja di Noire Parfum!')}`"
+                            :href="`https://wa.me/${customer.phone.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(customer.receivable && customer.receivable.amount > 0 ? 'Halo Kak ' + customer.name + ', kami ingin mengingatkan tagihan ' + customer.receivable.type + ' sebesar ' + formatRp(customer.receivable.amount) + ' (jatuh tempo ' + customer.receivable.dueLabel + ') di Noire Parfum. Terima kasih!' : 'Halo Kak ' + customer.name + ', terima kasih sudah berbelanja di Noire Parfum!')}`"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="flex h-[32px] items-center justify-center rounded-full bg-[#16a34a] font-display text-[11px] font-semibold leading-[16px] text-white transition hover:opacity-90"
-                        >
-                            Chat WA
-                        </a>
+                            x-text="customer.receivable && customer.receivable.amount > 0 ? 'Tagih WA' : 'Chat WA'"
+                        ></a>
                         <button
                             type="button"
                             @click="openHistoryModal(customer)"
@@ -742,8 +780,12 @@
                                             <p class="mt-[1px] font-sans text-[10.5px] text-[#8e8e98]" x-text="inv.meta"></p>
                                         </div>
                                         <span
-                                            class="rounded-full border px-[10px] py-[2px] font-sans text-[10px] font-semibold"
-                                            :class="inv.status === 'Lunas' ? 'border-[#bbf7d0] bg-[#f0fdf4] text-[#16a34a]' : 'border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]'"
+                                            class="shrink-0 rounded-full border px-[10px] py-[2px] font-sans text-[10px] font-semibold"
+                                            :class="inv.status === 'Lunas'
+                                                ? 'border-[#bbf7d0] bg-[#f0fdf4] text-[#16a34a]'
+                                                : (inv.status.startsWith('Tempo')
+                                                    ? 'border-[#fed7aa] bg-[#fff7ed] text-[#ea580c]'
+                                                    : 'border-[#f3b3b3] bg-[#fff5f5] text-[#e5484d]')"
                                             x-text="inv.status"
                                         ></span>
                                     </div>
@@ -875,6 +917,7 @@
     function noireCustomers() {
         return {
             searchQuery: '',
+            receivableFilter: 'all',
             addModalOpen: false,
             historyModalOpen: false,
             activeCustomer: null,
@@ -938,6 +981,7 @@
                     totalSpent: 860000,
                     lastPurchase: '16 Des 2026',
                     favoriteAroma: 'Bergamot Noir',
+                    receivable: { type: 'DP', amount: 650000, dueLabel: '30 Des 2026' },
                     invoices: [
                         {
                             code: 'INV-261216-06',
@@ -963,6 +1007,7 @@
                     totalSpent: 1240000,
                     lastPurchase: '14 Des 2026',
                     favoriteAroma: 'Oud Royale',
+                    receivable: { type: 'DP', amount: 400000, dueLabel: '31 Des 2026' },
                     invoices: [
                         {
                             code: 'INV-261214-04',
@@ -983,12 +1028,23 @@
                     phone: '6281122334455',
                     segment: 'Korporat',
                     joined: 'Des 2026',
-                    orderCount: 1,
+                    orderCount: 2,
                     note: 'Langganan rutin untuk kado korporat',
-                    totalSpent: 815000,
-                    lastPurchase: '13 Des 2026',
-                    favoriteAroma: 'Vanilla Amber',
+                    totalSpent: 1835000,
+                    lastPurchase: '28 Des 2026',
+                    favoriteAroma: 'Oud Royale',
+                    receivable: { type: 'Tempo', amount: 1020000, dueLabel: '4 Jan 2027' },
                     invoices: [
+                        {
+                            code: 'INV-261228-08',
+                            meta: '28 Des 2026 • 10:45 WIB • WhatsApp • Tempo 7 Hari (JT 4 Jan 2027)',
+                            status: 'Tempo (Bayar Nanti)',
+                            total: 1020000,
+                            lines: [
+                                { label: '2x Oud Royale 50ml (NP-ODR-50)', amount: 490000 },
+                                { label: '2x Saffron Elixir 50ml (NP-SFR-50)', amount: 530000 },
+                            ],
+                        },
                         {
                             code: 'INV-261213-03',
                             meta: '13 Des 2026 • 13:50 WIB • Offline • QRIS',
@@ -1052,14 +1108,21 @@
                 },
             ],
 
+            get unpaidCustomerCount() {
+                return this.customers.filter((c) => c.receivable && c.receivable.amount > 0).length;
+            },
+
             get filteredCustomers() {
                 const q = this.searchQuery.trim().toLowerCase();
-                if (!q) return this.customers;
-                return this.customers.filter((c) =>
-                    c.name.toLowerCase().includes(q)
-                    || c.phone.toLowerCase().includes(q)
-                    || c.note.toLowerCase().includes(q)
-                );
+                return this.customers.filter((c) => {
+                    if (this.receivableFilter === 'unpaid' && !(c.receivable && c.receivable.amount > 0)) {
+                        return false;
+                    }
+                    if (!q) return true;
+                    return c.name.toLowerCase().includes(q)
+                        || c.phone.toLowerCase().includes(q)
+                        || c.note.toLowerCase().includes(q);
+                });
             },
 
             get isPhoneValid() {

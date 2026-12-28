@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="SjK4AJsUUHsT5PZpHywXMOUfs2qOIPj3gSaWIViK">
+    <meta name="csrf-token" content="TCsF8J7ZWlCZ09kakUBry5tvl2g94haF7AZdPx2v">
 
     <title>Penjualan (POS) — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-DUnPQ44R.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-DUnPQ44R.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-Duwd5b_Z.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-Duwd5b_Z.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -736,11 +736,21 @@
                             <button
                                 id="pos-method"
                                 type="button"
-                                @click="openDropdown = openDropdown === 'method' ? null : 'method'"
-                                class="flex h-[30px] w-full cursor-pointer items-center justify-between gap-2 rounded-full bg-[#f4f4f6] px-[16px] font-sans text-[12px] font-semibold text-[#111114] transition hover:bg-[#ececf0]"
+                                :disabled="paymentStatus === 'tempo'"
+                                @click="if (paymentStatus !== 'tempo') openDropdown = openDropdown === 'method' ? null : 'method'"
+                                class="flex h-[30px] w-full items-center justify-between gap-2 rounded-full px-[16px] font-sans text-[12px] font-semibold transition"
+                                :class="paymentStatus === 'tempo'
+                                    ? 'cursor-not-allowed bg-[#f4f4f6] text-[#8e8e98] opacity-80'
+                                    : 'cursor-pointer bg-[#f4f4f6] text-[#111114] hover:bg-[#ececf0]'"
                             >
-                                <span class="truncate" x-text="paymentMethod"></span>
-                                <img src="/images/icons/dashboard/chevron-down-sm.svg" alt="" class="block h-[6px] w-[10px] shrink-0 transition-transform" :class="openDropdown === 'method' && 'rotate-180'">
+                                <span class="truncate" x-text="paymentStatus === 'tempo' ? 'Belum Dibayar (Tempo)' : paymentMethod"></span>
+                                <img
+                                    x-show="paymentStatus !== 'tempo'"
+                                    src="/images/icons/dashboard/chevron-down-sm.svg"
+                                    alt=""
+                                    class="block h-[6px] w-[10px] shrink-0 transition-transform"
+                                    :class="openDropdown === 'method' && 'rotate-180'"
+                                >
                             </button>
                             <div
                                 x-show="openDropdown === 'method'"
@@ -1213,7 +1223,7 @@
                                     <template x-if="trx.status === 'dp' || trx.status === 'tempo'">
                                         <button
                                             type="button"
-                                            @click="markPaid(trx.invoice)"
+                                            @click="openSettleModal(trx)"
                                             class="cursor-pointer rounded-full bg-[#0e0e11] px-[11px] py-[5px] font-sans text-[11px] font-semibold leading-[16px] text-white transition hover:opacity-90"
                                         >
                                             Lunasi
@@ -1468,6 +1478,116 @@
             </div>
         </div>
     </div>
+
+    
+    <div
+        x-show="settleModalOpen && activeSettleTrx"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="settleModalOpen = false"
+        @keydown.escape.window="settleModalOpen = false"
+    >
+        <div
+            x-show="settleModalOpen && activeSettleTrx"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="max-h-[92vh] w-full max-w-[420px] overflow-y-auto rounded-[24px] bg-white p-5 shadow-[0px_24px_60px_rgba(14,14,17,0.22)] sm:p-[24px]"
+        >
+            <template x-if="activeSettleTrx">
+                <div>
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <h3 class="font-display text-[16px] font-bold leading-[20px] text-[#111114]">Catat Pembayaran / Pelunasan</h3>
+                            <p class="mt-[2px] font-mono text-[11px] text-[#8e8e98]" x-text="`${activeSettleTrx.invoice} • ${activeSettleTrx.buyer}`"></p>
+                        </div>
+                        <button
+                            type="button"
+                            @click="settleModalOpen = false"
+                            class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                        >&times;</button>
+                    </div>
+
+                    <div class="mt-[14px] rounded-[16px] bg-[#f7f7f9] px-[14px] py-[12px]">
+                        <div class="flex items-center justify-between text-[11px]">
+                            <span class="text-[#8e8e98]">Sisa Tagihan Saat Ini</span>
+                            <span class="font-mono text-[14px] font-bold text-[#ea580c]" x-text="formatRp(activeSettleTrx.remaining || activeSettleTrx.total)"></span>
+                        </div>
+                        <p x-show="activeSettleTrx.dueLabel" class="mt-[4px] font-mono text-[10px] text-[#8e8e98]" x-text="activeSettleTrx.dueLabel"></p>
+                    </div>
+
+                    <div class="mt-[14px] space-y-[12px]">
+                        <div>
+                            <label class="mb-[6px] block font-sans text-[11.5px] font-semibold text-[#111114]">Metode Pembayaran Diterima <span class="text-[#e5484d]">*</span></label>
+                            <div class="grid grid-cols-2 gap-[6px]">
+                                <template x-for="m in ['Transfer BCA', 'QRIS', 'Transfer', 'Cash']" :key="'settle-'+m">
+                                    <button
+                                        type="button"
+                                        @click="settleForm.method = m"
+                                        class="cursor-pointer rounded-full py-[7px] font-display text-[11.5px] font-semibold transition"
+                                        :class="settleForm.method === m ? 'bg-[#0e0e11] text-white' : 'bg-[#f4f4f6] text-[#111114] hover:bg-[#e5e5ec]'"
+                                        x-text="m"
+                                    ></button>
+                                </template>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="mb-[5px] flex items-center justify-between">
+                                <label class="font-sans text-[11.5px] font-semibold text-[#111114]">Nominal Dibayar <span class="text-[#e5484d]">*</span></label>
+                                <button
+                                    type="button"
+                                    @click="settleForm.amount = activeSettleTrx.remaining || activeSettleTrx.total"
+                                    class="cursor-pointer font-sans text-[10.5px] font-semibold text-[#16a34a] hover:underline"
+                                >
+                                    Bayar Penuh
+                                </button>
+                            </div>
+                            <div class="relative flex items-center">
+                                <span class="pointer-events-none absolute left-[14px] font-mono text-[12px] font-bold text-[#111114]">Rp</span>
+                                <input
+                                    type="number"
+                                    min="1"
+                                    :max="activeSettleTrx.remaining || activeSettleTrx.total"
+                                    x-model.number="settleForm.amount"
+                                    class="h-[38px] w-full rounded-[14px] border-[1.5px] border-[#0e0e11] bg-white pl-[36px] pr-[14px] font-mono text-[12.5px] font-bold text-[#111114] focus:outline-none"
+                                >
+                            </div>
+                            <p class="mt-[5px] font-sans text-[10.5px] text-[#8e8e98]">
+                                <span x-show="(Number(settleForm.amount) || 0) >= (activeSettleTrx.remaining || activeSettleTrx.total)" class="font-semibold text-[#16a34a]">Status akan berubah menjadi LUNAS.</span>
+                                <span x-show="(Number(settleForm.amount) || 0) > 0 && (Number(settleForm.amount) || 0) < (activeSettleTrx.remaining || activeSettleTrx.total)" class="font-semibold text-[#ea580c]" x-text="`Cicilan sebagian • Sisa setelah bayar: ${formatRp((activeSettleTrx.remaining || activeSettleTrx.total) - (Number(settleForm.amount) || 0))}`"></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-[18px] flex items-center gap-[8px]">
+                        <button
+                            type="button"
+                            @click="settleModalOpen = false"
+                            class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                        >
+                            Batal
+                        </button>
+                        <button
+                            type="button"
+                            @click="confirmSettle()"
+                            class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#0e0e11] font-display text-[12px] font-bold text-white transition hover:opacity-90"
+                            x-text="(Number(settleForm.amount) || 0) >= (activeSettleTrx.remaining || activeSettleTrx.total) ? 'Konfirmasi Lunas' : 'Simpan Cicilan'"
+                        ></button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </div>
 </div>
         </main>
 
@@ -1567,6 +1687,13 @@
 
             newBuyerModalOpen: false,
             newBuyerName: '',
+
+            settleModalOpen: false,
+            activeSettleTrx: null,
+            settleForm: {
+                method: 'Transfer BCA',
+                amount: 0,
+            },
 
             toast: { show: false, message: '', timer: null },
 
@@ -2053,12 +2180,45 @@
                 this.receiptModalOpen = true;
             },
 
+            openSettleModal(trx) {
+                this.activeSettleTrx = trx;
+                this.settleForm = {
+                    method: 'Transfer BCA',
+                    amount: trx.remaining || trx.total,
+                };
+                this.settleModalOpen = true;
+            },
+
+            confirmSettle() {
+                if (!this.activeSettleTrx) return;
+                const trx = this.transactions.find((t) => t.invoice === this.activeSettleTrx.invoice);
+                if (!trx) return;
+                const pay = Math.max(0, Math.round(Number(this.settleForm.amount) || 0));
+                const currentRemaining = trx.remaining || trx.total;
+                if (pay <= 0) {
+                    this.notify('Masukkan nominal pembayaran minimal Rp 1');
+                    return;
+                }
+                if (pay >= currentRemaining) {
+                    trx.status = 'lunas';
+                    trx.remaining = 0;
+                    trx.method = `${this.settleForm.method} (Pelunasan)`;
+                    trx.dueLabel = '';
+                    this.notify(`Tagihan ${trx.invoice} lunas via ${this.settleForm.method}`);
+                } else {
+                    trx.remaining = currentRemaining - pay;
+                    trx.status = 'dp';
+                    trx.method = `${this.settleForm.method} (Cicilan)`;
+                    this.notify(`Cicilan ${this.formatRp(pay)} dicatat • Sisa ${this.formatRp(trx.remaining)}`);
+                }
+                this.settleModalOpen = false;
+                this.activeSettleTrx = null;
+            },
+
             markPaid(invoice) {
                 const trx = this.transactions.find((t) => t.invoice === invoice);
                 if (!trx) return;
-                trx.status = 'lunas';
-                trx.remaining = 0;
-                this.notify(`Tagihan ${invoice} berhasil dilunasi`);
+                this.openSettleModal(trx);
             },
 
             voidTransaction(invoice) {
