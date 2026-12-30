@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="TCsF8J7ZWlCZ09kakUBry5tvl2g94haF7AZdPx2v">
+    <meta name="csrf-token" content="ZvMgb6SSDkAcXDyfvGlpx7CXaFi2fZRhACbRk2eW">
 
     <title>Inventori — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-Duwd5b_Z.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-Duwd5b_Z.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-VTODGJmD.css" /><link rel="modulepreload" as="script" href="/build/assets/app-B8yOKB4r.js" /><link rel="stylesheet" href="/build/assets/app-VTODGJmD.css" /><script type="module" src="/build/assets/app-B8yOKB4r.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -266,16 +266,16 @@
                     x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
                     class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
                 >
-                    <a
-                        href="/bot-sistem"
-                        data-noire-pjax
-                        @click="profileMenuOpen = false"
-                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
-                    >
-                        <span>Bot &amp; Pengaturan</span>
-                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
-                    </a>
-                    <button
+                                            <a
+                            href="/bot-sistem"
+                            data-noire-pjax
+                            @click="profileMenuOpen = false"
+                            class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                        >
+                            <span>Bot &amp; Pengaturan</span>
+                            <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                        </a>
+                                        <button
                         type="button"
                         @click="profileMenuOpen = false; logoutModalOpen = true"
                         class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
@@ -367,17 +367,17 @@
                     Pembeli
                 </a>
                         <div class="my-1 border-t border-[#0000000a]"></div>
-            <a
-                href="/bot-sistem"
-                data-noire-mobile-nav
-                data-nav-path="/bot-sistem"
-                @click="mobileMenuOpen = false"
-                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
-            >
-                <span>Bot &amp; Pengaturan</span>
-                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
-            </a>
-            <button
+                            <a
+                    href="/bot-sistem"
+                    data-noire-mobile-nav
+                    data-nav-path="/bot-sistem"
+                    @click="mobileMenuOpen = false"
+                    class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    <span>Bot &amp; Pengaturan</span>
+                    <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                </a>
+                        <button
                 type="button"
                 @click="mobileMenuOpen = false; logoutModalOpen = true"
                 class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
@@ -1760,12 +1760,14 @@
                     >
                         Batal
                     </button>
-                    <a
-                        href="/login"
-                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
-                    >
-                        Ya, Keluar
-                    </a>
+                    <form method="POST" action="/logout" class="flex-1">
+                        <input type="hidden" name="_token" value="ZvMgb6SSDkAcXDyfvGlpx7CXaFi2fZRhACbRk2eW" autocomplete="off">                        <button
+                            type="submit"
+                            class="inline-flex h-[38px] w-full cursor-pointer items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                        >
+                            Ya, Keluar
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>
@@ -1828,86 +1830,33 @@
 
             toast: { show: false, message: '', timer: null },
 
-            products: [
-                { sku: 'NP-ODR-50', name: 'Oud Royale', ml: 50, category: 'Unisex', price: 245000, hpp: 118000, stock: 3, minStock: 8, notes: 'Oud, Saffron, Amberwood' },
-                { sku: 'NP-ODR-100', name: 'Oud Royale', ml: 100, category: 'Unisex', price: 385000, hpp: 185000, stock: 12, minStock: 5, notes: 'Oud, Saffron, Amberwood' },
-                { sku: 'NP-VLR-30', name: 'Velvet Rose', ml: 30, category: 'Women', price: 155000, hpp: 72000, stock: 18, minStock: 8, notes: 'Damask Rose, Peony, Musk' },
-                { sku: 'NP-VLR-50', name: 'Velvet Rose', ml: 50, category: 'Women', price: 225000, hpp: 106000, stock: 2, minStock: 7, notes: 'Damask Rose, Peony, Musk' },
-                { sku: 'NP-BGN-50', name: 'Bergamot Noir', ml: 50, category: 'Men', price: 215000, hpp: 102000, stock: 15, minStock: 6, notes: 'Bergamot, Black Pepper, Vetiver' },
-                { sku: 'NP-VNA-30', name: 'Vanilla Amber', ml: 30, category: 'Women', price: 145000, hpp: 68000, stock: 22, minStock: 8, notes: 'Madagascar Vanilla, Tonka, Amber' },
-                { sku: 'NP-VNA-100', name: 'Vanilla Amber', ml: 100, category: 'Women', price: 325000, hpp: 155000, stock: 9, minStock: 5, notes: 'Madagascar Vanilla, Tonka, Amber' },
-                { sku: 'NP-CDM-50', name: 'Cedar Mist', ml: 50, category: 'Men', price: 205000, hpp: 96000, stock: 4, minStock: 7, notes: 'Atlas Cedar, Sea Salt, Sage' },
-                { sku: 'NP-WMK-30', name: 'White Musk', ml: 30, category: 'Unisex', price: 150000, hpp: 70000, stock: 19, minStock: 8, notes: 'White Musk, Jasmine, Cotton' },
-                { sku: 'NP-SFR-50', name: 'Saffron Elixir', ml: 50, category: 'Unisex', price: 265000, hpp: 128000, stock: 11, minStock: 5, notes: 'Saffron, Leather, Cedarwood' },
-            ],
+            products: JSON.parse('[{\u0022id\u0022:10,\u0022sku\u0022:\u0022NP-SFR-50\u0022,\u0022name\u0022:\u0022Saffron Elixir\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:265000,\u0022hpp\u0022:128000,\u0022stock\u0022:11,\u0022minStock\u0022:5,\u0022notes\u0022:\u0022Saffron, Jasmine, Ambergris\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:9,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022name\u0022:\u0022White Musk\u0022,\u0022ml\u0022:30,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:150000,\u0022hpp\u0022:70000,\u0022stock\u0022:19,\u0022minStock\u0022:6,\u0022notes\u0022:\u0022Clean Skin Musk, Cotton Blossom\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:8,\u0022sku\u0022:\u0022NP-CDM-50\u0022,\u0022name\u0022:\u0022Cedar Mist\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Men\u0022,\u0022price\u0022:205000,\u0022hpp\u0022:96000,\u0022stock\u0022:4,\u0022minStock\u0022:6,\u0022notes\u0022:\u0022Atlas Cedarwood, Cypress, Sea Salt\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:7,\u0022sku\u0022:\u0022NP-VNA-100\u0022,\u0022name\u0022:\u0022Vanilla Amber\u0022,\u0022ml\u0022:100,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:325000,\u0022hpp\u0022:155000,\u0022stock\u0022:9,\u0022minStock\u0022:5,\u0022notes\u0022:\u0022Warm gourmand 100ml\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:6,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022name\u0022:\u0022Vanilla Amber\u0022,\u0022ml\u0022:30,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:145000,\u0022hpp\u0022:68000,\u0022stock\u0022:22,\u0022minStock\u0022:6,\u0022notes\u0022:\u0022Madagascar Vanilla, Tonka Bean, Amber\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:5,\u0022sku\u0022:\u0022NP-BGN-50\u0022,\u0022name\u0022:\u0022Bergamot Noir\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Men\u0022,\u0022price\u0022:215000,\u0022hpp\u0022:102000,\u0022stock\u0022:15,\u0022minStock\u0022:6,\u0022notes\u0022:\u0022Calabrian Bergamot, Black Pepper, Vetiver\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:4,\u0022sku\u0022:\u0022NP-VLR-50\u0022,\u0022name\u0022:\u0022Velvet Rose\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:225000,\u0022hpp\u0022:106000,\u0022stock\u0022:2,\u0022minStock\u0022:7,\u0022notes\u0022:\u0022Best seller floral elegan\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:3,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022name\u0022:\u0022Velvet Rose\u0022,\u0022ml\u0022:30,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:155000,\u0022hpp\u0022:72000,\u0022stock\u0022:18,\u0022minStock\u0022:6,\u0022notes\u0022:\u0022Turkish Rose, Peony, White Musk\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:2,\u0022sku\u0022:\u0022NP-ODR-100\u0022,\u0022name\u0022:\u0022Oud Royale\u0022,\u0022ml\u0022:100,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:385000,\u0022hpp\u0022:185000,\u0022stock\u0022:12,\u0022minStock\u0022:5,\u0022notes\u0022:\u0022Signature Oud Royale ukuran 100ml\u0022,\u0022autoPush\u0022:true},{\u0022id\u0022:1,\u0022sku\u0022:\u0022NP-ODR-50\u0022,\u0022name\u0022:\u0022Oud Royale\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:245000,\u0022hpp\u0022:118000,\u0022stock\u0022:3,\u0022minStock\u0022:8,\u0022notes\u0022:\u0022Top: Saffron, Bergamot • Base: Oud, Amberwood\u0022,\u0022autoPush\u0022:true}]'),
 
-            restockHistory: [
-                { variant: 'Vanilla Amber 30ml', po: 'PO-2612-07', sku: 'NP-VNA-30', date: '15 Des 2026', qty: 25, total: 1700000, unitPrice: 68000 },
-                { variant: 'White Musk 30ml', po: 'PO-2612-06', sku: 'NP-WMK-30', date: '11 Des 2026', qty: 20, total: 1400000, unitPrice: 70000 },
-                { variant: 'Velvet Rose 30ml', po: 'PO-2612-05', sku: 'NP-VLR-30', date: '08 Des 2026', qty: 20, total: 1440000, unitPrice: 72000 },
-                { variant: 'Bergamot Noir 50ml', po: 'PO-2612-04', sku: 'NP-BGN-50', date: '02 Des 2026', qty: 20, total: 2040000, unitPrice: 102000 },
-            ],
+            restockHistory: JSON.parse('[{\u0022variant\u0022:\u0022White Musk 30ml\u0022,\u0022po\u0022:\u0022PO-2612-06\u0022,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022date\u0022:\u002211 Des 2026\u0022,\u0022qty\u0022:20,\u0022total\u0022:1400000,\u0022unitPrice\u0022:70000}]'),
 
-            mutations: [
-                { time: '17 Des 14:22', variant: 'Oud Royale 50ml', sku: 'NP-ODR-50', typeGroup: 'Webhook API', typeLabel: 'Webhook API', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261217-07', delta: -1, balance: 3, pic: 'TikTok API' },
-                { time: '16 Des 17:05', variant: 'Cedar Mist 50ml', sku: 'NP-CDM-50', typeGroup: 'Penjualan POS', typeLabel: 'POS Offline', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261216-06', delta: -2, balance: 4, pic: 'Sari Dewi' },
-                { time: '15 Des 15:10', variant: 'Vanilla Amber 30', sku: 'NP-VNA-30', typeGroup: 'Restock', typeLabel: 'Restock', badgeClass: 'bg-[#f0fdf4] text-[#16a34a]', ref: 'PO-2612-07', delta: 25, balance: 22, pic: 'Dimas P.' },
-                { time: '14 Des 16:18', variant: 'Velvet Rose 50ml', sku: 'NP-VLR-50', typeGroup: 'Penjualan POS', typeLabel: 'POS WA', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261214-04', delta: -3, balance: 2, pic: 'Ibu Caca' },
-                { time: '13 Des 13:50', variant: 'Vanilla Amber 100', sku: 'NP-VNA-100', typeGroup: 'Penjualan POS', typeLabel: 'POS Offline', badgeClass: 'bg-[#f4f4f6] text-[#111114]', ref: 'INV-261213-03', delta: -2, balance: 9, pic: 'Sari Dewi' },
-                { time: '12 Des 09:30', variant: 'Velvet Rose 50ml', sku: 'NP-VLR-50', typeGroup: 'Opname', typeLabel: 'Opname', badgeClass: 'bg-[#fff7ed] text-[#ea580c]', ref: 'OPN-2612-02', delta: 1, balance: 5, pic: 'Ibu Caca' },
-                { time: '11 Des 11:00', variant: 'White Musk 30ml', sku: 'NP-WMK-30', typeGroup: 'Restock', typeLabel: 'Restock', badgeClass: 'bg-[#f0fdf4] text-[#16a34a]', ref: 'PO-2612-06', delta: 20, balance: 19, pic: 'Dimas P.' },
-            ],
+            mutations: JSON.parse('[{\u0022time\u0022:\u002228 Des 23:13\u0022,\u0022variant\u0022:\u0022White Musk 30ml\u0022,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-09\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:18,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 23:11\u0022,\u0022variant\u0022:\u0022Velvet Rose 30ml\u0022,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-07\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:16,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 23:10\u0022,\u0022variant\u0022:\u0022Vanilla Amber 30ml\u0022,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-06\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:19,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 23:10\u0022,\u0022variant\u0022:\u0022Vanilla Amber 30ml\u0022,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-05\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:20,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 23:07\u0022,\u0022variant\u0022:\u0022Vanilla Amber 30ml\u0022,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-04\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:21,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 23:06\u0022,\u0022variant\u0022:\u0022Velvet Rose 30ml\u0022,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-03\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:17,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 23:05\u0022,\u0022variant\u0022:\u0022Oud Royale 100ml\u0022,\u0022sku\u0022:\u0022NP-ODR-100\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-02\u0022,\u0022delta\u0022:-1,\u0022balance\u0022:11,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002228 Des 10:45\u0022,\u0022variant\u0022:\u0022Oud Royale 50ml\u0022,\u0022sku\u0022:\u0022NP-ODR-50\u0022,\u0022typeGroup\u0022:\u0022Penjualan\u0022,\u0022typeLabel\u0022:\u0022Penjualan\u0022,\u0022badgeClass\u0022:\u0022bg-[#fff5f5] text-[#e5484d]\u0022,\u0022ref\u0022:\u0022INV-261228-08\u0022,\u0022delta\u0022:-2,\u0022balance\u0022:3,\u0022pic\u0022:\u0022Ibu Caca\u0022},{\u0022time\u0022:\u002211 Des 11:00\u0022,\u0022variant\u0022:\u0022White Musk 30ml\u0022,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022typeGroup\u0022:\u0022Restock\u0022,\u0022typeLabel\u0022:\u0022Restock\u0022,\u0022badgeClass\u0022:\u0022bg-[#f0fdf4] text-[#16a34a]\u0022,\u0022ref\u0022:\u0022PO-2612-06\u0022,\u0022delta\u0022:20,\u0022balance\u0022:19,\u0022pic\u0022:\u0022Dimas Pratama\u0022}]'),
 
-            auditLogs: [
-                {
-                    id: 'AUD-2026-003',
-                    initials: 'IC',
-                    actorName: 'Ibu Caca',
-                    actor: 'Ibu Caca (Owner)',
-                    title: 'Perubahan Harga Jual & Batas Stok Minimum',
-                    module: 'Master Produk',
-                    moduleClass: 'bg-[#e5e5ec] text-[#111114]',
-                    target: 'NP-ODR-50 • Oud Royale 50ml',
-                    timestamp: '17 Des 2026 • 10:14 WIB',
-                    chips: [
-                        { label: 'Harga Jual:', before: 'Rp 235.000', after: 'Rp 245.000', highlight: 'green' },
-                        { label: 'Batas Min Stok:', before: '6 pcs', after: '8 pcs', highlight: 'green' },
-                    ],
-                    meta: 'IP 103.144.22.18 • Web Dashboard',
-                },
-                {
-                    id: 'AUD-2026-002',
-                    initials: 'DP',
-                    actorName: 'Dimas Pratama',
-                    actor: 'Dimas Pratama (Admin Gudang)',
-                    title: 'Pencatatan Barang Masuk (Restock PO-2612-07)',
-                    module: 'Barang Masuk',
-                    moduleClass: 'bg-[#f0fdf4] text-[#16a34a]',
-                    target: 'NP-VNA-30 • Vanilla Amber 30ml',
-                    timestamp: '15 Des 2026 • 15:10 WIB',
-                    chips: [
-                        { label: 'Stok Tersedia:', before: '0 pcs', after: '25 pcs (+25)', highlight: 'green' },
-                        { label: 'HPP Avg:', before: 'Rp 70.000', after: 'Rp 68.000', highlight: 'green' },
-                    ],
-                    meta: 'IP 103.144.22.19 • Auto-Push ke 2 Marketplace (Sukses)',
-                },
-                {
-                    id: 'AUD-2026-001',
-                    initials: 'IC',
-                    actorName: 'Ibu Caca',
-                    actor: 'Ibu Caca (Owner)',
-                    title: 'Penyesuaian Stock Opname Fisik (OPN-2612-02)',
-                    module: 'Stock Opname',
-                    moduleClass: 'bg-[#fff7ed] text-[#ea580c]',
-                    target: 'NP-VLR-50 • Velvet Rose 50ml',
-                    timestamp: '12 Des 2026 • 09:30 WIB',
-                    chips: [
-                        { label: 'Stok Sistem:', before: '4 pcs', after: '5 pcs (+1)', highlight: 'green' },
-                        { label: 'Alasan:', before: '', after: '1 botol cadangan ditemukan di rak display', highlight: 'dark' },
-                    ],
-                    meta: 'IP 103.144.22.18 • Diverifikasi Owner',
-                },
-            ],
+            auditLogs: JSON.parse('[{\u0022id\u0022:\u0022AUD-2026-009\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Penambahan Data Pembeli Baru\u0022,\u0022module\u0022:\u0022Pembeli\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022Ananda saputraa (Retail)\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:16 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u00226281288904412\u0022,\u0022label\u0022:\u0022WhatsApp:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-008\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Transaksi Penjualan Lunas\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-09 • Siti Rahmawati\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:13 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 150.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022LUNAS\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-007\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Transaksi Penjualan Lunas\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-07 • Dinda Permata\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:11 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 155.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022LUNAS\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-006\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Transaksi Penjualan Lunas\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-06 • Dinda Permata\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:10 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 145.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022LUNAS\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-005\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Transaksi Penjualan Lunas\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-05 • Dinda Permata\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:10 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 145.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022LUNAS\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-004\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Pengiriman Tempo (Bayar Nanti)\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-04 • Budi Santoso\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:07 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 145.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022TEMPO\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-003\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Transaksi Penjualan Lunas\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-03 • Raka Pratama\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:06 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 155.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022LUNAS\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-002\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Transaksi Penjualan Lunas\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-02 • Raka Pratama\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 23:05 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u0022Rp 385.000\u0022,\u0022label\u0022:\u0022Total:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022dark\u0022},{\u0022after\u0022:\u0022LUNAS\u0022,\u0022label\u0022:\u0022Status:\u0022,\u0022before\u0022:\u0022\u0022,\u0022highlight\u0022:\u0022green\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022},{\u0022id\u0022:\u0022AUD-2026-001\u0022,\u0022initials\u0022:\u0022IC\u0022,\u0022actorName\u0022:\u0022Ibu Caca\u0022,\u0022actor\u0022:\u0022Ibu Caca (Owner)\u0022,\u0022title\u0022:\u0022Pengiriman Tempo (Bayar Nanti)\u0022,\u0022module\u0022:\u0022Penjualan\u0022,\u0022moduleClass\u0022:\u0022bg-[#e5e5ec] text-[#111114]\u0022,\u0022target\u0022:\u0022INV-261228-08 • Budi Santoso\u0022,\u0022timestamp\u0022:\u002228 Des 2026 • 10:45 WIB\u0022,\u0022chips\u0022:[{\u0022after\u0022:\u00224 Jan 2027 (Rp 1.020.000)\u0022,\u0022label\u0022:\u0022Jatuh Tempo:\u0022,\u0022before\u0022:\u0022\u0022}],\u0022meta\u0022:\u0022Web Dashboard • MySQL Audit\u0022}]'),
+
+            async apiRequest(url, method, payload) {
+                const token = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+                const res = await fetch(url, {
+                    method,
+                    credentials: 'same-origin',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json',
+                        'X-CSRF-TOKEN': token,
+                    },
+                    body: JSON.stringify(payload),
+                });
+                const data = await res.json().catch(() => ({}));
+                if (!res.ok) {
+                    const firstErr = data.errors ? Object.values(data.errors)[0]?.[0] : null;
+                    throw new Error(firstErr || data.message || `Gagal menyimpan (${res.status})`);
+                }
+                return data;
+            },
 
             get filteredProducts() {
                 const q = this.searchQuery.trim().toLowerCase();
@@ -2055,7 +2004,7 @@
                 this.productForm.sku = `NP-${code}-${ml}`;
             },
 
-            saveProduct(keepOpen) {
+            async saveProduct(keepOpen) {
                 const sku = this.productForm.sku.trim().toUpperCase();
                 const name = this.productForm.name.trim();
                 const ml = Math.round(Number(this.productForm.ml) || 0);
@@ -2068,184 +2017,115 @@
                     return;
                 }
 
-                if (this.editingSku) {
-                    const target = this.products.find((p) => p.sku === this.editingSku);
-                    if (target) {
-                        const oldPrice = target.price;
-                        const oldMin = target.minStock;
-                        target.name = name;
-                        target.ml = ml;
-                        target.category = this.productForm.category;
-                        target.price = Number(this.productForm.price) || 0;
-                        target.hpp = Number(this.productForm.hpp) || 0;
-                        target.stock = Number(this.productForm.stock) || 0;
-                        target.minStock = Number(this.productForm.minStock) || 1;
-                        target.notes = this.productForm.notes;
+                const payload = {
+                    sku,
+                    name,
+                    ml,
+                    category: this.productForm.category,
+                    price: Math.round(Number(this.productForm.price) || 0),
+                    hpp: Math.round(Number(this.productForm.hpp) || 0),
+                    stock: Math.round(Number(this.productForm.stock) || 0),
+                    minStock: Math.round(Number(this.productForm.minStock) || 1),
+                    notes: this.productForm.notes || '',
+                    autoPush: !!this.productForm.autoPush,
+                };
 
-                        this.pushAuditLog(
-                            'Perubahan Data Master Produk',
-                            'Master Produk',
-                            'bg-[#e5e5ec] text-[#111114]',
-                            `${target.sku} • ${target.name} ${target.ml}ml`,
-                            [
-                                { label: 'Harga Jual:', before: this.formatRp(oldPrice), after: this.formatRp(target.price), highlight: 'green' },
-                                { label: 'Batas Min Stok:', before: `${oldMin} pcs`, after: `${target.minStock} pcs`, highlight: 'green' },
-                            ]
-                        );
-                    }
-                    this.productModalOpen = false;
-                    this.notify(`Perubahan ${sku} berhasil disimpan`);
-                } else {
-                    if (this.products.some((p) => p.sku === sku)) {
-                        this.notify(`SKU ${sku} sudah terdaftar di Master Produk`);
-                        return;
-                    }
-                    const newProd = {
-                        sku,
-                        name,
-                        ml,
-                        category: this.productForm.category,
-                        price: Number(this.productForm.price) || 0,
-                        hpp: Number(this.productForm.hpp) || 0,
-                        stock: Number(this.productForm.stock) || 0,
-                        minStock: Number(this.productForm.minStock) || 1,
-                        notes: this.productForm.notes,
-                    };
-                    this.products.unshift(newProd);
-                    this.pushAuditLog(
-                        'Penambahan Varian Produk Baru',
-                        'Master Produk',
-                        'bg-[#e5e5ec] text-[#111114]',
-                        `${newProd.sku} • ${newProd.name} ${newProd.ml}ml`,
-                        [
-                            { label: 'Stok Awal:', before: '', after: `${newProd.stock} pcs`, highlight: 'green' },
-                            { label: 'Harga Jual:', before: '', after: this.formatRp(newProd.price), highlight: 'dark' },
-                        ]
-                    );
-                    this.notify(`Produk ${newProd.name} (${sku}) berhasil ditambahkan`);
-                    if (keepOpen) {
-                        this.productForm.name = '';
-                        this.productForm.sku = '';
-                    } else {
+                try {
+                    if (this.editingSku) {
+                        const target = this.products.find((p) => p.sku === this.editingSku);
+                        if (!target?.id) return;
+                        const data = await this.apiRequest(`/inventori/products/${target.id}`, 'PUT', payload);
+                        Object.assign(target, data.product);
+                        if (data.auditLog) this.auditLogs.unshift(data.auditLog);
                         this.productModalOpen = false;
+                        this.notify(`Perubahan ${sku} berhasil disimpan ke database`);
+                    } else {
+                        const data = await this.apiRequest('\/inventori\/products', 'POST', payload);
+                        this.products.unshift(data.product);
+                        if (data.mutation) this.mutations.unshift(data.mutation);
+                        if (data.auditLog) this.auditLogs.unshift(data.auditLog);
+                        this.notify(`Produk ${data.product.name} (${data.product.sku}) tersimpan ke database`);
+                        if (keepOpen) {
+                            this.productForm.name = '';
+                            this.productForm.sku = '';
+                        } else {
+                            this.productModalOpen = false;
+                        }
                     }
+                } catch (err) {
+                    this.notify(err.message);
                 }
             },
 
-            confirmCsvImport() {
-                let imported = 0;
-                this.csvPreviewRows.forEach((row) => {
-                    if (row.valid && !this.products.some((p) => p.sku === row.sku)) {
-                        this.products.push({
-                            sku: row.sku,
-                            name: row.name,
-                            ml: row.ml,
-                            category: row.category,
-                            price: row.price,
-                            hpp: row.hpp,
-                            stock: row.stock,
-                            minStock: row.minStock,
-                            notes: 'Imported via CSV',
-                        });
-                        row.valid = false;
-                        imported++;
-                    }
-                });
-                this.csvModalOpen = false;
-                if (imported > 0) {
-                    this.notify(`${imported} produk valid dari CSV berhasil diimpor`);
-                } else {
-                    this.notify('Semua SKU valid dari CSV sudah diimpor');
+            async confirmCsvImport() {
+                const validRows = this.csvPreviewRows.filter((row) => row.valid && !this.products.some((p) => p.sku === row.sku));
+                if (validRows.length === 0) {
+                    this.csvModalOpen = false;
+                    this.notify('Semua SKU valid dari CSV sudah terdaftar');
+                    return;
+                }
+                try {
+                    const data = await this.apiRequest('\/inventori\/products\/import', 'POST', { rows: validRows });
+                    (data.products || []).forEach((prod) => {
+                        this.products.unshift(prod);
+                        const match = this.csvPreviewRows.find((r) => r.sku === prod.sku);
+                        if (match) match.valid = false;
+                    });
+                    if (data.auditLog) this.auditLogs.unshift(data.auditLog);
+                    this.csvModalOpen = false;
+                    this.notify(`${data.importedCount} produk valid dari CSV berhasil disimpan ke database`);
+                } catch (err) {
+                    this.notify(err.message);
                 }
             },
 
-            submitRestock() {
-                const qty = Number(this.restockForm.qty) || 0;
+            async submitRestock() {
+                const qty = Math.round(Number(this.restockForm.qty) || 0);
                 if (qty <= 0) {
                     this.notify('Jumlah masuk harus minimal 1 pcs');
                     return;
                 }
                 const p = this.restockProduct;
-                const oldStock = p.stock;
-                const oldHpp = p.hpp;
-                const newHpp = this.restockNewHpp;
-                const totalCost = this.restockTotalCost;
-                const poCode = (this.restockForm.note.split('•')[0] || 'PO-2612-08').trim();
+                if (!p) return;
 
-                p.stock = oldStock + qty;
-                p.hpp = newHpp;
-
-                this.restockHistory.unshift({
-                    variant: `${p.name} ${p.ml}ml`,
-                    po: poCode,
-                    sku: p.sku,
-                    date: '17 Des 2026',
-                    qty,
-                    total: totalCost,
-                    unitPrice: Number(this.restockForm.buyPrice) || 0,
-                });
-
-                this.mutations.unshift({
-                    time: '17 Des 16:50',
-                    variant: `${p.name} ${p.ml}ml`,
-                    sku: p.sku,
-                    typeGroup: 'Restock',
-                    typeLabel: 'Restock',
-                    badgeClass: 'bg-[#f0fdf4] text-[#16a34a]',
-                    ref: poCode,
-                    delta: qty,
-                    balance: p.stock,
-                    pic: 'Ibu Caca',
-                });
-
-                this.pushAuditLog(
-                    `Pencatatan Barang Masuk (${poCode})`,
-                    'Barang Masuk',
-                    'bg-[#f0fdf4] text-[#16a34a]',
-                    `${p.sku} • ${p.name} ${p.ml}ml`,
-                    [
-                        { label: 'Stok Tersedia:', before: `${oldStock} pcs`, after: `${p.stock} pcs (+${qty})`, highlight: 'green' },
-                        { label: 'HPP Avg:', before: this.formatRp(oldHpp), after: this.formatRp(newHpp), highlight: 'green' },
-                    ]
-                );
-
-                this.notify(`Restock +${qty} pcs ${p.name} disimpan & stok di-push ke Marketplace`);
+                try {
+                    const data = await this.apiRequest('\/inventori\/restock', 'POST', {
+                        sku: p.sku,
+                        qty,
+                        buyPrice: Math.round(Number(this.restockForm.buyPrice) || 0),
+                        note: this.restockForm.note || '',
+                    });
+                    Object.assign(p, data.product);
+                    if (data.restockEntry) this.restockHistory.unshift(data.restockEntry);
+                    if (data.mutation) this.mutations.unshift(data.mutation);
+                    if (data.auditLog) this.auditLogs.unshift(data.auditLog);
+                    this.notify(`Restock +${qty} pcs ${p.name} tersimpan ke database`);
+                } catch (err) {
+                    this.notify(err.message);
+                }
             },
 
-            submitOpname() {
+            async submitOpname() {
                 const p = this.opnameProduct;
+                if (!p) return;
                 const oldStock = p.stock;
-                const actual = Math.max(0, Number(this.opnameForm.actualStock) || 0);
-                const diff = actual - oldStock;
-                const refCode = `OPN-2612-0${this.auditLogs.length + 1}`;
+                const actual = Math.max(0, Math.round(Number(this.opnameForm.actualStock) || 0));
 
-                p.stock = actual;
-
-                this.mutations.unshift({
-                    time: '17 Des 16:52',
-                    variant: `${p.name} ${p.ml}ml`,
-                    sku: p.sku,
-                    typeGroup: 'Opname',
-                    typeLabel: 'Opname',
-                    badgeClass: 'bg-[#fff7ed] text-[#ea580c]',
-                    ref: refCode,
-                    delta: diff,
-                    balance: actual,
-                    pic: 'Ibu Caca',
-                });
-
-                this.pushAuditLog(
-                    `Penyesuaian ${this.opnameForm.reason} (${refCode})`,
-                    'Stock Opname',
-                    'bg-[#fff7ed] text-[#ea580c]',
-                    `${p.sku} • ${p.name} ${p.ml}ml`,
-                    [
-                        { label: 'Stok Sistem:', before: `${oldStock} pcs`, after: `${actual} pcs (${diff >= 0 ? '+' : ''}${diff})`, highlight: 'green' },
-                        { label: 'Alasan:', before: '', after: this.opnameForm.note || this.opnameForm.reason, highlight: 'dark' },
-                    ]
-                );
-
-                this.notify(`Penyesuaian stok ${p.sku} (${diff >= 0 ? '+' : ''}${diff} pcs) tercatat di Audit Log`);
+                try {
+                    const data = await this.apiRequest('\/inventori\/opname', 'POST', {
+                        sku: p.sku,
+                        actualStock: actual,
+                        reason: this.opnameForm.reason,
+                        note: this.opnameForm.note || '',
+                    });
+                    Object.assign(p, data.product);
+                    if (data.mutation) this.mutations.unshift(data.mutation);
+                    if (data.auditLog) this.auditLogs.unshift(data.auditLog);
+                    const diff = actual - oldStock;
+                    this.notify(`Penyesuaian stok ${p.sku} (${diff >= 0 ? '+' : ''}${diff} pcs) tersimpan di database`);
+                } catch (err) {
+                    this.notify(err.message);
+                }
             },
 
             pushAuditLog(title, module, moduleClass, target, chips) {
@@ -2323,5 +2203,30 @@
     }
 </script>
     </div>
+<script>
+(function () {
+    document.addEventListener('submit', function (e) {
+        var form = e.target;
+        if (!form || !form.getAttribute) return;
+        var action = (form.getAttribute('action') || '').replace(window.location.origin, '');
+        if (action === '/login' || action.endsWith('/login')) {
+            e.preventDefault();
+            var emailEl = form.querySelector('input[name="email"]');
+            var email = (emailEl ? emailEl.value : '').trim().toLowerCase();
+            var allowed = ['caca@noireparfum.id', 'admin@noireparfum.id'];
+            if (allowed.indexOf(email) === -1) {
+                alert('Akses demo hanya tersedia untuk akun Owner (caca@noireparfum.id) dan Admin (admin@noireparfum.id).');
+                return;
+            }
+            try { sessionStorage.setItem('noire_demo_role', email === 'caca@noireparfum.id' ? 'owner' : 'admin'); } catch (_) {}
+            setTimeout(function () { window.location.href = '/dashboard'; }, 180);
+        } else if (action === '/logout' || action.endsWith('/logout')) {
+            e.preventDefault();
+            try { sessionStorage.removeItem('noire_demo_role'); } catch (_) {}
+            window.location.href = '/login';
+        }
+    }, true);
+})();
+</script>
 </body>
 </html>

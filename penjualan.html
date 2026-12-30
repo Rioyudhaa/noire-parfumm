@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="TCsF8J7ZWlCZ09kakUBry5tvl2g94haF7AZdPx2v">
+    <meta name="csrf-token" content="ZvMgb6SSDkAcXDyfvGlpx7CXaFi2fZRhACbRk2eW">
 
     <title>Penjualan (POS) — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-Duwd5b_Z.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-Duwd5b_Z.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-VTODGJmD.css" /><link rel="modulepreload" as="script" href="/build/assets/app-B8yOKB4r.js" /><link rel="stylesheet" href="/build/assets/app-VTODGJmD.css" /><script type="module" src="/build/assets/app-B8yOKB4r.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -266,16 +266,16 @@
                     x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
                     class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
                 >
-                    <a
-                        href="/bot-sistem"
-                        data-noire-pjax
-                        @click="profileMenuOpen = false"
-                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
-                    >
-                        <span>Bot &amp; Pengaturan</span>
-                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
-                    </a>
-                    <button
+                                            <a
+                            href="/bot-sistem"
+                            data-noire-pjax
+                            @click="profileMenuOpen = false"
+                            class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                        >
+                            <span>Bot &amp; Pengaturan</span>
+                            <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                        </a>
+                                        <button
                         type="button"
                         @click="profileMenuOpen = false; logoutModalOpen = true"
                         class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
@@ -367,17 +367,17 @@
                     Pembeli
                 </a>
                         <div class="my-1 border-t border-[#0000000a]"></div>
-            <a
-                href="/bot-sistem"
-                data-noire-mobile-nav
-                data-nav-path="/bot-sistem"
-                @click="mobileMenuOpen = false"
-                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
-            >
-                <span>Bot &amp; Pengaturan</span>
-                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
-            </a>
-            <button
+                            <a
+                    href="/bot-sistem"
+                    data-noire-mobile-nav
+                    data-nav-path="/bot-sistem"
+                    @click="mobileMenuOpen = false"
+                    class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    <span>Bot &amp; Pengaturan</span>
+                    <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                </a>
+                        <button
                 type="button"
                 @click="mobileMenuOpen = false; logoutModalOpen = true"
                 class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
@@ -1647,12 +1647,14 @@
                     >
                         Batal
                     </button>
-                    <a
-                        href="/login"
-                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
-                    >
-                        Ya, Keluar
-                    </a>
+                    <form method="POST" action="/logout" class="flex-1">
+                        <input type="hidden" name="_token" value="ZvMgb6SSDkAcXDyfvGlpx7CXaFi2fZRhACbRk2eW" autocomplete="off">                        <button
+                            type="submit"
+                            class="inline-flex h-[38px] w-full cursor-pointer items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                        >
+                            Ya, Keluar
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>
@@ -1697,183 +1699,31 @@
 
             toast: { show: false, message: '', timer: null },
 
-            buyers: [
-                'Dinda Permata',
-                'Nadia Kusuma (Reseller)',
-                'Raka Pratama',
-                'Siti Rahmawati',
-                'Budi Santoso',
-                'Pembeli Umum',
-            ],
+            buyers: JSON.parse('[\u0022Ananda saputraa\u0022,\u0022Budi Santoso\u0022,\u0022Dinda Permata\u0022,\u0022Nadia Kusuma (Reseller)\u0022,\u0022Pembeli Marketplace\u0022,\u0022Raka Pratama\u0022,\u0022Siti Rahmawati\u0022,\u0022Pembeli Umum\u0022]'),
 
-            products: [
-                { sku: 'NP-ODR-50', name: 'Oud Royale', size: '50 ml', category: 'Unisex', price: 245000, stock: 3, minStock: 8 },
-                { sku: 'NP-ODR-100', name: 'Oud Royale', size: '100 ml', category: 'Unisex', price: 385000, stock: 12, minStock: 5 },
-                { sku: 'NP-VLR-30', name: 'Velvet Rose', size: '30 ml', category: 'Women', price: 155000, stock: 18, minStock: 6 },
-                { sku: 'NP-VLR-50', name: 'Velvet Rose', size: '50 ml', category: 'Women', price: 225000, stock: 2, minStock: 7 },
-                { sku: 'NP-BGN-50', name: 'Bergamot Noir', size: '50 ml', category: 'Men', price: 215000, stock: 15, minStock: 6 },
-                { sku: 'NP-VNA-30', name: 'Vanilla Amber', size: '30 ml', category: 'Women', price: 145000, stock: 22, minStock: 6 },
-                { sku: 'NP-VNA-100', name: 'Vanilla Amber', size: '100 ml', category: 'Women', price: 325000, stock: 9, minStock: 5 },
-                { sku: 'NP-CDM-50', name: 'Cedar Mist', size: '50 ml', category: 'Men', price: 205000, stock: 4, minStock: 6 },
-                { sku: 'NP-WMK-30', name: 'White Musk', size: '30 ml', category: 'Unisex', price: 150000, stock: 19, minStock: 6 },
-                { sku: 'NP-SFR-50', name: 'Saffron Elixir', size: '50 ml', category: 'Unisex', price: 265000, stock: 11, minStock: 5 },
-            ],
+            products: JSON.parse('[{\u0022id\u0022:5,\u0022sku\u0022:\u0022NP-BGN-50\u0022,\u0022name\u0022:\u0022Bergamot Noir\u0022,\u0022size\u0022:\u002250 ml\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Men\u0022,\u0022price\u0022:215000,\u0022stock\u0022:15,\u0022minStock\u0022:6},{\u0022id\u0022:8,\u0022sku\u0022:\u0022NP-CDM-50\u0022,\u0022name\u0022:\u0022Cedar Mist\u0022,\u0022size\u0022:\u002250 ml\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Men\u0022,\u0022price\u0022:205000,\u0022stock\u0022:4,\u0022minStock\u0022:6},{\u0022id\u0022:1,\u0022sku\u0022:\u0022NP-ODR-50\u0022,\u0022name\u0022:\u0022Oud Royale\u0022,\u0022size\u0022:\u002250 ml\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:245000,\u0022stock\u0022:3,\u0022minStock\u0022:8},{\u0022id\u0022:2,\u0022sku\u0022:\u0022NP-ODR-100\u0022,\u0022name\u0022:\u0022Oud Royale\u0022,\u0022size\u0022:\u0022100 ml\u0022,\u0022ml\u0022:100,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:385000,\u0022stock\u0022:12,\u0022minStock\u0022:5},{\u0022id\u0022:10,\u0022sku\u0022:\u0022NP-SFR-50\u0022,\u0022name\u0022:\u0022Saffron Elixir\u0022,\u0022size\u0022:\u002250 ml\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:265000,\u0022stock\u0022:11,\u0022minStock\u0022:5},{\u0022id\u0022:6,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022name\u0022:\u0022Vanilla Amber\u0022,\u0022size\u0022:\u002230 ml\u0022,\u0022ml\u0022:30,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:145000,\u0022stock\u0022:22,\u0022minStock\u0022:6},{\u0022id\u0022:7,\u0022sku\u0022:\u0022NP-VNA-100\u0022,\u0022name\u0022:\u0022Vanilla Amber\u0022,\u0022size\u0022:\u0022100 ml\u0022,\u0022ml\u0022:100,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:325000,\u0022stock\u0022:9,\u0022minStock\u0022:5},{\u0022id\u0022:3,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022name\u0022:\u0022Velvet Rose\u0022,\u0022size\u0022:\u002230 ml\u0022,\u0022ml\u0022:30,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:155000,\u0022stock\u0022:18,\u0022minStock\u0022:6},{\u0022id\u0022:4,\u0022sku\u0022:\u0022NP-VLR-50\u0022,\u0022name\u0022:\u0022Velvet Rose\u0022,\u0022size\u0022:\u002250 ml\u0022,\u0022ml\u0022:50,\u0022category\u0022:\u0022Women\u0022,\u0022price\u0022:225000,\u0022stock\u0022:2,\u0022minStock\u0022:7},{\u0022id\u0022:9,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022name\u0022:\u0022White Musk\u0022,\u0022size\u0022:\u002230 ml\u0022,\u0022ml\u0022:30,\u0022category\u0022:\u0022Unisex\u0022,\u0022price\u0022:150000,\u0022stock\u0022:19,\u0022minStock\u0022:6}]'),
 
-            transactions: [
-                {
-                    invoice: 'INV-261228-08',
-                    date: '28 Des • 10:45',
-                    fullDate: '28 Des 2026 • 10:45 WIB',
-                    buyer: 'Budi Santoso',
-                    channel: 'WhatsApp',
-                    itemsSummary: '4 pcs • Oud Royale, Saffron Elixir',
-                    method: 'Tempo (7 Hari)',
-                    subtotal: 1020000,
-                    discount: 0,
-                    total: 1020000,
-                    remaining: 1020000,
-                    dueLabel: 'Tempo 4 Jan 2027',
-                    totalQty: 4,
-                    status: 'tempo',
-                    lines: [
-                        { name: 'Oud Royale 50ml', sku: 'NP-ODR-50', qty: 2, price: 245000 },
-                        { name: 'Saffron Elixir 50ml', sku: 'NP-SFR-50', qty: 2, price: 265000 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261217-07',
-                    date: '17 Des • 10:22',
-                    fullDate: '17 Des 2026 • 10:22 WIB',
-                    buyer: 'Pembeli Marketplace',
-                    channel: 'TikTok Shop',
-                    itemsSummary: '2 pcs • Oud Royale, Musk',
-                    method: 'API Auto',
-                    subtotal: 645000,
-                    discount: 0,
-                    total: 645000,
-                    remaining: 0,
-                    totalQty: 2,
-                    status: 'lunas',
-                    lines: [
-                        { name: 'Oud Royale 100ml', sku: 'NP-ODR-100', qty: 1, price: 385000 },
-                        { name: 'White Musk 30ml', sku: 'NP-WMK-30', qty: 1, price: 260000 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261216-06',
-                    date: '16 Des • 17:05',
-                    fullDate: '16 Des 2026 • 17:05 WIB',
-                    buyer: 'Raka Pratama',
-                    channel: 'Offline',
-                    itemsSummary: '4 pcs • Bergamot, Cedar',
-                    method: 'Transfer',
-                    subtotal: 860000,
-                    discount: 0,
-                    total: 860000,
-                    remaining: 430000,
-                    totalQty: 4,
-                    status: 'dp',
-                    lines: [
-                        { name: 'Bergamot Noir 50ml', sku: 'NP-BGN-50', qty: 2, price: 215000 },
-                        { name: 'Cedar Mist 50ml', sku: 'NP-CDM-50', qty: 2, price: 215000 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261215-05',
-                    date: '15 Des • 11:40',
-                    fullDate: '15 Des 2026 • 11:40 WIB',
-                    buyer: 'Siti Rahmawati',
-                    channel: 'WhatsApp',
-                    itemsSummary: '2 pcs • White Musk 30ml',
-                    method: 'QRIS',
-                    subtotal: 300000,
-                    discount: 0,
-                    total: 300000,
-                    remaining: 0,
-                    totalQty: 2,
-                    status: 'lunas',
-                    lines: [
-                        { name: 'White Musk 30ml', sku: 'NP-WMK-30', qty: 2, price: 150000 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261214-04',
-                    date: '14 Des • 16:18',
-                    fullDate: '14 Des 2026 • 16:18 WIB',
-                    buyer: 'Nadia Kusuma',
-                    channel: 'WhatsApp',
-                    itemsSummary: '5 pcs • Saffron, Oud 50ml',
-                    method: 'Transfer',
-                    subtotal: 1240000,
-                    discount: 0,
-                    total: 1240000,
-                    remaining: 620000,
-                    totalQty: 5,
-                    status: 'dp',
-                    lines: [
-                        { name: 'Saffron Elixir 50ml', sku: 'NP-SFR-50', qty: 2, price: 265000 },
-                        { name: 'Oud Royale 50ml', sku: 'NP-ODR-50', qty: 3, price: 236667 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261213-03',
-                    date: '13 Des • 13:50',
-                    fullDate: '13 Des 2026 • 13:50 WIB',
-                    buyer: 'Budi Santoso',
-                    channel: 'Offline',
-                    itemsSummary: '3 pcs • Vanilla 100ml, Rose',
-                    method: 'QRIS',
-                    subtotal: 815000,
-                    discount: 0,
-                    total: 815000,
-                    remaining: 0,
-                    totalQty: 3,
-                    status: 'lunas',
-                    lines: [
-                        { name: 'Vanilla Amber 100ml', sku: 'NP-VNA-100', qty: 2, price: 325000 },
-                        { name: 'Velvet Rose 30ml', sku: 'NP-VLR-30', qty: 1, price: 165000 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261212-02',
-                    date: '12 Des • 19:10',
-                    fullDate: '12 Des 2026 • 19:10 WIB',
-                    buyer: 'Dinda Permata',
-                    channel: 'Offline',
-                    itemsSummary: '3 pcs • Velvet Rose 50ml',
-                    method: 'QRIS',
-                    receiptMethod: 'QRIS Instant',
-                    subtotal: 545000,
-                    discount: 0,
-                    total: 545000,
-                    remaining: 0,
-                    totalQty: 3,
-                    status: 'lunas',
-                    lines: [
-                        { name: 'Velvet Rose 50ml', sku: 'NP-VLR-50', qty: 1, price: 225000 },
-                        { name: 'Velvet Rose 30ml', sku: 'NP-VLR-30', qty: 1, price: 155000 },
-                        { name: 'White Musk 30ml', sku: 'NP-WMK-30', qty: 1, price: 165000 },
-                    ],
-                },
-                {
-                    invoice: 'INV-261211-01',
-                    date: '11 Des • 10:35',
-                    fullDate: '11 Des 2026 • 10:35 WIB',
-                    buyer: 'Dinda Permata',
-                    channel: 'Offline',
-                    itemsSummary: '1 pcs • Oud Royale 100ml',
-                    method: 'Cash',
-                    subtotal: 385000,
-                    discount: 0,
-                    total: 385000,
-                    remaining: 0,
-                    totalQty: 1,
-                    status: 'lunas',
-                    lines: [
-                        { name: 'Oud Royale 100ml', sku: 'NP-ODR-100', qty: 1, price: 385000 },
-                    ],
-                },
-            ],
+            transactions: JSON.parse('[{\u0022id\u0022:12,\u0022invoice\u0022:\u0022INV-261228-09\u0022,\u0022date\u0022:\u002228 Des • 23:13\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:13 WIB\u0022,\u0022buyer\u0022:\u0022Siti Rahmawati\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00221 pcs • White Musk\u0022,\u0022method\u0022:\u0022QRIS\u0022,\u0022subtotal\u0022:150000,\u0022discount\u0022:0,\u0022total\u0022:150000,\u0022paid\u0022:150000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022White Musk 30ml\u0022,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:150000}]},{\u0022id\u0022:11,\u0022invoice\u0022:\u0022INV-261228-07\u0022,\u0022date\u0022:\u002228 Des • 23:11\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:11 WIB\u0022,\u0022buyer\u0022:\u0022Dinda Permata\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00221 pcs • Velvet Rose\u0022,\u0022method\u0022:\u0022QRIS\u0022,\u0022subtotal\u0022:155000,\u0022discount\u0022:0,\u0022total\u0022:155000,\u0022paid\u0022:155000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Velvet Rose 30ml\u0022,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:155000}]},{\u0022id\u0022:10,\u0022invoice\u0022:\u0022INV-261228-06\u0022,\u0022date\u0022:\u002228 Des • 23:10\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:10 WIB\u0022,\u0022buyer\u0022:\u0022Dinda Permata\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00221 pcs • Vanilla Amber\u0022,\u0022method\u0022:\u0022QRIS\u0022,\u0022subtotal\u0022:145000,\u0022discount\u0022:0,\u0022total\u0022:145000,\u0022paid\u0022:145000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Vanilla Amber 30ml\u0022,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:145000}]},{\u0022id\u0022:9,\u0022invoice\u0022:\u0022INV-261228-05\u0022,\u0022date\u0022:\u002228 Des • 23:10\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:10 WIB\u0022,\u0022buyer\u0022:\u0022Dinda Permata\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00221 pcs • Vanilla Amber\u0022,\u0022method\u0022:\u0022QRIS\u0022,\u0022subtotal\u0022:145000,\u0022discount\u0022:0,\u0022total\u0022:145000,\u0022paid\u0022:145000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Vanilla Amber 30ml\u0022,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:145000}]},{\u0022id\u0022:8,\u0022invoice\u0022:\u0022INV-261228-04\u0022,\u0022date\u0022:\u002228 Des • 23:07\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:07 WIB\u0022,\u0022buyer\u0022:\u0022Budi Santoso\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00221 pcs • Vanilla Amber\u0022,\u0022method\u0022:\u0022Tempo (7 Hari)\u0022,\u0022subtotal\u0022:145000,\u0022discount\u0022:0,\u0022total\u0022:145000,\u0022paid\u0022:0,\u0022remaining\u0022:145000,\u0022dueLabel\u0022:\u0022Tempo 04 Jan 2027\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022tempo\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Vanilla Amber 30ml\u0022,\u0022sku\u0022:\u0022NP-VNA-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:145000}]},{\u0022id\u0022:7,\u0022invoice\u0022:\u0022INV-261228-03\u0022,\u0022date\u0022:\u002228 Des • 23:06\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:06 WIB\u0022,\u0022buyer\u0022:\u0022Raka Pratama\u0022,\u0022channel\u0022:\u0022WhatsApp\u0022,\u0022itemsSummary\u0022:\u00221 pcs • Velvet Rose\u0022,\u0022method\u0022:\u0022Transfer\u0022,\u0022subtotal\u0022:155000,\u0022discount\u0022:0,\u0022total\u0022:155000,\u0022paid\u0022:155000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Velvet Rose 30ml\u0022,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:155000}]},{\u0022id\u0022:6,\u0022invoice\u0022:\u0022INV-261228-02\u0022,\u0022date\u0022:\u002228 Des • 23:05\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 23:05 WIB\u0022,\u0022buyer\u0022:\u0022Raka Pratama\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00221 pcs • Oud Royale\u0022,\u0022method\u0022:\u0022Transfer BCA\u0022,\u0022subtotal\u0022:385000,\u0022discount\u0022:0,\u0022total\u0022:385000,\u0022paid\u0022:385000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:1,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Oud Royale 100ml\u0022,\u0022sku\u0022:\u0022NP-ODR-100\u0022,\u0022qty\u0022:1,\u0022price\u0022:385000}]},{\u0022id\u0022:1,\u0022invoice\u0022:\u0022INV-261228-08\u0022,\u0022date\u0022:\u002228 Des • 10:45\u0022,\u0022fullDate\u0022:\u002228 Des 2026 • 10:45 WIB\u0022,\u0022buyer\u0022:\u0022Budi Santoso\u0022,\u0022channel\u0022:\u0022WhatsApp\u0022,\u0022itemsSummary\u0022:\u00224 pcs • Oud Royale, Saffron Elixir\u0022,\u0022method\u0022:\u0022Tempo (7 Hari)\u0022,\u0022subtotal\u0022:1020000,\u0022discount\u0022:0,\u0022total\u0022:1020000,\u0022paid\u0022:0,\u0022remaining\u0022:1020000,\u0022dueLabel\u0022:\u0022Tempo 04 Jan 2027\u0022,\u0022totalQty\u0022:4,\u0022status\u0022:\u0022tempo\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Oud Royale 50ml\u0022,\u0022sku\u0022:\u0022NP-ODR-50\u0022,\u0022qty\u0022:2,\u0022price\u0022:245000},{\u0022name\u0022:\u0022Saffron Elixir 50ml\u0022,\u0022sku\u0022:\u0022NP-SFR-50\u0022,\u0022qty\u0022:2,\u0022price\u0022:265000}]},{\u0022id\u0022:2,\u0022invoice\u0022:\u0022INV-261217-07\u0022,\u0022date\u0022:\u002217 Des • 10:22\u0022,\u0022fullDate\u0022:\u002217 Des 2026 • 10:22 WIB\u0022,\u0022buyer\u0022:\u0022Pembeli Marketplace\u0022,\u0022channel\u0022:\u0022TikTok Shop\u0022,\u0022itemsSummary\u0022:\u00222 pcs • Oud Royale, White Musk\u0022,\u0022method\u0022:\u0022Marketplace Escrow\u0022,\u0022subtotal\u0022:535000,\u0022discount\u0022:0,\u0022total\u0022:535000,\u0022paid\u0022:535000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:2,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Oud Royale 100ml\u0022,\u0022sku\u0022:\u0022NP-ODR-100\u0022,\u0022qty\u0022:1,\u0022price\u0022:385000},{\u0022name\u0022:\u0022White Musk 30ml\u0022,\u0022sku\u0022:\u0022NP-WMK-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:150000}]},{\u0022id\u0022:3,\u0022invoice\u0022:\u0022INV-261216-06\u0022,\u0022date\u0022:\u002216 Des • 17:05\u0022,\u0022fullDate\u0022:\u002216 Des 2026 • 17:05 WIB\u0022,\u0022buyer\u0022:\u0022Raka Pratama\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00224 pcs • Oud Royale, Cedar Mist\u0022,\u0022method\u0022:\u0022Transfer BCA\u0022,\u0022subtotal\u0022:1180000,\u0022discount\u0022:0,\u0022total\u0022:1180000,\u0022paid\u0022:500000,\u0022remaining\u0022:680000,\u0022dueLabel\u0022:\u0022Tempo 30 Des 2026\u0022,\u0022totalQty\u0022:4,\u0022status\u0022:\u0022dp\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Oud Royale 100ml\u0022,\u0022sku\u0022:\u0022NP-ODR-100\u0022,\u0022qty\u0022:2,\u0022price\u0022:385000},{\u0022name\u0022:\u0022Cedar Mist 50ml\u0022,\u0022sku\u0022:\u0022NP-CDM-50\u0022,\u0022qty\u0022:2,\u0022price\u0022:205000}]},{\u0022id\u0022:4,\u0022invoice\u0022:\u0022INV-261214-04\u0022,\u0022date\u0022:\u002214 Des • 16:18\u0022,\u0022fullDate\u0022:\u002214 Des 2026 • 16:18 WIB\u0022,\u0022buyer\u0022:\u0022Nadia Kusuma\u0022,\u0022channel\u0022:\u0022WhatsApp\u0022,\u0022itemsSummary\u0022:\u00223 pcs • Velvet Rose\u0022,\u0022method\u0022:\u0022Transfer\u0022,\u0022subtotal\u0022:675000,\u0022discount\u0022:0,\u0022total\u0022:675000,\u0022paid\u0022:275000,\u0022remaining\u0022:400000,\u0022dueLabel\u0022:\u0022Tempo 31 Des 2026\u0022,\u0022totalQty\u0022:3,\u0022status\u0022:\u0022dp\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Velvet Rose 50ml\u0022,\u0022sku\u0022:\u0022NP-VLR-50\u0022,\u0022qty\u0022:3,\u0022price\u0022:225000}]},{\u0022id\u0022:5,\u0022invoice\u0022:\u0022INV-261213-03\u0022,\u0022date\u0022:\u002213 Des • 13:50\u0022,\u0022fullDate\u0022:\u002213 Des 2026 • 13:50 WIB\u0022,\u0022buyer\u0022:\u0022Budi Santoso\u0022,\u0022channel\u0022:\u0022Offline\u0022,\u0022itemsSummary\u0022:\u00223 pcs • Vanilla Amber, Velvet Rose\u0022,\u0022method\u0022:\u0022QRIS\u0022,\u0022subtotal\u0022:805000,\u0022discount\u0022:0,\u0022total\u0022:805000,\u0022paid\u0022:805000,\u0022remaining\u0022:0,\u0022dueLabel\u0022:\u0022\u0022,\u0022totalQty\u0022:3,\u0022status\u0022:\u0022lunas\u0022,\u0022lines\u0022:[{\u0022name\u0022:\u0022Vanilla Amber 100ml\u0022,\u0022sku\u0022:\u0022NP-VNA-100\u0022,\u0022qty\u0022:2,\u0022price\u0022:325000},{\u0022name\u0022:\u0022Velvet Rose 30ml\u0022,\u0022sku\u0022:\u0022NP-VLR-30\u0022,\u0022qty\u0022:1,\u0022price\u0022:155000}]}]'),
+
+            async apiRequest(url, method, payload) {
+                const token = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+                const res = await fetch(url, {
+                    method,
+                    credentials: 'same-origin',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json',
+                        'X-CSRF-TOKEN': token,
+                    },
+                    body: JSON.stringify(payload),
+                });
+                const data = await res.json().catch(() => ({}));
+                if (!res.ok) {
+                    const firstErr = data.errors ? Object.values(data.errors)[0]?.[0] : null;
+                    throw new Error(firstErr || data.message || `Gagal menyimpan (${res.status})`);
+                }
+                return data;
+            },
 
             get filteredProducts() {
                 const q = this.searchQuery.trim().toLowerCase();
@@ -2116,7 +1966,7 @@
                 this.paymentStatus = 'lunas';
             },
 
-            submitTransaction() {
+            async submitTransaction() {
                 if (this.cart.length === 0) {
                     this.notify('Tambahkan minimal 1 produk ke keranjang terlebih dahulu');
                     return;
@@ -2132,47 +1982,33 @@
                     return;
                 }
 
-                const nextNum = String(this.transactions.length + 1).padStart(2, '0');
-                const invoice = `INV-261228-${nextNum}`;
-                const now = new Date();
-                const hh = String(now.getHours()).padStart(2, '0');
-                const mm = String(now.getMinutes()).padStart(2, '0');
+                try {
+                    const data = await this.apiRequest('\/penjualan', 'POST', {
+                        buyer: this.selectedBuyer,
+                        channel: this.selectedChannel,
+                        discountType: this.discountType,
+                        discountValue: Math.round(Number(this.discountValue) || 0),
+                        paymentStatus: this.paymentStatus,
+                        paymentMethod: this.paymentStatus === 'tempo' ? null : this.paymentMethod,
+                        dpAmount: this.paymentStatus === 'dp' ? this.safeDpAmount : 0,
+                        dueDate: (this.paymentStatus === 'tempo' || this.paymentStatus === 'dp') ? this.dueDate : null,
+                        dueDaysPreset: this.dueDaysPreset || 7,
+                        items: this.cart.map((i) => ({ sku: i.sku, qty: i.qty })),
+                    });
 
-                const namesSummary = this.cart.map((i) => i.name).slice(0, 2).join(', ');
-                const newTrx = {
-                    invoice,
-                    date: `28 Des • ${hh}:${mm}`,
-                    fullDate: `28 Des 2026 • ${hh}:${mm} WIB`,
-                    buyer: this.selectedBuyer.replace(' (Reseller)', ''),
-                    channel: this.selectedChannel,
-                    itemsSummary: `${this.totalBotol} pcs • ${namesSummary}`,
-                    method: this.paymentStatus === 'tempo' ? `Tempo (${this.dueDaysPreset || 7} Hari)` : this.paymentMethod,
-                    subtotal: this.subtotal,
-                    discount: this.discountNominal,
-                    total: this.grandTotal,
-                    remaining: this.paymentStatus === 'dp' ? this.remainingBill : (this.paymentStatus === 'tempo' ? this.grandTotal : 0),
-                    dueLabel: (this.paymentStatus === 'tempo' || this.paymentStatus === 'dp') && this.formattedDueDate ? `Tempo ${this.formattedDueDate}` : '',
-                    totalQty: this.totalBotol,
-                    status: this.paymentStatus,
-                    lines: this.cart.map((i) => ({
-                        name: `${i.name} ${i.size.replace(' ', '')}`,
-                        sku: i.sku,
-                        qty: i.qty,
-                        price: i.price,
-                    })),
-                };
+                    Object.entries(data.updatedStocks || {}).forEach(([sku, newStock]) => {
+                        const p = this.products.find((prod) => prod.sku === sku);
+                        if (p) p.stock = newStock;
+                    });
 
-                // Deduct local preview stock
-                this.cart.forEach((item) => {
-                    const p = this.products.find((prod) => prod.sku === item.sku);
-                    if (p) p.stock = Math.max(0, p.stock - item.qty);
-                });
-
-                this.transactions.unshift(newTrx);
-                this.activeReceipt = newTrx;
-                this.receiptModalOpen = true;
-                this.resetCart();
-                this.notify(`Transaksi ${invoice} berhasil disimpan`);
+                    this.transactions.unshift(data.transaction);
+                    this.activeReceipt = data.transaction;
+                    this.receiptModalOpen = true;
+                    this.resetCart();
+                    this.notify(`Transaksi ${data.transaction.invoice} tersimpan ke database`);
+                } catch (err) {
+                    this.notify(err.message);
+                }
             },
 
             openReceipt(trx) {
@@ -2189,30 +2025,32 @@
                 this.settleModalOpen = true;
             },
 
-            confirmSettle() {
+            async confirmSettle() {
                 if (!this.activeSettleTrx) return;
                 const trx = this.transactions.find((t) => t.invoice === this.activeSettleTrx.invoice);
-                if (!trx) return;
+                if (!trx?.id) return;
                 const pay = Math.max(0, Math.round(Number(this.settleForm.amount) || 0));
-                const currentRemaining = trx.remaining || trx.total;
                 if (pay <= 0) {
                     this.notify('Masukkan nominal pembayaran minimal Rp 1');
                     return;
                 }
-                if (pay >= currentRemaining) {
-                    trx.status = 'lunas';
-                    trx.remaining = 0;
-                    trx.method = `${this.settleForm.method} (Pelunasan)`;
-                    trx.dueLabel = '';
-                    this.notify(`Tagihan ${trx.invoice} lunas via ${this.settleForm.method}`);
-                } else {
-                    trx.remaining = currentRemaining - pay;
-                    trx.status = 'dp';
-                    trx.method = `${this.settleForm.method} (Cicilan)`;
-                    this.notify(`Cicilan ${this.formatRp(pay)} dicatat • Sisa ${this.formatRp(trx.remaining)}`);
+
+                try {
+                    const data = await this.apiRequest(`/penjualan/${trx.id}/settle`, 'POST', {
+                        method: this.settleForm.method,
+                        amount: pay,
+                    });
+                    Object.assign(trx, data.transaction);
+                    this.settleModalOpen = false;
+                    this.activeSettleTrx = null;
+                    if (trx.status === 'lunas') {
+                        this.notify(`Tagihan ${trx.invoice} lunas via ${this.settleForm.method}`);
+                    } else {
+                        this.notify(`Cicilan ${this.formatRp(pay)} tersimpan • Sisa ${this.formatRp(trx.remaining)}`);
+                    }
+                } catch (err) {
+                    this.notify(err.message);
                 }
-                this.settleModalOpen = false;
-                this.activeSettleTrx = null;
             },
 
             markPaid(invoice) {
@@ -2221,23 +2059,37 @@
                 this.openSettleModal(trx);
             },
 
-            voidTransaction(invoice) {
+            async voidTransaction(invoice) {
                 const trx = this.transactions.find((t) => t.invoice === invoice);
-                if (!trx) return;
-                trx.status = 'void';
-                this.notify(`Transaksi ${invoice} di-void dan stok dikembalikan`);
+                if (!trx?.id) return;
+                try {
+                    const data = await this.apiRequest(`/penjualan/${trx.id}/void`, 'POST', {});
+                    Object.assign(trx, data.transaction);
+                    Object.entries(data.updatedStocks || {}).forEach(([sku, newStock]) => {
+                        const p = this.products.find((prod) => prod.sku === sku);
+                        if (p) p.stock = newStock;
+                    });
+                    this.notify(`Transaksi ${invoice} di-void dan stok dikembalikan ke database`);
+                } catch (err) {
+                    this.notify(err.message);
+                }
             },
 
-            saveNewBuyer() {
+            async saveNewBuyer() {
                 const name = this.newBuyerName.trim();
                 if (!name) return;
-                if (!this.buyers.includes(name)) {
-                    this.buyers.unshift(name);
+                try {
+                    const data = await this.apiRequest('\/penjualan\/buyers', 'POST', { name });
+                    if (!this.buyers.includes(data.name)) {
+                        this.buyers.unshift(data.name);
+                    }
+                    this.selectedBuyer = data.name;
+                    this.newBuyerName = '';
+                    this.newBuyerModalOpen = false;
+                    this.notify(`Pembeli "${data.name}" disimpan ke database`);
+                } catch (err) {
+                    this.notify(err.message);
                 }
-                this.selectedBuyer = name;
-                this.newBuyerName = '';
-                this.newBuyerModalOpen = false;
-                this.notify(`Pembeli "${name}" ditambahkan`);
             },
 
             formatRp(amount) {
@@ -2273,34 +2125,53 @@
                 this.notify(`Berhasil mengunduh ${file}`);
             },
 
-            exportReceiptPdf() {
+            async exportReceiptPdf() {
                 if (!this.activeReceipt) return;
                 const r = this.activeReceipt;
-                const items = (r.lines || r.items || []).map((i) => [
-                    i.name,
-                    `${i.qty} pcs`,
-                    this.formatRp(i.price),
-                    this.formatRp(i.qty * i.price),
-                ]);
-                const statusLabel = r.status === 'dp'
-                    ? `DP (Sisa ${this.formatRp(r.remaining)}${r.dueLabel ? ' - ' + r.dueLabel : ''})`
-                    : (r.status === 'tempo'
-                        ? `TEMPO (${r.dueLabel || 'Bayar Nanti'})`
-                        : r.status.toUpperCase());
-                const file = window.noireExport.toPdf({
-                    filename: `nota-${r.invoice.toLowerCase()}`,
-                    title: `Nota Penjualan ${r.invoice}`,
-                    subtitle: `${r.buyer} - ${r.date}`,
-                    summary: [
-                        { label: 'Pembeli', value: r.buyer },
-                        { label: 'Metode', value: r.receiptMethod || r.method },
-                        { label: 'Total', value: this.formatRp(r.total) },
-                        { label: 'Status', value: statusLabel },
-                    ],
-                    headers: ['Item Parfum', 'Qty', 'Harga Satuan', 'Subtotal'],
-                    rows: items.length ? items : [[r.itemsSummary || 'Paket Parfum Noire', '1', this.formatRp(r.total), this.formatRp(r.total)]],
+                const rawLines = r.lines || r.items || [];
+                const items = rawLines.length
+                    ? rawLines.map((i) => ({
+                        name: i.name,
+                        qty: i.qty,
+                        unitPrice: this.formatRp(i.price),
+                        subtotal: this.formatRp(i.qty * i.price),
+                    }))
+                    : [{
+                        name: r.itemsSummary || 'Paket Parfum Noire',
+                        qty: r.totalQty || 1,
+                        unitPrice: this.formatRp(r.total),
+                        subtotal: this.formatRp(r.total),
+                    }];
+
+                const statusText = r.status === 'tempo'
+                    ? 'TEMPO'
+                    : (r.status === 'dp' ? 'DP' : r.status.toUpperCase());
+
+                const paidAmount = r.paid !== undefined
+                    ? r.paid
+                    : Math.max(0, (r.total || 0) - (r.remaining || 0));
+
+                const file = await window.noireExport.toThermalReceiptPdf({
+                    filename: `nota-80mm-${r.invoice.toLowerCase()}`,
+                    logoUrl: '\/images\/noire-logo.png?v=1797412136',
+                    invoice: r.invoice,
+                    date: r.date,
+                    buyer: r.buyer,
+                    channel: r.channel,
+                    cashier: 'Ibu Caca',
+                    items,
+                    totalQty: r.totalQty || items.reduce((s, i) => s + Number(i.qty || 0), 0),
+                    subtotal: this.formatRp(r.subtotal || r.total),
+                    discount: this.formatRp(r.discount || 0),
+                    hasDiscount: (Number(r.discount) || 0) > 0,
+                    total: this.formatRp(r.total),
+                    method: r.receiptMethod || r.method,
+                    status: statusText,
+                    paid: this.formatRp(paidAmount),
+                    remaining: this.formatRp(r.remaining || 0),
+                    dueDate: (r.dueLabel || '').replace(/^Tempo\s+/i, ''),
                 });
-                this.notify(`Nota PDF ${file} berhasil diunduh`);
+                this.notify(`Nota 80mm ${file} berhasil diunduh`);
             },
 
             notify(message) {
@@ -2315,5 +2186,30 @@
     }
 </script>
     </div>
+<script>
+(function () {
+    document.addEventListener('submit', function (e) {
+        var form = e.target;
+        if (!form || !form.getAttribute) return;
+        var action = (form.getAttribute('action') || '').replace(window.location.origin, '');
+        if (action === '/login' || action.endsWith('/login')) {
+            e.preventDefault();
+            var emailEl = form.querySelector('input[name="email"]');
+            var email = (emailEl ? emailEl.value : '').trim().toLowerCase();
+            var allowed = ['caca@noireparfum.id', 'admin@noireparfum.id'];
+            if (allowed.indexOf(email) === -1) {
+                alert('Akses demo hanya tersedia untuk akun Owner (caca@noireparfum.id) dan Admin (admin@noireparfum.id).');
+                return;
+            }
+            try { sessionStorage.setItem('noire_demo_role', email === 'caca@noireparfum.id' ? 'owner' : 'admin'); } catch (_) {}
+            setTimeout(function () { window.location.href = '/dashboard'; }, 180);
+        } else if (action === '/logout' || action.endsWith('/logout')) {
+            e.preventDefault();
+            try { sessionStorage.removeItem('noire_demo_role'); } catch (_) {}
+            window.location.href = '/login';
+        }
+    }, true);
+})();
+</script>
 </body>
 </html>

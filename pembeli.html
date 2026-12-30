@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="TCsF8J7ZWlCZ09kakUBry5tvl2g94haF7AZdPx2v">
+    <meta name="csrf-token" content="ZvMgb6SSDkAcXDyfvGlpx7CXaFi2fZRhACbRk2eW">
 
     <title>Pembeli — Noire Parfum</title>
 
@@ -146,7 +146,7 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="preload" as="style" href="/build/assets/app-Duwd5b_Z.css" /><link rel="modulepreload" as="script" href="/build/assets/app-Da2cB7t9.js" /><link rel="stylesheet" href="/build/assets/app-Duwd5b_Z.css" /><script type="module" src="/build/assets/app-Da2cB7t9.js"></script>    </head>
+</style>    <link rel="preload" as="style" href="/build/assets/app-VTODGJmD.css" /><link rel="modulepreload" as="script" href="/build/assets/app-B8yOKB4r.js" /><link rel="stylesheet" href="/build/assets/app-VTODGJmD.css" /><script type="module" src="/build/assets/app-B8yOKB4r.js"></script>    </head>
 <body class="min-h-screen bg-[#f4f4f6] text-[#111114] antialiased">
     
     <div class="mx-auto max-w-[1440px] px-3 pb-8 pt-3 sm:px-8 sm:pt-5" x-data="{ mobileMenuOpen: false, profileMenuOpen: false, logoutModalOpen: false }">
@@ -266,16 +266,16 @@
                     x-transition:leave-end="opacity-0 scale-[0.97] -translate-y-1"
                     class="noire-dropdown absolute right-0 top-[calc(100%+8px)] z-40 w-52 origin-top-right p-1.5"
                 >
-                    <a
-                        href="/bot-sistem"
-                        data-noire-pjax
-                        @click="profileMenuOpen = false"
-                        class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
-                    >
-                        <span>Bot &amp; Pengaturan</span>
-                        <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
-                    </a>
-                    <button
+                                            <a
+                            href="/bot-sistem"
+                            data-noire-pjax
+                            @click="profileMenuOpen = false"
+                            class="flex items-center justify-between rounded-2xl px-3 py-2 font-display text-xs font-semibold transition text-[#111114] hover:bg-[#f4f4f6]"
+                        >
+                            <span>Bot &amp; Pengaturan</span>
+                            <span class="rounded-full px-1.5 py-0.5 font-sans text-[9.5px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                        </a>
+                                        <button
                         type="button"
                         @click="profileMenuOpen = false; logoutModalOpen = true"
                         class="flex w-full cursor-pointer items-center rounded-2xl px-3 py-2 text-left font-display text-xs font-semibold text-[#e5484d] transition hover:bg-[#fff5f5]"
@@ -367,17 +367,17 @@
                     Pembeli
                 </a>
                         <div class="my-1 border-t border-[#0000000a]"></div>
-            <a
-                href="/bot-sistem"
-                data-noire-mobile-nav
-                data-nav-path="/bot-sistem"
-                @click="mobileMenuOpen = false"
-                class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
-            >
-                <span>Bot &amp; Pengaturan</span>
-                <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
-            </a>
-            <button
+                            <a
+                    href="/bot-sistem"
+                    data-noire-mobile-nav
+                    data-nav-path="/bot-sistem"
+                    @click="mobileMenuOpen = false"
+                    class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-[13px] font-semibold transition-colors text-[#111114b3] hover:bg-[#f4f4f6] hover:text-[#111114]"
+                >
+                    <span>Bot &amp; Pengaturan</span>
+                    <span class="rounded-full px-2 py-0.5 font-sans text-[10px] font-semibold bg-[#f4f4f6] text-[#8e8e98]">Owner</span>
+                </a>
+                        <button
                 type="button"
                 @click="mobileMenuOpen = false; logoutModalOpen = true"
                 class="flex w-full cursor-pointer items-center rounded-2xl px-4 py-2.5 text-left font-display text-[13px] font-semibold text-[#e5484d] transition-colors hover:bg-[#fff5f5]"
@@ -466,10 +466,23 @@
                             <h2 class="truncate font-display text-[16px] font-bold leading-[24px] text-[#111114]" x-text="customer.name"></h2>
                             <p class="font-mono text-[12px] font-normal leading-[16px] text-[#8e8e98]" x-text="customer.phone"></p>
                         </div>
-                        <span
-                            class="shrink-0 rounded-full bg-[#f4f4f6] px-[10px] py-[2px] font-mono text-[11px] font-bold leading-[16.5px] text-[#111114]"
-                            x-text="`${customer.orderCount}x`"
-                        ></span>
+                        <div class="flex shrink-0 items-center gap-[6px]">
+                            <span
+                                class="rounded-full bg-[#f4f4f6] px-[10px] py-[2px] font-mono text-[11px] font-bold leading-[16.5px] text-[#111114]"
+                                x-text="`${customer.orderCount}x`"
+                            ></span>
+                            <button
+                                type="button"
+                                @click="openDeleteModal(customer)"
+                                title="Hapus pembeli"
+                                aria-label="Hapus pembeli"
+                                class="flex size-[26px] cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[#8e8e98] transition hover:bg-[#fff1f2] hover:text-[#e5484d]"
+                            >
+                                <svg class="size-[13px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+                                </svg>
+                            </button>
+                        </div>
                     </div>
 
                     <p class="mt-[8px] truncate font-sans text-[12px] font-normal leading-[16px] text-[#8e8e98]" x-text="customer.note"></p>
@@ -842,6 +855,73 @@
             </template>
         </div>
     </div>
+
+    
+    <div
+        x-show="deleteModalOpen && deletingCustomer"
+        x-cloak
+        x-transition:enter="transition-opacity ease-out duration-[130ms]"
+        x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100"
+        x-transition:leave="transition-opacity ease-in duration-[90ms]"
+        x-transition:leave-start="opacity-100"
+        x-transition:leave-end="opacity-0"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/35 p-4 backdrop-blur-[2px]"
+        @click.self="deleteModalOpen = false"
+        @keydown.escape.window="deleteModalOpen = false"
+    >
+        <div
+            x-show="deleteModalOpen && deletingCustomer"
+            x-transition:enter="transition ease-[cubic-bezier(0.16,1,0.3,1)] duration-[150ms] will-change-transform"
+            x-transition:enter-start="opacity-0 scale-[0.96] translate-y-1.5"
+            x-transition:enter-end="opacity-100 scale-100 translate-y-0"
+            x-transition:leave="transition ease-in duration-[95ms] will-change-transform"
+            x-transition:leave-start="opacity-100 scale-100 translate-y-0"
+            x-transition:leave-end="opacity-0 scale-[0.97] translate-y-1"
+            class="w-full max-w-[380px] rounded-[24px] bg-white p-[24px] shadow-[0px_24px_60px_rgba(14,14,17,0.22)]"
+        >
+            <template x-if="deletingCustomer">
+                <div>
+                    <div class="flex items-start justify-between gap-3">
+                        <div class="flex size-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#e5484d]">
+                            <svg class="size-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+                            </svg>
+                        </div>
+                        <button
+                            type="button"
+                            @click="deleteModalOpen = false"
+                            class="flex size-[30px] shrink-0 cursor-pointer items-center justify-center rounded-full bg-[#f4f4f6] text-[15px] text-[#111114] hover:bg-[#e8e8ee]"
+                        >&times;</button>
+                    </div>
+
+                    <h3 class="mt-[14px] font-display text-[17px] font-bold leading-[22px] text-[#111114]">
+                        Hapus data pembeli?
+                    </h3>
+                    <p class="mt-[6px] font-sans text-[12px] leading-[18px] text-[#8e8e98]">
+                        Data <span class="font-semibold text-[#111114]" x-text="deletingCustomer.name"></span> akan dihapus dari daftar pembeli. Riwayat invoice penjualan yang sudah tercatat tetap aman di sistem.
+                    </p>
+
+                    <div class="mt-[20px] flex items-center gap-[8px]">
+                        <button
+                            type="button"
+                            @click="deleteModalOpen = false"
+                            class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#f2f2f5] font-display text-[12px] font-semibold text-[#111114] transition hover:bg-[#e5e5ec]"
+                        >
+                            Batal
+                        </button>
+                        <button
+                            type="button"
+                            @click="confirmDeleteCustomer()"
+                            class="h-[38px] flex-1 cursor-pointer rounded-full bg-[#e5484d] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                        >
+                            Ya, Hapus
+                        </button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </div>
 </div>
         </main>
 
@@ -901,12 +981,14 @@
                     >
                         Batal
                     </button>
-                    <a
-                        href="/login"
-                        class="inline-flex h-[38px] flex-1 items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
-                    >
-                        Ya, Keluar
-                    </a>
+                    <form method="POST" action="/logout" class="flex-1">
+                        <input type="hidden" name="_token" value="ZvMgb6SSDkAcXDyfvGlpx7CXaFi2fZRhACbRk2eW" autocomplete="off">                        <button
+                            type="submit"
+                            class="inline-flex h-[38px] w-full cursor-pointer items-center justify-center rounded-full bg-[#e5484d] px-[16px] font-display text-[12px] font-semibold text-white transition hover:bg-[#d63b40]"
+                        >
+                            Ya, Keluar
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>
@@ -921,6 +1003,8 @@
             addModalOpen: false,
             historyModalOpen: false,
             activeCustomer: null,
+            deleteModalOpen: false,
+            deletingCustomer: null,
 
             addForm: {
                 name: 'Alya Mahendra',
@@ -933,180 +1017,7 @@
 
             toast: { show: false, message: '', timer: null },
 
-            customers: [
-                {
-                    id: 1,
-                    initials: 'DP',
-                    name: 'Dinda Permata',
-                    phone: '6281234567890',
-                    segment: 'Retail',
-                    joined: 'Des 2026',
-                    orderCount: 2,
-                    note: 'Suka aroma manis & floral (Velvet Rose)',
-                    totalSpent: 930000,
-                    lastPurchase: '12 Des 2026',
-                    favoriteAroma: 'Velvet Rose',
-                    invoices: [
-                        {
-                            code: 'INV-261212-02',
-                            meta: '12 Des 2026 • 19:10 WIB • Offline • QRIS',
-                            status: 'Lunas',
-                            total: 545000,
-                            lines: [
-                                { label: '1x Velvet Rose 50ml (NP-VLR-50)', amount: 225000 },
-                                { label: '1x Velvet Rose 30ml (NP-VLR-30)', amount: 155000 },
-                                { label: '1x White Musk 30ml (NP-WMK-30)', amount: 165000 },
-                            ],
-                        },
-                        {
-                            code: 'INV-261211-01',
-                            meta: '11 Des 2026 • 10:35 WIB • Offline • Cash',
-                            status: 'Lunas',
-                            total: 385000,
-                            lines: [
-                                { label: '1x Oud Royale 100ml (NP-ODR-100)', amount: 385000 },
-                            ],
-                        },
-                    ],
-                },
-                {
-                    id: 2,
-                    initials: 'RP',
-                    name: 'Raka Pratama',
-                    phone: '6281398765432',
-                    segment: 'Retail',
-                    joined: 'Des 2026',
-                    orderCount: 1,
-                    note: 'Kolektor varian Men 50ml & Oud',
-                    totalSpent: 860000,
-                    lastPurchase: '16 Des 2026',
-                    favoriteAroma: 'Bergamot Noir',
-                    receivable: { type: 'DP', amount: 650000, dueLabel: '30 Des 2026' },
-                    invoices: [
-                        {
-                            code: 'INV-261216-06',
-                            meta: '16 Des 2026 • 17:05 WIB • Offline • Transfer',
-                            status: 'DP Belum Lunas',
-                            total: 860000,
-                            lines: [
-                                { label: '2x Bergamot Noir 50ml (NP-BGN-50)', amount: 430000 },
-                                { label: '2x Cedar Mist 50ml (NP-CDM-50)', amount: 430000 },
-                            ],
-                        },
-                    ],
-                },
-                {
-                    id: 3,
-                    initials: 'NK',
-                    name: 'Nadia Kusuma',
-                    phone: '6285711223344',
-                    segment: 'Reseller',
-                    joined: 'Des 2026',
-                    orderCount: 1,
-                    note: 'Reseller area Bogor',
-                    totalSpent: 1240000,
-                    lastPurchase: '14 Des 2026',
-                    favoriteAroma: 'Oud Royale',
-                    receivable: { type: 'DP', amount: 400000, dueLabel: '31 Des 2026' },
-                    invoices: [
-                        {
-                            code: 'INV-261214-04',
-                            meta: '14 Des 2026 • 16:18 WIB • WhatsApp • Transfer',
-                            status: 'DP Belum Lunas',
-                            total: 1240000,
-                            lines: [
-                                { label: '2x Saffron Elixir 50ml (NP-SFR-50)', amount: 530000 },
-                                { label: '3x Oud Royale 50ml (NP-ODR-50)', amount: 710000 },
-                            ],
-                        },
-                    ],
-                },
-                {
-                    id: 4,
-                    initials: 'BS',
-                    name: 'Budi Santoso',
-                    phone: '6281122334455',
-                    segment: 'Korporat',
-                    joined: 'Des 2026',
-                    orderCount: 2,
-                    note: 'Langganan rutin untuk kado korporat',
-                    totalSpent: 1835000,
-                    lastPurchase: '28 Des 2026',
-                    favoriteAroma: 'Oud Royale',
-                    receivable: { type: 'Tempo', amount: 1020000, dueLabel: '4 Jan 2027' },
-                    invoices: [
-                        {
-                            code: 'INV-261228-08',
-                            meta: '28 Des 2026 • 10:45 WIB • WhatsApp • Tempo 7 Hari (JT 4 Jan 2027)',
-                            status: 'Tempo (Bayar Nanti)',
-                            total: 1020000,
-                            lines: [
-                                { label: '2x Oud Royale 50ml (NP-ODR-50)', amount: 490000 },
-                                { label: '2x Saffron Elixir 50ml (NP-SFR-50)', amount: 530000 },
-                            ],
-                        },
-                        {
-                            code: 'INV-261213-03',
-                            meta: '13 Des 2026 • 13:50 WIB • Offline • QRIS',
-                            status: 'Lunas',
-                            total: 815000,
-                            lines: [
-                                { label: '2x Vanilla Amber 100ml (NP-VNA-100)', amount: 650000 },
-                                { label: '1x Velvet Rose 30ml (NP-VLR-30)', amount: 165000 },
-                            ],
-                        },
-                    ],
-                },
-                {
-                    id: 5,
-                    initials: 'SR',
-                    name: 'Siti Rahmawati',
-                    phone: '6281900112233',
-                    segment: 'Retail',
-                    joined: 'Des 2026',
-                    orderCount: 1,
-                    note: 'Sering order via WhatsApp & TikTok',
-                    totalSpent: 300000,
-                    lastPurchase: '15 Des 2026',
-                    favoriteAroma: 'White Musk',
-                    invoices: [
-                        {
-                            code: 'INV-261215-05',
-                            meta: '15 Des 2026 • 11:40 WIB • WhatsApp • QRIS',
-                            status: 'Lunas',
-                            total: 300000,
-                            lines: [
-                                { label: '2x White Musk 30ml (NP-WMK-30)', amount: 300000 },
-                            ],
-                        },
-                    ],
-                },
-                {
-                    id: 6,
-                    initials: 'PM',
-                    name: 'Pembeli Marketplace',
-                    phone: '628000000000',
-                    segment: 'Marketplace',
-                    joined: 'Des 2026',
-                    orderCount: 1,
-                    note: 'Akun otomatis pesanan Webhook TikTok/Tokopedia',
-                    totalSpent: 645000,
-                    lastPurchase: '17 Des 2026',
-                    favoriteAroma: 'Oud Royale',
-                    invoices: [
-                        {
-                            code: 'INV-261217-07',
-                            meta: '17 Des 2026 • 10:22 WIB • TikTok Shop • API Auto',
-                            status: 'Lunas',
-                            total: 645000,
-                            lines: [
-                                { label: '1x Oud Royale 100ml (NP-ODR-100)', amount: 385000 },
-                                { label: '1x White Musk 30ml (NP-WMK-30)', amount: 260000 },
-                            ],
-                        },
-                    ],
-                },
-            ],
+            customers: JSON.parse('[{\u0022id\u0022:7,\u0022initials\u0022:\u0022AS\u0022,\u0022name\u0022:\u0022Ananda saputraa\u0022,\u0022phone\u0022:\u00226281288904412\u0022,\u0022segment\u0022:\u0022Retail\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:0,\u0022note\u0022:\u0022Suka Velvet Rose \\u0026 Vanilla Amber, sering pesan untuk hadiah\u0022,\u0022totalSpent\u0022:0,\u0022lastPurchase\u0022:\u0022Belum ada transaksi\u0022,\u0022favoriteAroma\u0022:\u0022Floral\u0022,\u0022receivable\u0022:null,\u0022invoices\u0022:[]},{\u0022id\u0022:6,\u0022initials\u0022:\u0022PM\u0022,\u0022name\u0022:\u0022Pembeli Marketplace\u0022,\u0022phone\u0022:\u0022628000000000\u0022,\u0022segment\u0022:\u0022Marketplace\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:1,\u0022note\u0022:\u0022Akun otomatis pesanan Webhook TikTok\\\/Tokopedia\u0022,\u0022totalSpent\u0022:535000,\u0022lastPurchase\u0022:\u002217 Des 2026\u0022,\u0022favoriteAroma\u0022:\u0022Oud Royale\u0022,\u0022receivable\u0022:null,\u0022invoices\u0022:[{\u0022code\u0022:\u0022INV-261217-07\u0022,\u0022meta\u0022:\u002217 Des 2026 • 10:22 WIB • TikTok Shop • Marketplace Escrow\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:535000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Oud Royale 100ml (NP-ODR-100)\u0022,\u0022amount\u0022:385000},{\u0022label\u0022:\u00221x White Musk 30ml (NP-WMK-30)\u0022,\u0022amount\u0022:150000}]}]},{\u0022id\u0022:5,\u0022initials\u0022:\u0022SR\u0022,\u0022name\u0022:\u0022Siti Rahmawati\u0022,\u0022phone\u0022:\u00226281900112233\u0022,\u0022segment\u0022:\u0022Retail\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:1,\u0022note\u0022:\u0022Sering order via WhatsApp \\u0026 TikTok\u0022,\u0022totalSpent\u0022:150000,\u0022lastPurchase\u0022:\u002228 Des 2026\u0022,\u0022favoriteAroma\u0022:\u0022White Musk\u0022,\u0022receivable\u0022:null,\u0022invoices\u0022:[{\u0022code\u0022:\u0022INV-261228-09\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:13 WIB • Offline • QRIS\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:150000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x White Musk 30ml (NP-WMK-30)\u0022,\u0022amount\u0022:150000}]}]},{\u0022id\u0022:4,\u0022initials\u0022:\u0022BS\u0022,\u0022name\u0022:\u0022Budi Santoso\u0022,\u0022phone\u0022:\u00226281122334455\u0022,\u0022segment\u0022:\u0022Korporat\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:3,\u0022note\u0022:\u0022Langganan rutin untuk kado korporat\u0022,\u0022totalSpent\u0022:1970000,\u0022lastPurchase\u0022:\u002228 Des 2026\u0022,\u0022favoriteAroma\u0022:\u0022Vanilla Amber\u0022,\u0022receivable\u0022:{\u0022type\u0022:\u0022Tempo\u0022,\u0022amount\u0022:1165000,\u0022dueLabel\u0022:\u002204 Jan 2027\u0022},\u0022invoices\u0022:[{\u0022code\u0022:\u0022INV-261228-04\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:07 WIB • Offline • Tempo (7 Hari) (JT 04 Jan 2027)\u0022,\u0022status\u0022:\u0022Tempo (Bayar Nanti)\u0022,\u0022total\u0022:145000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Vanilla Amber 30ml (NP-VNA-30)\u0022,\u0022amount\u0022:145000}]},{\u0022code\u0022:\u0022INV-261228-08\u0022,\u0022meta\u0022:\u002228 Des 2026 • 10:45 WIB • WhatsApp • Tempo (7 Hari) (JT 04 Jan 2027)\u0022,\u0022status\u0022:\u0022Tempo (Bayar Nanti)\u0022,\u0022total\u0022:1020000,\u0022lines\u0022:[{\u0022label\u0022:\u00222x Oud Royale 50ml (NP-ODR-50)\u0022,\u0022amount\u0022:490000},{\u0022label\u0022:\u00222x Saffron Elixir 50ml (NP-SFR-50)\u0022,\u0022amount\u0022:530000}]},{\u0022code\u0022:\u0022INV-261213-03\u0022,\u0022meta\u0022:\u002213 Des 2026 • 13:50 WIB • Offline • QRIS\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:805000,\u0022lines\u0022:[{\u0022label\u0022:\u00222x Vanilla Amber 100ml (NP-VNA-100)\u0022,\u0022amount\u0022:650000},{\u0022label\u0022:\u00221x Velvet Rose 30ml (NP-VLR-30)\u0022,\u0022amount\u0022:155000}]}]},{\u0022id\u0022:3,\u0022initials\u0022:\u0022NK\u0022,\u0022name\u0022:\u0022Nadia Kusuma\u0022,\u0022phone\u0022:\u00226285711223344\u0022,\u0022segment\u0022:\u0022Reseller\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:1,\u0022note\u0022:\u0022Reseller area Bogor\u0022,\u0022totalSpent\u0022:675000,\u0022lastPurchase\u0022:\u002214 Des 2026\u0022,\u0022favoriteAroma\u0022:\u0022Velvet Rose\u0022,\u0022receivable\u0022:{\u0022type\u0022:\u0022DP\u0022,\u0022amount\u0022:400000,\u0022dueLabel\u0022:\u002231 Des 2026\u0022},\u0022invoices\u0022:[{\u0022code\u0022:\u0022INV-261214-04\u0022,\u0022meta\u0022:\u002214 Des 2026 • 16:18 WIB • WhatsApp • Transfer (JT 31 Des 2026)\u0022,\u0022status\u0022:\u0022DP Belum Lunas\u0022,\u0022total\u0022:675000,\u0022lines\u0022:[{\u0022label\u0022:\u00223x Velvet Rose 50ml (NP-VLR-50)\u0022,\u0022amount\u0022:675000}]}]},{\u0022id\u0022:2,\u0022initials\u0022:\u0022RP\u0022,\u0022name\u0022:\u0022Raka Pratama\u0022,\u0022phone\u0022:\u00226281398765432\u0022,\u0022segment\u0022:\u0022Retail\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:3,\u0022note\u0022:\u0022Kolektor varian Men 50ml \\u0026 Oud\u0022,\u0022totalSpent\u0022:1720000,\u0022lastPurchase\u0022:\u002228 Des 2026\u0022,\u0022favoriteAroma\u0022:\u0022Oud Royale\u0022,\u0022receivable\u0022:{\u0022type\u0022:\u0022DP\u0022,\u0022amount\u0022:680000,\u0022dueLabel\u0022:\u002230 Des 2026\u0022},\u0022invoices\u0022:[{\u0022code\u0022:\u0022INV-261228-03\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:06 WIB • WhatsApp • Transfer\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:155000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Velvet Rose 30ml (NP-VLR-30)\u0022,\u0022amount\u0022:155000}]},{\u0022code\u0022:\u0022INV-261228-02\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:05 WIB • Offline • Transfer BCA\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:385000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Oud Royale 100ml (NP-ODR-100)\u0022,\u0022amount\u0022:385000}]},{\u0022code\u0022:\u0022INV-261216-06\u0022,\u0022meta\u0022:\u002216 Des 2026 • 17:05 WIB • Offline • Transfer BCA (JT 30 Des 2026)\u0022,\u0022status\u0022:\u0022DP Belum Lunas\u0022,\u0022total\u0022:1180000,\u0022lines\u0022:[{\u0022label\u0022:\u00222x Oud Royale 100ml (NP-ODR-100)\u0022,\u0022amount\u0022:770000},{\u0022label\u0022:\u00222x Cedar Mist 50ml (NP-CDM-50)\u0022,\u0022amount\u0022:410000}]}]},{\u0022id\u0022:1,\u0022initials\u0022:\u0022DP\u0022,\u0022name\u0022:\u0022Dinda Permata\u0022,\u0022phone\u0022:\u00226281234567890\u0022,\u0022segment\u0022:\u0022Retail\u0022,\u0022joined\u0022:\u0022Des 2026\u0022,\u0022orderCount\u0022:3,\u0022note\u0022:\u0022Suka Velvet Rose \\u0026 Vanilla Amber\u0022,\u0022totalSpent\u0022:445000,\u0022lastPurchase\u0022:\u002228 Des 2026\u0022,\u0022favoriteAroma\u0022:\u0022Vanilla Amber\u0022,\u0022receivable\u0022:null,\u0022invoices\u0022:[{\u0022code\u0022:\u0022INV-261228-07\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:11 WIB • Offline • QRIS\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:155000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Velvet Rose 30ml (NP-VLR-30)\u0022,\u0022amount\u0022:155000}]},{\u0022code\u0022:\u0022INV-261228-06\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:10 WIB • Offline • QRIS\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:145000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Vanilla Amber 30ml (NP-VNA-30)\u0022,\u0022amount\u0022:145000}]},{\u0022code\u0022:\u0022INV-261228-05\u0022,\u0022meta\u0022:\u002228 Des 2026 • 23:10 WIB • Offline • QRIS\u0022,\u0022status\u0022:\u0022Lunas\u0022,\u0022total\u0022:145000,\u0022lines\u0022:[{\u0022label\u0022:\u00221x Vanilla Amber 30ml (NP-VNA-30)\u0022,\u0022amount\u0022:145000}]}]}]'),
 
             get unpaidCustomerCount() {
                 return this.customers.filter((c) => c.receivable && c.receivable.amount > 0).length;
@@ -1150,7 +1061,7 @@
                 }
             },
 
-            saveNewCustomer() {
+            async saveNewCustomer() {
                 const name = this.addForm.name.trim();
                 const digits = (this.addForm.phoneRaw || '').replace(/[^0-9]/g, '');
                 if (!name || digits.length < 9) {
@@ -1158,35 +1069,76 @@
                     return;
                 }
 
-                const phone = digits.startsWith('62') ? digits : `62${digits.replace(/^0+/, '')}`;
-                const initials = name
-                    .split(/\s+/)
-                    .slice(0, 2)
-                    .map((w) => w[0]?.toUpperCase() || '')
-                    .join('');
-
-                this.customers.unshift({
-                    id: Date.now(),
-                    initials: initials || 'NP',
-                    name,
-                    phone,
-                    segment: this.addForm.segment,
-                    joined: 'Des 2026',
-                    orderCount: 0,
-                    note: this.addForm.note.trim() || `Pelanggan ${this.addForm.segment} • ${this.addForm.city}`,
-                    totalSpent: 0,
-                    lastPurchase: 'Belum ada transaksi',
-                    favoriteAroma: this.addForm.scents[0] || 'Velvet Rose',
-                    invoices: [],
-                });
-
-                this.addModalOpen = false;
-                this.notify(`Pembeli "${name}" berhasil ditambahkan`);
+                try {
+                    const token = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+                    const res = await fetch('\/pembeli', {
+                        method: 'POST',
+                        credentials: 'same-origin',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json',
+                            'X-CSRF-TOKEN': token,
+                        },
+                        body: JSON.stringify({
+                            name,
+                            phoneRaw: this.addForm.phoneRaw,
+                            segment: this.addForm.segment,
+                            city: this.addForm.city,
+                            scents: this.addForm.scents,
+                            note: this.addForm.note,
+                        }),
+                    });
+                    const data = await res.json().catch(() => ({}));
+                    if (!res.ok) {
+                        const firstErr = data.errors ? Object.values(data.errors)[0]?.[0] : null;
+                        throw new Error(firstErr || data.message || 'Gagal menyimpan pembeli');
+                    }
+                    this.customers.unshift(data.customer);
+                    this.addModalOpen = false;
+                    this.notify(`Pembeli "${data.customer.name}" berhasil disimpan ke database`);
+                } catch (err) {
+                    this.notify(err.message);
+                }
             },
 
             openHistoryModal(customer) {
                 this.activeCustomer = customer;
                 this.historyModalOpen = true;
+            },
+
+            openDeleteModal(customer) {
+                if (customer.receivable && customer.receivable.amount > 0) {
+                    this.notify(`Tidak bisa menghapus ${customer.name} karena masih ada piutang aktif`);
+                    return;
+                }
+                this.deletingCustomer = customer;
+                this.deleteModalOpen = true;
+            },
+
+            async confirmDeleteCustomer() {
+                if (!this.deletingCustomer?.id) return;
+                const target = this.deletingCustomer;
+                try {
+                    const token = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+                    const res = await fetch(`/pembeli/${target.id}`, {
+                        method: 'DELETE',
+                        credentials: 'same-origin',
+                        headers: {
+                            'Accept': 'application/json',
+                            'X-CSRF-TOKEN': token,
+                        },
+                    });
+                    const data = await res.json().catch(() => ({}));
+                    if (!res.ok) {
+                        throw new Error(data.message || 'Gagal menghapus pembeli');
+                    }
+                    this.customers = this.customers.filter((c) => c.id !== target.id);
+                    this.deleteModalOpen = false;
+                    this.deletingCustomer = null;
+                    this.notify(`Pembeli "${target.name}" berhasil dihapus`);
+                } catch (err) {
+                    this.notify(err.message);
+                }
             },
 
             formatRp(amount) {
@@ -1206,5 +1158,30 @@
     }
 </script>
     </div>
+<script>
+(function () {
+    document.addEventListener('submit', function (e) {
+        var form = e.target;
+        if (!form || !form.getAttribute) return;
+        var action = (form.getAttribute('action') || '').replace(window.location.origin, '');
+        if (action === '/login' || action.endsWith('/login')) {
+            e.preventDefault();
+            var emailEl = form.querySelector('input[name="email"]');
+            var email = (emailEl ? emailEl.value : '').trim().toLowerCase();
+            var allowed = ['caca@noireparfum.id', 'admin@noireparfum.id'];
+            if (allowed.indexOf(email) === -1) {
+                alert('Akses demo hanya tersedia untuk akun Owner (caca@noireparfum.id) dan Admin (admin@noireparfum.id).');
+                return;
+            }
+            try { sessionStorage.setItem('noire_demo_role', email === 'caca@noireparfum.id' ? 'owner' : 'admin'); } catch (_) {}
+            setTimeout(function () { window.location.href = '/dashboard'; }, 180);
+        } else if (action === '/logout' || action.endsWith('/logout')) {
+            e.preventDefault();
+            try { sessionStorage.removeItem('noire_demo_role'); } catch (_) {}
+            window.location.href = '/login';
+        }
+    }, true);
+})();
+</script>
 </body>
 </html>
